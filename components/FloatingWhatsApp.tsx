@@ -19,7 +19,7 @@ export default function FloatingWhatsApp() {
   // Career page visitors are job seekers, not clients.
   if (path.startsWith("/career")) return null;
   // The landing pages have their own WhatsApp button and mobile bar.
-  if (path.startsWith("/web-development") || path.startsWith("/growth-marketing")) return null;
+  if (["/web-development", "/growth-marketing", "/content-production"].some((p) => path.startsWith(p))) return null;
 
   return (
     <a

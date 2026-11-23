@@ -24,6 +24,7 @@ export type ServicePage = {
 export const servicePages: ServicePage[] = [
   {
     slug: "content-production",
+    landingPage: "/content-production",
     category: "Content Production",
     navLabel: "Content Production",
     img: "/content-production.png",
