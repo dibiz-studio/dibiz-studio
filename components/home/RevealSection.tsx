@@ -65,9 +65,9 @@ export default function RevealSection() {
         </p>
         <div className="reveal-card">
           <h3>
-            #1 GROWTH PARTNER
+            #1 CREATIVE LED
             <br />
-            BRANDS ACROSS
+            GROWTH PARTNERS
             <br />
             INDIA TRUST
           </h3>
