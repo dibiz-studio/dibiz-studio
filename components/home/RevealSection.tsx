@@ -65,11 +65,11 @@ export default function RevealSection() {
         </p>
         <div className="reveal-card">
           <h3>
-            #1 DIGITAL MARKETING
+            #1 GROWTH PARTNER
             <br />
-            AGENCY FASHION
+            BRANDS ACROSS
             <br />
-            BRANDS TRUST
+            INDIA TRUST
           </h3>
           <div className="avatar-row">
             <div className="avatar-stack">
