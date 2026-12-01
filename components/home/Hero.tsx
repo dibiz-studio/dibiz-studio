@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { heroReelCol1Videos, heroReelCol2Videos, heroTrustAvatars, waLink, waMessages } from "@/lib/site-data";
+import { heroReelCol1Videos, heroReelCol2Videos, testimonials, waLink, waMessages } from "@/lib/site-data";
 
 function ReelColumn({ videos, slow, colRef }: { videos: string[]; slow?: boolean; colRef: React.RefObject<HTMLDivElement | null> }) {
   const doubled = [...videos, ...videos];
@@ -73,16 +73,31 @@ export default function Hero() {
               <br />
               &amp; Tech.
             </h1>
-            <div className="hero-trust">
-              <div className="hero-trust-avatars">
-                {heroTrustAvatars.map((src) => (
-                  <img key={src} src={src} alt="" />
+            <div className="hero-trust" style={{ flexWrap: "nowrap", gap: "clamp(0.75rem, 3vw, 1.1rem)" }}>
+              <div className="hero-trust-avatars" style={{ flexShrink: 0 }}>
+                {testimonials.map((t, i) => (
+                  <img
+                    key={t.img}
+                    src={t.img}
+                    alt={`${t.role} logo`}
+                    title={t.role}
+                    style={{
+                      width: "clamp(2.1rem, 8vw, 2.6rem)",
+                      height: "clamp(2.1rem, 8vw, 2.6rem)",
+                      marginLeft: i ? "-0.5rem" : 0,
+                      padding: "clamp(3px, 1vw, 4px)",
+                      objectFit: "contain",
+                      background: "#fff",
+                      position: "relative",
+                      zIndex: testimonials.length - i,
+                    }}
+                  />
                 ))}
               </div>
               <div className="hero-trust-divider" />
-              <div>
+              <div style={{ minWidth: 0 }}>
                 <div className="hero-trust-stars">★★★★★</div>
-                <div className="hero-trust-sub">200+ 5-star reviews from D2C founders</div>
+                <div className="hero-trust-sub" style={{ marginTop: 4, lineHeight: 1.35 }}>200+ 5-star reviews from D2C founders</div>
               </div>
             </div>
             <div className="hero-cta-row">
