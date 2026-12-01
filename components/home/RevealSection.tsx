@@ -68,8 +68,7 @@ export default function RevealSection() {
             #1 CREATIVE LED
             <br />
             GROWTH PARTNERS
-            <br />
-            INDIA TRUST
+            
           </h3>
           <div className="avatar-row" style={{ flexWrap: "nowrap", gap: "clamp(0.7rem, 3vw, 1.1rem)" }}>
             <div className="avatar-stack" style={{ flexShrink: 0 }}>
