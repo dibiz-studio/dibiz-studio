@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { revealAvatars } from "@/lib/site-data";
+import { testimonials } from "@/lib/site-data";
 
 const LINE1 = "Most brands create content that looks good";
 const LINE2 = "then struggle with low website conversions, inconsistent content, and zero repeat customers.";
@@ -71,15 +71,36 @@ export default function RevealSection() {
             <br />
             INDIA TRUST
           </h3>
-          <div className="avatar-row">
-            <div className="avatar-stack">
-              {revealAvatars.map((src) => (
-                <img key={src} loading="lazy" decoding="async" src={src} alt="" />
+          <div className="avatar-row" style={{ flexWrap: "nowrap", gap: "clamp(0.7rem, 3vw, 1.1rem)" }}>
+            <div className="avatar-stack" style={{ flexShrink: 0 }}>
+              {testimonials.map((t, i) => (
+                <img
+                  key={t.img}
+                  loading="lazy"
+                  decoding="async"
+                  src={t.img}
+                  alt={`${t.role} logo`}
+                  title={t.role}
+                  style={{
+                    width: "clamp(1.9rem, 7.6vw, 2.9rem)",
+                    height: "clamp(1.9rem, 7.6vw, 2.9rem)",
+                    marginLeft: i ? "clamp(-0.6rem, -1.8vw, -0.4rem)" : 0,
+                    padding: "clamp(3px, 1vw, 5px)",
+                    objectFit: "contain",
+                    background: "#fff",
+                    border: "2px solid #0d0d0d",
+                    boxShadow: "0 0 0 1px rgba(255,255,255,0.12), 0 4px 12px rgba(0,0,0,0.45)",
+                    position: "relative",
+                    zIndex: testimonials.length - i,
+                  }}
+                />
               ))}
             </div>
-            <div>
-              <div className="stars">★★★★★</div>
-              <div className="review-sub">200+ 5 Star Reviews</div>
+            <div style={{ minWidth: 0 }}>
+              <div className="stars" style={{ letterSpacing: "0.08em", lineHeight: 1.2 }}>★★★★★</div>
+              <div className="review-sub" style={{ fontSize: "clamp(0.72rem, 3vw, 0.85rem)", marginTop: 2 }}>
+                <b style={{ color: "#fff", fontWeight: 600 }}>200+</b> <span style={{ whiteSpace: "nowrap" }}>5 Star Reviews</span>
+              </div>
             </div>
           </div>
         </div>
