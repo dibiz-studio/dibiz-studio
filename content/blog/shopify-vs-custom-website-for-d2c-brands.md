@@ -1,6 +1,6 @@
 ---
 title: "Shopify vs Custom Website for D2C Brands: Which Should You Build in 2026?"
-description: "Shopify, a custom Next.js store, or a headless setup? A clear comparison of cost, speed, flexibility and conversion for D2C brands in India, and how to choose the right website for your stage."
+description: "Shopify, a custom Next.js store or headless? A clear comparison of cost, speed and conversion for D2C brands in India, and how to choose for your stage."
 date: "2026-09-29"
 author: "Dibiz Studio Team"
 category: "Website & App Development"

@@ -104,4 +104,4 @@ ROAS measures only the first order. A customer who buys three times a year is wo
 
 ## Need help finding the leak?
 
-This is exactly what our audit covers at Dibiz Studio: tracking, creatives, account structure, website conversion and retention. We find where growth is breaking before recommending more spend. [See how we work](/#services).
+This is exactly what we look at first when we start with a brand at Dibiz Studio: tracking, creatives, account structure, website conversion and retention. We find where growth is breaking before recommending more spend. [See how we work](/#services).

@@ -1,6 +1,6 @@
 ---
 title: "How D2C Brands Build a Loyal Community (Not Just Followers) in 2026"
-description: "Followers are cheap; community is a moat. A practical guide for Indian D2C brands to find their positioning, speak their audience's language and build a community on Instagram, WhatsApp and beyond."
+description: "Followers are cheap; community is a moat. A practical guide for Indian D2C brands to build a loyal community on Instagram, WhatsApp and beyond."
 date: "2026-09-26"
 author: "Dibiz Studio Team"
 category: "Brand & Community"

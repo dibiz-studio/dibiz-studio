@@ -1,6 +1,6 @@
 ---
 title: "UGC Ads for D2C Brands: What They Are and How to Make Them Convert"
-description: "User-generated content (UGC) ads often outperform polished brand shoots on Meta and YouTube. Learn what makes UGC work, the formats to test, and a simple brief template for creators."
+description: "UGC ads often beat polished brand shoots on Meta. Learn what makes UGC work, which formats to test, and a simple brief template for creators."
 date: "2026-09-15"
 author: "Dibiz Studio Team"
 category: "Content Production"

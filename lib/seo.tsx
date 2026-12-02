@@ -7,14 +7,14 @@ import { SITE } from "@/lib/blog-shared";
 export const SEO = {
   url: SITE.url,
   name: SITE.name,
-  defaultTitle: "D2C Marketing Agency in Mumbai | Content, Meta Ads & Websites",
+  defaultTitle: "D2C Marketing & Growth Agency in Mumbai",
   description:
-    "Dibiz Studio is a Mumbai-based growth agency for D2C and fashion brands: ad creatives and content production, Meta & Google performance marketing, Shopify and custom websites, and brand building.",
+    "Dibiz Studio is a Mumbai growth agency for D2C brands: ad creatives and content, Meta ads, Shopify and custom websites, and brand building that drives sales.",
   keywords: [
     "D2C marketing agency",
     "digital marketing agency Mumbai",
     "performance marketing agency India",
-    "Meta ads agency for fashion brands",
+    "Meta ads agency for D2C brands",
     "content production agency Mumbai",
     "UGC ad creatives",
     "Shopify website development",

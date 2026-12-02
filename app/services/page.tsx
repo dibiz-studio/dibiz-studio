@@ -8,9 +8,9 @@ import CtaBox from "@/components/blog/CtaBox";
 import b from "../blog/blog.module.css";
 import s from "./services.module.css";
 
-const TITLE = "D2C Marketing Services: Content, Ads, Websites & Brand";
+const TITLE = "D2C Marketing Services in India";
 const DESCRIPTION =
-  "End-to-end growth services for D2C and fashion brands in India: content production, Meta & Google performance marketing, Shopify and custom websites, and brand & community building.";
+  "Growth services for D2C brands in India: content production, Meta ads, Shopify and custom websites, and brand & community building, by Dibiz Studio, Mumbai.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -31,7 +31,7 @@ export default function ServicesIndex() {
       item: {
         "@type": "Service",
         name: p.category,
-        url: `${SITE.url}/services/${p.slug}`,
+        url: `${SITE.url}${serviceHref(p)}`,
         description: p.metaDescription,
         provider: orgRef(),
       },

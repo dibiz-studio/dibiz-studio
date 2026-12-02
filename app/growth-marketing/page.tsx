@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { DEFAULT_OG_IMAGE } from "@/lib/seo";
+import { DEFAULT_OG_IMAGE, JsonLd } from "@/lib/seo";
+import { landingJsonLd } from "@/lib/landing-schema";
 import Footer from "@/components/Footer";
 import { landingHtml } from "./landing-html";
 import LandingInit from "./LandingInit";
@@ -7,7 +8,7 @@ import "./landing.css";
 
 const TITLE = "Growth Marketing Agency in Mumbai for D2C Brands";
 const DESCRIPTION =
-  "Meta ads, creative strategy and conversion work that scale D2C brands profitably. See real results like 9.11x ROAS for Smartveda and ₹2.4 Cr revenue for LST, watch our ads, then talk to us on WhatsApp.";
+  "Meta ads, creative strategy and conversion work that scale D2C brands profitably. Real results: 9.11x ROAS for Smartveda and ₹2.4 Cr revenue for LST.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -27,6 +28,7 @@ export const metadata: Metadata = {
 export default function GrowthMarketingLanding() {
   return (
     <>
+      <JsonLd data={landingJsonLd({ html: landingHtml, path: "/growth-marketing", name: "Growth Marketing for D2C Brands", serviceType: "Performance marketing", description: DESCRIPTION })} />
       <div className="lpg" dangerouslySetInnerHTML={{ __html: landingHtml }} />
       <Footer />
       <LandingInit />

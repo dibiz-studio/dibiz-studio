@@ -18,7 +18,7 @@ export default function Services() {
       <div className="container-x services-grid">
         {services.map((s) => (
           <FadeUp className="service-card" key={s.title}>
-            <img loading="lazy" decoding="async" className="bg-img" src={s.img} alt="" />
+            <img loading="lazy" decoding="async" className="bg-img" src={s.img} alt={`${s.title} by Dibiz Studio`} />
             <ServiceIcon name={s.icon} className="service-icon" />
             <h3>
               <Link href={serviceHrefByTitle(s.title)}>{s.title}</Link>

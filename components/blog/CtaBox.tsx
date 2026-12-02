@@ -4,7 +4,7 @@ import s from "@/app/blog/blog.module.css";
 // Both buttons open WhatsApp; the pre-filled message says which page the lead came from.
 export default function CtaBox({
   title = "Want this done for your brand?",
-  text = "Get a free growth audit. We'll review your ads, content and website and show you exactly where revenue is leaking.",
+  text = "Tell us where your growth is stuck. We'll tell you honestly what we would fix first across your ads, content and website.",
   context = "blog",
 }: {
   title?: string;
@@ -12,7 +12,7 @@ export default function CtaBox({
   /** Where the box sits, e.g. `blog`, `article "Meta Ads for Fashion Brands"`, `Performance Marketing page`. */
   context?: string;
 }) {
-  const audit = waLink(`Hi Dibiz Studio, I read your ${context} and would like to book a free growth audit for my brand.`);
+  const talk = waLink(`Hi Dibiz Studio, I read your ${context} and would like to talk about growing my brand.`);
   const chat = waLink(`Hi Dibiz Studio, I read your ${context} and have a question.`);
   return (
     <div className={s.cta} role="complementary">
@@ -21,8 +21,8 @@ export default function CtaBox({
         <p className={s.ctaText}>{text}</p>
       </div>
       <div className={s.ctaActions}>
-        <a href={audit} target="_blank" rel="noopener noreferrer" className={s.btnPrimary} data-cta="audit-box">
-          Book a Free Audit ↗
+        <a href={talk} target="_blank" rel="noopener noreferrer" className={s.btnPrimary} data-cta="audit-box">
+          Talk to Our Team ↗
         </a>
         <a href={chat} target="_blank" rel="noopener noreferrer" className={s.btnGhost} data-cta="audit-box">
           Chat on WhatsApp

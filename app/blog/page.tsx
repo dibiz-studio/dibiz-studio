@@ -5,9 +5,9 @@ import BlogFilter from "@/components/blog/BlogFilter";
 import CtaBox from "@/components/blog/CtaBox";
 import s from "./blog.module.css";
 
-const TITLE = "D2C Growth Blog: Content, Ads, Websites & Brand Building";
+const TITLE = "D2C Growth Blog: Ads, Content & Websites";
 const DESCRIPTION =
-  "Practical guides on content production, Meta ads, website development and brand building for D2C and fashion brands in India, from the team at Dibiz Studio, Mumbai.";
+  "Practical guides on Meta ads, content production, websites and brand building for D2C brands in India, from the Dibiz Studio team in Mumbai.";
 
 export const metadata: Metadata = {
   title: TITLE,

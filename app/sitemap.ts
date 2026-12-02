@@ -3,7 +3,8 @@ import { getAllPosts, SITE } from "@/lib/blog";
 import { servicePages } from "@/lib/services";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const services = servicePages.map((p) => ({
+  // Topics with their own landing page are listed once, under the landing page URL (the old /services/... URL redirects).
+  const services = servicePages.filter((p) => !p.landingPage).map((p) => ({
     url: `${SITE.url}/services/${p.slug}`,
     lastModified: new Date(),
     changeFrequency: "monthly" as const,

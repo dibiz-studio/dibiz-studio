@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { DEFAULT_OG_IMAGE } from "@/lib/seo";
+import { DEFAULT_OG_IMAGE, JsonLd } from "@/lib/seo";
+import { landingJsonLd } from "@/lib/landing-schema";
 import Footer from "@/components/Footer";
 import { landingHtml } from "./landing-html";
 import LandingInit from "./LandingInit";
@@ -7,7 +8,7 @@ import "./landing.css";
 
 const TITLE = "Website & App Development Company in Mumbai";
 const DESCRIPTION =
-  "Dibiz builds Shopify stores, custom React/Next.js websites and mobile apps for D2C brands. See live sites we've built for Signature, Mindwise, bloomastra, Munchilicious and Drovika, then talk to us on WhatsApp.";
+  "Shopify stores, custom React/Next.js websites and mobile apps for D2C brands, built in Mumbai. See sites we built for Signature, Mindwise and bloomastra.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -27,6 +28,7 @@ export const metadata: Metadata = {
 export default function WebDevelopmentLanding() {
   return (
     <>
+      <JsonLd data={landingJsonLd({ html: landingHtml, path: "/web-development", name: "Website & App Development", serviceType: "Website and app development", description: DESCRIPTION })} />
       <div className="lpw" dangerouslySetInnerHTML={{ __html: landingHtml }} />
       <Footer />
       <LandingInit />

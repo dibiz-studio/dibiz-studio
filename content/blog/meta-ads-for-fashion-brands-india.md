@@ -1,6 +1,6 @@
 ---
 title: "Meta Ads for Fashion Brands in India: The 2026 Playbook"
-description: "A practical, step-by-step guide to running profitable Meta (Facebook and Instagram) ads for fashion and apparel D2C brands in India: account structure, creatives, budgets and scaling."
+description: "A step-by-step guide to profitable Meta (Facebook and Instagram) ads for fashion D2C brands in India: account structure, creatives, budgets and scaling."
 date: "2026-09-29"
 author: "Dibiz Studio Team"
 category: "Performance Marketing"
@@ -126,4 +126,4 @@ Ads bring people to your store. The store has to close the sale. If your cost pe
 
 Profitable Meta ads for fashion come down to a repeatable system: accurate tracking, clear numbers, a simple account, relentless creative testing and a website that converts. Get those right and budget becomes a lever you can pull with confidence rather than a gamble.
 
-If you would like a second pair of eyes on your account, our team at Dibiz Studio audits ads, creatives and websites for fashion and D2C brands. [See our services](/#services).
+If you would like a second pair of eyes on your account, our team at Dibiz Studio works on ads, creatives and websites for fashion and D2C brands. [See our services](/#services).

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { DEFAULT_OG_IMAGE } from "@/lib/seo";
+import { DEFAULT_OG_IMAGE, JsonLd } from "@/lib/seo";
+import { landingJsonLd } from "@/lib/landing-schema";
 import Footer from "@/components/Footer";
 import { landingHtml } from "./landing-html";
 import LandingInit from "./LandingInit";
@@ -7,7 +8,7 @@ import "./landing.css";
 
 const TITLE = "Content Production & Ad Film Studio in Mumbai";
 const DESCRIPTION =
-  "Meta ad creatives, ad films, UGC and creator content for D2C brands, written, shot and edited in-house. Watch ads we've made for XYXX, Fuaark, Signature and bloomastra, then plan your shoot on WhatsApp.";
+  "Meta ad creatives, ad films, UGC and creator content for D2C brands, shot and edited in-house in Mumbai. Watch ads we made for XYXX, Fuaark and Signature.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -28,6 +29,7 @@ export const metadata: Metadata = {
 export default function ContentProductionLanding() {
   return (
     <>
+      <JsonLd data={landingJsonLd({ html: landingHtml, path: "/content-production", name: "Content Production & Ad Films", serviceType: "Video and ad creative production", description: DESCRIPTION })} />
       <div className="lpc" dangerouslySetInnerHTML={{ __html: landingHtml }} />
       <Footer />
       <LandingInit />
