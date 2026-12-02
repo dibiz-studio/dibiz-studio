@@ -1,0 +1,21 @@
+# One click: Actions tab -> "Move Framer media to our site" -> Run workflow.
+# Downloads the images/videos still hosted on the old Framer site into public/media and commits the change.
+name: Move Framer media to our site
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  move:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/move-framer-media.mjs
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add -A public/media app components lib content
+          git diff --cached --quiet && echo "Nothing to commit" || (git commit -m "Serve images and videos from our own site instead of Framer" && git push)
