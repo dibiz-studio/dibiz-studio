@@ -16,7 +16,7 @@ export default function Solution() {
               loading="lazy"
               decoding="async"
               className="bg"
-              src="https://framerusercontent.com/images/QHwiFG8CdFS1wdIHWtWHvAuzLAM.jpg?scale-down-to=1024&width=3000&height=4500"
+              src="/media/QHwiFG8CdFS1wdIHWtWHvAuzLAM.jpg"
               alt=""
             />
             <div className="tag-cloud">

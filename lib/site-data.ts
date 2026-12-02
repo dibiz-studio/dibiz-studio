@@ -37,27 +37,27 @@ export const primaryNav = [
 // ---------- Homepage data ----------
 
 export const heroReelCol1Videos = [
-  "https://framerusercontent.com/assets/bw7GGTwsH197E4VzIJltPIrrr2w.mp4",
-  "https://framerusercontent.com/assets/hoCzNsWy2PHpZjoUQ5dBg4pJgss.mp4",
+  "/media/bw7GGTwsH197E4VzIJltPIrrr2w.mp4",
+  "/media/hoCzNsWy2PHpZjoUQ5dBg4pJgss.mp4",
 ];
 
 export const heroReelCol2Videos = [
-  "https://framerusercontent.com/assets/KuQ5zRvA2QxX1fSb76ksybRSv44.mp4",
-  "https://framerusercontent.com/assets/9ACZFk6VO9nicBZ5eRvfeFJjo.mp4",
+  "/media/KuQ5zRvA2QxX1fSb76ksybRSv44.mp4",
+  "/media/9ACZFk6VO9nicBZ5eRvfeFJjo.mp4",
 ];
 
 export const heroTrustAvatars = [
-  "https://framerusercontent.com/images/nfHihiND3hFVe8PsrYPUstbAcQ.jpg?width=2048&height=2048",
-  "https://framerusercontent.com/images/3I9yi7BmKFs7ilmb0ijcCQZSZfo.png?width=1024&height=1024",
-  "https://framerusercontent.com/images/CqJ0xMtE2jw5wg8qA63IwRzImN0.png?width=1024&height=1024",
-  "https://framerusercontent.com/images/vYFurv3Bhpru2Pn28GNGdN5WOk.png?width=896&height=1280",
+  "/media/nfHihiND3hFVe8PsrYPUstbAcQ.jpg",
+  "/media/3I9yi7BmKFs7ilmb0ijcCQZSZfo.png",
+  "/media/CqJ0xMtE2jw5wg8qA63IwRzImN0.png",
+  "/media/vYFurv3Bhpru2Pn28GNGdN5WOk.png",
 ];
 
 export const revealAvatars = [
-  "https://framerusercontent.com/images/nfHihiND3hFVe8PsrYPUstbAcQ.jpg?width=2048&height=2048",
-  "https://framerusercontent.com/images/3I9yi7BmKFs7ilmb0ijcCQZSZfo.png?width=1024&height=1024",
-  "https://framerusercontent.com/images/CqJ0xMtE2jw5wg8qA63IwRzImN0.png?width=1024&height=1024",
-  "https://framerusercontent.com/images/vYFurv3Bhpru2Pn28GNGdN5WOk.png?width=896&height=1280",
+  "/media/nfHihiND3hFVe8PsrYPUstbAcQ.jpg",
+  "/media/3I9yi7BmKFs7ilmb0ijcCQZSZfo.png",
+  "/media/CqJ0xMtE2jw5wg8qA63IwRzImN0.png",
+  "/media/vYFurv3Bhpru2Pn28GNGdN5WOk.png",
 ];
 
 export const solutionTags = [
@@ -102,38 +102,38 @@ export const services = [
 ];
 
 export const showcaseVideos = [
-  "https://framerusercontent.com/assets/2cRaGXoqp3li478ahynlBhHdFVY.mp4",
-  "https://framerusercontent.com/assets/y6h39yIDfAXzl69CR2hoZNLm6rU.mp4",
-  "https://framerusercontent.com/assets/fea9UlfgjDLjqT6Wu4glTZ3HiQw.mp4",
-  "https://framerusercontent.com/assets/dL2Vor2pVUbjU3Z4tUjk9dvjw7k.mp4",
-  "https://framerusercontent.com/assets/I3a2OqmMkXHOJAPYL4sGaNhloQ.mp4",
-  "https://framerusercontent.com/assets/FD15bMczRSZSR7S9sc0YjwnYAEI.mp4",
+  "/media/2cRaGXoqp3li478ahynlBhHdFVY.mp4",
+  "/media/y6h39yIDfAXzl69CR2hoZNLm6rU.mp4",
+  "/media/fea9UlfgjDLjqT6Wu4glTZ3HiQw.mp4",
+  "/media/dL2Vor2pVUbjU3Z4tUjk9dvjw7k.mp4",
+  "/media/I3a2OqmMkXHOJAPYL4sGaNhloQ.mp4",
+  "/media/FD15bMczRSZSR7S9sc0YjwnYAEI.mp4",
 ];
 
 export const brandLogos = [
    "/mindwise.png",
    "/zoukLogo.png",
    "/fuaarkLogo.png",
-  "https://framerusercontent.com/images/dWuG7k1iQ35t2GZRRGRBgoT7JA.png?width=720&height=291",
-  "https://framerusercontent.com/images/FtFBrOXGmBZEuSQdGrCX9DRZFys.png?width=1920&height=1080",
-  "https://framerusercontent.com/images/EKIg7UwGoNlP7sWXhlEICPVqQSw.png?width=600&height=173",
-  "https://framerusercontent.com/images/42uw6mAdV1cb0u4kNtCWunB84D0.png?width=562&height=146",
-  "https://framerusercontent.com/images/Tw1Q3rUISOWGx5PYiPbA9za0.png?width=220&height=143",
-  "https://framerusercontent.com/images/fW2oTFGlR1VMsN0jdrk2dz80U0.png?width=310&height=69",
-  "https://framerusercontent.com/images/scRuT5EB43drAGAD0XCb5LLyXI.png?width=420&height=267",
-  "https://framerusercontent.com/images/rotIrOEyR90yUNpNHJJK7N2DO4.png?width=2611&height=1440",
-  "https://framerusercontent.com/images/2TfVEtFuQqFPstaixiY074iP4XM.png?width=535&height=273",
-  "https://framerusercontent.com/images/3GVWCeQ3nV0VxQy4lkQRqnoejg.png?width=800&height=800",
-  "https://framerusercontent.com/images/eQMFC3BzVjQWLjudFIARb9ivDA8.png?width=562&height=146",
-  "https://framerusercontent.com/images/PanybpCnMAXRTAjbssfFuVp358.png?width=1080&height=1080",
-  "https://framerusercontent.com/images/gW2ts0Cp7QuvpCGyO7mxJYkHy0.png?width=535&height=273",
-  "https://framerusercontent.com/images/F0AMqzRJotPJXSpwXAUDohu1zQ.png?width=204&height=192",
-  "https://framerusercontent.com/images/SZa5Gv2tTc5qzQDS7keWZfIGU80.png?width=1023&height=330",
-  "https://framerusercontent.com/images/7vOqsI3iJJqYZ11ZtOIfHlWZg.png?width=200&height=58",
-  "https://framerusercontent.com/images/9pJTGCvgRz2YYvXsME5eOoF1zI.webp?width=2611&height=1440",
-  "https://framerusercontent.com/images/Hb21mCtV3oFIQvpAUbSwvFkAD78.png?width=200&height=58",
-  "https://framerusercontent.com/images/389TxZ93sTIafgLT8WJ0BS9LggA.png?width=1023&height=330",
-  "https://framerusercontent.com/images/ezIJTwfMinn0V9xrOOKg75Pg1M.png?width=447&height=447",
+  "/media/dWuG7k1iQ35t2GZRRGRBgoT7JA.png",
+  "/media/FtFBrOXGmBZEuSQdGrCX9DRZFys.png",
+  "/media/EKIg7UwGoNlP7sWXhlEICPVqQSw.png",
+  "/media/42uw6mAdV1cb0u4kNtCWunB84D0.png",
+  "/media/Tw1Q3rUISOWGx5PYiPbA9za0.png",
+  "/media/fW2oTFGlR1VMsN0jdrk2dz80U0.png",
+  "/media/scRuT5EB43drAGAD0XCb5LLyXI.png",
+  "/media/rotIrOEyR90yUNpNHJJK7N2DO4.png",
+  "/media/2TfVEtFuQqFPstaixiY074iP4XM.png",
+  "/media/3GVWCeQ3nV0VxQy4lkQRqnoejg.png",
+  "/media/eQMFC3BzVjQWLjudFIARb9ivDA8.png",
+  "/media/PanybpCnMAXRTAjbssfFuVp358.png",
+  "/media/gW2ts0Cp7QuvpCGyO7mxJYkHy0.png",
+  "/media/F0AMqzRJotPJXSpwXAUDohu1zQ.png",
+  "/media/SZa5Gv2tTc5qzQDS7keWZfIGU80.png",
+  "/media/7vOqsI3iJJqYZ11ZtOIfHlWZg.png",
+  "/media/9pJTGCvgRz2YYvXsME5eOoF1zI.webp",
+  "/media/Hb21mCtV3oFIQvpAUbSwvFkAD78.png",
+  "/media/389TxZ93sTIafgLT8WJ0BS9LggA.png",
+  "/media/ezIJTwfMinn0V9xrOOKg75Pg1M.png",
 ];
 
 export const howItWorksSteps = [
@@ -199,11 +199,11 @@ export const testimonials: Testimonial[] = [
 ];
 
 export const coverflowVideos = [
-  "https://framerusercontent.com/assets/f8thHMYrHUu8jnxsaIhcbTmcXWg.mp4",
-  "https://framerusercontent.com/assets/dL2Vor2pVUbjU3Z4tUjk9dvjw7k.mp4",
-  "https://framerusercontent.com/assets/I3a2OqmMkXHOJAPYL4sGaNhloQ.mp4",
-  "https://framerusercontent.com/assets/y6h39yIDfAXzl69CR2hoZNLm6rU.mp4",
-  "https://framerusercontent.com/assets/fea9UlfgjDLjqT6Wu4glTZ3HiQw.mp4",
+  "/media/f8thHMYrHUu8jnxsaIhcbTmcXWg.mp4",
+  "/media/dL2Vor2pVUbjU3Z4tUjk9dvjw7k.mp4",
+  "/media/I3a2OqmMkXHOJAPYL4sGaNhloQ.mp4",
+  "/media/y6h39yIDfAXzl69CR2hoZNLm6rU.mp4",
+  "/media/fea9UlfgjDLjqT6Wu4glTZ3HiQw.mp4",
 ];
 
 // ---------- Career page data ----------
