@@ -968,3 +968,68 @@ html:has(.lpg){scroll-padding-top:90px}
 
 /* Site footer below the landing page: keep its last line clear of the mobile bar. */
 @media (max-width:680px){html:has(.lpg) .footer{padding-bottom:84px}}
+
+/* Results by industry (growth page) */
+.lpg .ix{overflow:hidden}
+.lpg .ix-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:22px}
+.lpg .ix-acc{color:var(--accent)}
+.lpg .ix-nav{display:flex;gap:10px;flex-shrink:0}
+.lpg .ix-arrow{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--text);font-size:1.15rem;cursor:pointer;transition:background .2s,border-color .2s,transform .2s}
+.lpg .ix-arrow:hover{background:var(--accent);border-color:var(--accent);color:#1a0d02;transform:translateY(-2px)}
+.lpg .ix-arrow:disabled{opacity:.35;pointer-events:none}
+.lpg .ix-jumps{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px;margin-bottom:26px}
+.lpg .ix-jumps::-webkit-scrollbar{display:none}
+.lpg .ix-jump{flex-shrink:0;padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--muted);font:600 .86rem var(--body);cursor:pointer;transition:all .2s}
+.lpg .ix-jump:hover{color:var(--text);border-color:#4a443f}
+.lpg .ix-jump.on{background:var(--accent);border-color:var(--accent);color:#1a0d02}
+.lpg .ix-track{--gap:20px;display:flex;gap:var(--gap);overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;
+  padding:6px max(20px,calc((100% - 1180px)/2)) 30px;scroll-padding-inline:max(20px,calc((100% - 1180px)/2))}
+.lpg .ix-track::-webkit-scrollbar{display:none}
+.lpg .ix-card{position:relative;flex:0 0 calc((min(1180px,100vw - 40px) - 2*var(--gap))/3);scroll-snap-align:start;border-radius:26px;overflow:hidden;
+  background:var(--surface);border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .35s ease,border-color .35s,box-shadow .35s}
+.lpg .ix-card:hover{transform:translateY(-6px);border-color:color-mix(in srgb,var(--hue) 55%,var(--line));box-shadow:0 24px 60px -24px color-mix(in srgb,var(--hue) 45%,transparent)}
+.lpg .ix-vis{position:relative;height:210px;overflow:hidden;
+  background:radial-gradient(90% 120% at 88% 10%,color-mix(in srgb,var(--hue) 42%,transparent),transparent 62%),
+             radial-gradient(70% 90% at 0% 100%,color-mix(in srgb,var(--hue) 16%,transparent),transparent 70%),linear-gradient(160deg,#1c1a18,#0d0c0b)}
+.lpg .ix-grid{position:absolute;inset:0;opacity:.5;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:28px 28px;
+  -webkit-mask-image:radial-gradient(80% 90% at 80% 30%,#000,transparent 75%);mask-image:radial-gradient(80% 90% at 80% 30%,#000,transparent 75%)}
+.lpg .ix-glow{position:absolute;width:190px;height:190px;right:6%;top:-8%;border-radius:50%;background:var(--hue);filter:blur(70px);opacity:.35}
+.lpg .ix-ic{position:absolute;right:12%;top:10%;width:104px;height:104px;color:var(--hue);filter:drop-shadow(0 0 18px color-mix(in srgb,var(--hue) 70%,transparent));transition:transform .5s ease}
+.lpg .ix-card:hover .ix-ic{transform:scale(1.08) rotate(-4deg)}
+.lpg .ix-tile{position:absolute;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.06);backdrop-filter:blur(6px)}
+.lpg .ix-tile.t1{width:46px;height:72px;left:50%;top:13%;transform:rotate(-10deg)}
+.lpg .ix-tile.t1::after{content:"";position:absolute;inset:auto 10px 10px;height:6px;border-radius:3px;background:color-mix(in srgb,var(--hue) 70%,#fff 0%)}
+.lpg .ix-tile.t2{width:62px;height:40px;right:4%;top:52%;transform:rotate(6deg)}
+.lpg .ix-tile.t2::before{content:"";position:absolute;left:10px;right:22px;top:12px;height:5px;border-radius:3px;background:rgba(255,255,255,.35);box-shadow:0 11px 0 rgba(255,255,255,.18)}
+.lpg .ix-tag{position:absolute;top:16px;left:16px;padding:7px 14px;border-radius:999px;background:var(--accent);color:#1a0d02;font:700 .78rem var(--body);letter-spacing:.02em;box-shadow:0 6px 18px rgba(245,131,39,.35)}
+.lpg .ix-title{position:absolute;top:142px;left:20px;right:20px;font:700 1.12rem/1.3 var(--display);color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.lpg .ix-body{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1;border-top:1px solid var(--line)}
+.lpg .ix-lbl{font:700 .72rem var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+.lpg .ix-txt{margin:0 0 18px;min-height:0;color:var(--text);font-size:.96rem;line-height:1.55;min-height:4.65em}
+.lpg .ix-chips{list-style:none;display:flex;flex-wrap:wrap;gap:7px;margin:0 0 20px;padding:0}
+.lpg .ix-chips li{padding:6px 12px;border-radius:999px;background:#1f1d1b;border:1px solid var(--line);font-size:.8rem;color:#d9d4ce}
+.lpg .ix-foot{margin-top:auto;padding-top:16px;border-top:1px dashed var(--line)}
+.lpg .ix-res{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.lpg .ix-res div{text-align:center}
+.lpg .ix-res b{display:block;font:800 clamp(1.05rem,1.7vw,1.35rem) var(--display);color:var(--accent);white-space:nowrap}
+.lpg .ix-res span{display:block;margin-top:4px;font-size:.74rem;line-height:1.3;min-height:2.6em;color:var(--muted)}
+.lpg .ix-res .ix-kpi b{color:var(--accent)}
+@media (max-width:1024px){.lpg .ix-card{flex-basis:calc((100vw - 40px - var(--gap))/2)}}
+@media (max-width:680px){
+  .lpg .ix-head{align-items:flex-start}
+  .lpg .ix-nav{display:none}
+  .lpg .ix-track{--gap:14px}
+  .lpg .ix-card{flex-basis:84vw}
+  .lpg .ix-vis{height:190px}
+  .lpg .ix-title{top:122px;font-size:1.02rem}
+  .lpg .ix-ic{width:84px;height:84px}
+  .lpg .ix-tile{display:none}
+}
+@media (prefers-reduced-motion:reduce){.lpg .ix-track{scroll-behavior:auto}.lpg .ix-card,.lpg .ix-ic{transition:none}}
+/* when a card has a photo: photo fills the top, icon art steps back, title stays readable */
+.lpg .ix-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.lpg .ix-card:hover .ix-photo{transform:scale(1.05)}
+.lpg .ix-vis.has-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.35) 0%,rgba(10,10,10,.05) 30%,rgba(10,10,10,.55) 62%,rgba(10,10,10,.92) 100%)}
+.lpg .ix-vis.has-photo .ix-ic,.lpg .ix-vis.has-photo .ix-tile,.lpg .ix-vis.has-photo .ix-grid,.lpg .ix-vis.has-photo .ix-glow{display:none}
+.lpg .ix-card .ix-tag,.lpg .ix-card .ix-title{z-index:2}

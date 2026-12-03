@@ -249,14 +249,7 @@ window.REELS=[{"id": "Dcy9cfFITzG", "brand": "Fuaark", "title": "Ads people actu
 })();
 
 
-(function(){
-  var row=document.getElementById('ind-row');
-  document.querySelectorAll('.ind-btn').forEach(function(b){b.addEventListener('click',function(){
-    var c=row.querySelector('.ind');var step=c?c.getBoundingClientRect().width+20:300;
-    row.scrollBy({left:step*(+b.dataset.d),behavior:'smooth'});});});
-  document.querySelectorAll('.ind-more[data-tab]').forEach(function(a){a.addEventListener('click',function(){
-    var t=document.getElementById(a.dataset.tab);if(t)t.click();});});
-})();
+
 
 
 (function(){
@@ -270,6 +263,38 @@ window.REELS=[{"id": "Dcy9cfFITzG", "brand": "Fuaark", "title": "Ads people actu
   var sel = fresh ? ".sec-head,.res,.svc,.why,.step,.story,.cn-box,.wizard,.faq details,.final-box,.midcap,.wp,.inc,.cmp,.pcard,.feature" : ".cn-box";
   var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }); }, {rootMargin:"0px 0px -8% 0px"});
   Array.prototype.forEach.call(document.querySelectorAll(sel), function(el){ var i = el.parentElement ? Array.prototype.indexOf.call(el.parentElement.children, el) : 0; el.classList.add("rv"); el.style.transitionDelay = Math.min(i,4)*60 + "ms"; io.observe(el); });
+})();
+
+// Results by industry: arrows, industry chips and the active chip follow the carousel.
+(function () {
+  var sec = document.querySelector(".ix");
+  if (!sec || sec.dataset.ready) return;
+  sec.dataset.ready = "1";
+  var track = sec.querySelector(".ix-track");
+  var cards = [].slice.call(sec.querySelectorAll(".ix-card"));
+  var jumps = [].slice.call(sec.querySelectorAll(".ix-jump"));
+  var arrows = [].slice.call(sec.querySelectorAll(".ix-arrow"));
+  var step = function () { return cards[0].getBoundingClientRect().width + parseFloat(getComputedStyle(track).columnGap || 20); };
+  var go = function (el) { track.scrollTo({ left: el.offsetLeft - cards[0].offsetLeft, behavior: "smooth" }); };
+  var pinned = -1; // a chip the visitor picked near the end, where the carousel cannot scroll it to the front
+  ["wheel", "touchstart", "keydown"].forEach(function (ev) { track.addEventListener(ev, function () { pinned = -1; }, { passive: true }); });
+  arrows.forEach(function (b) {
+    b.addEventListener("click", function () { pinned = -1; track.scrollBy({ left: step() * Number(b.dataset.dir), behavior: "smooth" }); });
+  });
+  jumps.forEach(function (b) {
+    b.addEventListener("click", function () { var el = document.getElementById(b.dataset.to); pinned = jumps.indexOf(b); if (el) go(el); });
+  });
+  var sync = function () {
+    var i = Math.round(track.scrollLeft / step());
+    i = Math.max(0, Math.min(cards.length - 1, i));
+    if (pinned > i && track.scrollLeft + track.clientWidth > track.scrollWidth - 4) i = pinned;
+    jumps.forEach(function (b, k) { b.classList.toggle("on", k === i); });
+    var active = jumps[i]; if (active && active.scrollIntoView) active.parentNode.scrollTo({ left: active.offsetLeft - 20, behavior: "smooth" });
+    arrows[0].disabled = track.scrollLeft < 4;
+    arrows[1].disabled = track.scrollLeft + track.clientWidth > track.scrollWidth - 4;
+  };
+  var t; track.addEventListener("scroll", function () { clearTimeout(t); t = setTimeout(sync, 80); }, { passive: true });
+  sync();
 })();
 
 }
