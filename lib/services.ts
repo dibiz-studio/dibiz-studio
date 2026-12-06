@@ -27,7 +27,7 @@ export const servicePages: ServicePage[] = [
     landingPage: "/content-production",
     category: "Content Production",
     navLabel: "Content Production",
-    img: "/content-production.png",
+    img: "/content-production-opt.jpg",
     metaTitle: "Content Production & Ad Creatives Agency in Mumbai",
     metaDescription:
       "Ad creatives, UGC videos, reels and brand shoots for D2C and fashion brands, built to test hooks and angles so you learn what actually sells. Mumbai-based, working across India.",
@@ -69,7 +69,7 @@ export const servicePages: ServicePage[] = [
     landingPage: "/growth-marketing",
     category: "Performance Marketing",
     navLabel: "Performance Marketing",
-    img: "/performance-marketing.png",
+    img: "/performance-marketing-opt.jpg",
     metaTitle: "Performance Marketing Agency for D2C Brands | Meta & Google Ads",
     metaDescription:
       "Meta and Google ads for D2C and fashion brands in India. We test fast, scale only proven winners, and set clear CAC, ROAS and payback targets before spending more.",
@@ -111,7 +111,7 @@ export const servicePages: ServicePage[] = [
     landingPage: "/web-development",
     category: "Website & App Development",
     navLabel: "Website & App Development",
-    img: "/website-app.png",
+    img: "/website-app-opt.jpg",
     metaTitle: "Shopify & Custom Website Development for D2C Brands",
     metaDescription:
       "Fast, conversion-first Shopify stores, custom Next.js websites and web apps for D2C brands in India. We design buying journeys that help customers decide faster.",
@@ -152,7 +152,7 @@ export const servicePages: ServicePage[] = [
     slug: "brand-community",
     category: "Brand & Community",
     navLabel: "Brand & Community",
-    img: "/brand-community.png",
+    img: "/brand-community-opt.jpg",
     metaTitle: "Brand Building & Community Marketing for D2C Brands",
     metaDescription:
       "Brand positioning, influencer marketing and community building on Instagram and WhatsApp for D2C brands in India. Earn trust before you try to capture demand.",

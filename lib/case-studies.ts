@@ -59,7 +59,7 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: "signature",
     brand: "Signature",
-    logo: "/clients/signature.png",
+    logo: "/clients/signature.webp",
     services: ["Brand & Community", "Content Production", "Performance Marketing", "Website & App Development"],
     brief: "A brand looking for one partner to run positioning, content, ads and the website together.",
     work: [
@@ -89,7 +89,7 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: "fuaark",
     brand: "Fuaark",
-    logo: "/clients/fuaark.png",
+    logo: "/clients/fuaark.webp",
     services: ["Content Production", "Performance Marketing"],
     brief: "A brand that wanted stronger brand recall from its top-of-funnel Meta ads.",
     work: [

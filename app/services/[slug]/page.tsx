@@ -16,7 +16,8 @@ type Props = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return servicePages.map((p) => ({ slug: p.slug }));
+  // Topics with their own landing page redirect there (next.config.ts), so only the others get a page here.
+  return servicePages.filter((p) => !p.landingPage).map((p) => ({ slug: p.slug }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

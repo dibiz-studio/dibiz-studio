@@ -18,6 +18,7 @@ function ReelColumn({ videos, slow, colRef }: { videos: string[]; slow?: boolean
                 playsInline
                 autoPlay={isEager}
                 preload={isEager ? "auto" : "none"}
+                poster={src.replace(/\.mp4$/, ".webp")}
                 src={isEager ? src : undefined}
                 data-src={isEager ? undefined : src}
               />
@@ -63,16 +64,17 @@ export default function Hero() {
       <div className="container-x hero-inner">
         <div className="hero-grid">
           <div className="hero-text-col">
-            <span className="hero-eyebrow">
-              <span className="pulse-dot" /> Social-First D2C Growth Studio · Mumbai
-            </span>
-            <h1 className="hero-title font-display">
+            {/* The page's main heading (H1) carries the search keyword; the big line below is the visual headline. */}
+            <h1 className="hero-eyebrow" style={{ marginTop: 0 }}>
+              <span className="pulse-dot" /> D2C Marketing &amp; Growth Agency in Mumbai
+            </h1>
+            <p className="hero-title font-display">
               Scaling <span className="brand-highlight">Brands<span className="mega" aria-hidden="true">📣</span></span>
               <br />
               via Content
               <br />
               &amp; Tech.
-            </h1>
+            </p>
             <div className="hero-trust" style={{ flexWrap: "nowrap", gap: "clamp(0.75rem, 3vw, 1.1rem)" }}>
               <div className="hero-trust-avatars" style={{ flexShrink: 0 }}>
                 {testimonials.map((t, i) => (

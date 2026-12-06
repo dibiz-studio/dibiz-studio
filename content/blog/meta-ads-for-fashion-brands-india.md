@@ -6,7 +6,7 @@ author: "Dibiz Studio Team"
 category: "Performance Marketing"
 tags: ["meta ads", "fashion marketing", "d2c india", "instagram ads", "roas"]
 featured: false
-cover: "/blog/meta-ads-for-fashion-brands-india.png"
+cover: "/blog/meta-ads-for-fashion-brands-india-opt.jpg"
 coverAlt: "Fashion brand ad creatives on a phone screen"
 faqs:
   - q: "How much budget does a fashion brand need to start Meta ads in India?"

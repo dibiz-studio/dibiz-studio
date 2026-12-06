@@ -11,6 +11,7 @@ import LogoMarquee from "@/components/home/LogoMarquee";
 import HowItWorks from "@/components/home/HowItWorks";
 import Testimonials from "@/components/home/Testimonials";
 import ResultsCoverflow from "@/components/home/ResultsCoverflow";
+import LatestGuides from "@/components/home/LatestGuides";
 
 // Title and description come from the root layout defaults; this pins the canonical URL.
 export const metadata: Metadata = {
@@ -31,6 +32,7 @@ export default function HomePage() {
       <HowItWorks />
       <Testimonials />
       <ResultsCoverflow />
+      <LatestGuides />
       <CtaSection heading="Ready to fix the leaks and scale with confidence?" />
       <Footer />
     </>

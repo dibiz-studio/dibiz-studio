@@ -27,7 +27,7 @@ export const waMessages = {
 
 export const primaryNav = [
   { label: "Home", href: "/" },
-  { label: "About", href: "/#about" },
+  { label: "About", href: "/about" },
   { label: "Services", href: "/services" },
   { label: "Work", href: "/case-studies" },
   { label: "Blog", href: "/blog" },
@@ -36,28 +36,29 @@ export const primaryNav = [
 
 // ---------- Homepage data ----------
 
+// Hero reels: short, light 14-second loops (each has a .webp poster with the same name, shown while it loads).
 export const heroReelCol1Videos = [
-  "/media/bw7GGTwsH197E4VzIJltPIrrr2w.mp4",
-  "/media/hoCzNsWy2PHpZjoUQ5dBg4pJgss.mp4",
+  "/media/hero-1.mp4",
+  "/media/hero-2.mp4",
 ];
 
 export const heroReelCol2Videos = [
-  "/media/KuQ5zRvA2QxX1fSb76ksybRSv44.mp4",
-  "/media/9ACZFk6VO9nicBZ5eRvfeFJjo.mp4",
+  "/media/hero-3.mp4",
+  "/media/hero-4.mp4",
 ];
 
 export const heroTrustAvatars = [
-  "/media/nfHihiND3hFVe8PsrYPUstbAcQ.jpg",
-  "/media/3I9yi7BmKFs7ilmb0ijcCQZSZfo.png",
-  "/media/CqJ0xMtE2jw5wg8qA63IwRzImN0.png",
-  "/media/vYFurv3Bhpru2Pn28GNGdN5WOk.png",
+  "/media/nfHihiND3hFVe8PsrYPUstbAcQ-opt.jpg",
+  "/media/3I9yi7BmKFs7ilmb0ijcCQZSZfo-opt.jpg",
+  "/media/CqJ0xMtE2jw5wg8qA63IwRzImN0-opt.jpg",
+  "/media/vYFurv3Bhpru2Pn28GNGdN5WOk-opt.jpg",
 ];
 
 export const revealAvatars = [
-  "/media/nfHihiND3hFVe8PsrYPUstbAcQ.jpg",
-  "/media/3I9yi7BmKFs7ilmb0ijcCQZSZfo.png",
-  "/media/CqJ0xMtE2jw5wg8qA63IwRzImN0.png",
-  "/media/vYFurv3Bhpru2Pn28GNGdN5WOk.png",
+  "/media/nfHihiND3hFVe8PsrYPUstbAcQ-opt.jpg",
+  "/media/3I9yi7BmKFs7ilmb0ijcCQZSZfo-opt.jpg",
+  "/media/CqJ0xMtE2jw5wg8qA63IwRzImN0-opt.jpg",
+  "/media/vYFurv3Bhpru2Pn28GNGdN5WOk-opt.jpg",
 ];
 
 export const solutionTags = [
@@ -76,25 +77,25 @@ export const solutionTags = [
 
 export const services = [
   {
-    img: "/content-production.png",
+    img: "/content-production-opt.jpg",
     icon: "document",
     title: "Content Production",
     desc: "Content built to test decisions — not just look good. Different hooks, angles, and narratives to identify what actually persuades customers.",
   },
   {
-    img: "/performance-marketing.png",
+    img: "/performance-marketing-opt.jpg",
     icon: "chart",
     title: "Performance Marketing",
     desc: "We scale only what has proven demand. Spend follows clarity — so ads amplify winners instead of funding experiments.",
   },
   {
-    img: "/website-app.png",
+    img: "/website-app-opt.jpg",
     icon: "monitor",
     title: "Website & App Development",
     desc: "We design buying journeys, not pages. Clear messaging, reduced friction, and structure that helps customers decide faster.",
   },
   {
-    img: "/brand-community.png",
+    img: "/brand-community-opt.jpg",
     icon: "badge",
     title: "Brand & Community",
     desc: "We help brands earn trust before they try to capture demand. Positioning, audience language, and conversations that make people care — not just follow.",
@@ -112,8 +113,8 @@ export const showcaseVideos = [
 
 export const brandLogos = [
    "/mindwise.png",
-   "/zoukLogo.png",
-   "/fuaarkLogo.png",
+   "/zoukLogo.webp",
+   "/fuaarkLogo.webp",
   "/media/dWuG7k1iQ35t2GZRRGRBgoT7JA.png",
   "/media/FtFBrOXGmBZEuSQdGrCX9DRZFys.png",
   "/media/EKIg7UwGoNlP7sWXhlEICPVqQSw.png",
@@ -194,7 +195,7 @@ export const testimonials: Testimonial[] = [
     hook: "Your end-to-end growth partner",
     name: "Team ✓",
     role: "Signature",
-    img: "/SignatureeLogo.png",
+    img: "/SignatureeLogo.webp",
   },
 ];
 

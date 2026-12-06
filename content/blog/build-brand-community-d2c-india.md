@@ -5,7 +5,7 @@ date: "2026-09-26"
 author: "Dibiz Studio Team"
 category: "Brand & Community"
 tags: ["brand building", "community marketing", "d2c india", "instagram", "whatsapp marketing", "positioning"]
-cover: "/blog/build-brand-community-d2c-india.png"
+cover: "/blog/build-brand-community-d2c-india-opt.jpg"
 coverAlt: "A brand community engaging with content on their phones"
 faqs:
   - q: "What is the difference between followers and a community?"

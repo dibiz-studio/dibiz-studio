@@ -16,25 +16,25 @@ export const SITE = {
 export const SERVICES = [
   {
     name: "Content Production",
-    image: "/content-production.png",
+    image: "/content-production-opt.jpg",
     icon: "content",
     blurb: "Hooks, UGC and ad creatives that actually persuade.",
   },
   {
     name: "Performance Marketing",
-    image: "/performance-marketing.png",
+    image: "/performance-marketing-opt.jpg",
     icon: "growth",
     blurb: "Meta & Google ads that scale proven winners.",
   },
   {
     name: "Website & App Development",
-    image: "/website-app.png",
+    image: "/website-app-opt.jpg",
     icon: "web",
     blurb: "Fast, conversion-first stores and web apps.",
   },
   {
     name: "Brand & Community",
-    image: "/brand-community.png",
+    image: "/brand-community-opt.jpg",
     icon: "brand",
     blurb: "Positioning and communities that make people care.",
   },

@@ -43,7 +43,7 @@ export default function Header() {
     <header className={scrolled ? "scrolled" : ""}>
       <div className="container-x header-inner">
         <Link href="/">
-  <img src="/logoo.png" alt="Dibiz Studio" style={{ height: "2rem", width: "auto" }} />
+  <img src="/logoo.webp" alt="Dibiz Studio" width={117} height={96} style={{ height: "2rem", width: "auto" }} />
 </Link>
         <nav className="nav-pill">
           {primaryNav.map((item) => (

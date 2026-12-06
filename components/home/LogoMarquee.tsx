@@ -4,8 +4,8 @@ import { brandLogos } from "@/lib/site-data";
 // Alt text for logos whose brand we know from the file name; the rest get a generic label.
 const LOGO_NAMES: Record<string, string> = {
   "/mindwise.png": "Mindwise",
-  "/zoukLogo.png": "Zouk",
-  "/fuaarkLogo.png": "Fuaark",
+  "/zoukLogo.webp": "Zouk",
+  "/fuaarkLogo.webp": "Fuaark",
 };
 const logoAlt = (src: string) =>
   LOGO_NAMES[src] ? `${LOGO_NAMES[src]} logo, a Dibiz Studio client` : "Dibiz Studio client brand logo";

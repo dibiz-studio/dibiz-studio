@@ -25,8 +25,8 @@ export const metadata: Metadata = {
 // and one duplicate upload. Matched by the image ID in the Framer URL.
 const HIDDEN_LOGOS = [
   "/mindwise.png",
-  "/zoukLogo.png",
-  "/fuaarkLogo.png",
+  "/zoukLogo.webp",
+  "/fuaarkLogo.webp",
   "Tw1Q3rUISOWGx5PYiPbA9za0", // bloomastra (has its own case study)
   "eQMFC3BzVjQWLjudFIARb9ivDA8", // Aayush, second copy of the same logo
 ];

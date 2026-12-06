@@ -5,7 +5,7 @@ date: "2026-09-22"
 author: "Dibiz Studio Team"
 category: "Performance Marketing"
 tags: ["roas", "d2c india", "meta ads", "google ads", "conversion rate"]
-cover: "/blog/why-d2c-roas-is-low.png"
+cover: "/blog/why-d2c-roas-is-low-opt.jpg"
 coverAlt: "Dashboard showing return on ad spend metrics"
 faqs:
   - q: "What is a good ROAS for a D2C brand in India?"

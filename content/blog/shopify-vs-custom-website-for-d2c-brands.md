@@ -6,7 +6,7 @@ author: "Dibiz Studio Team"
 category: "Website & App Development"
 tags: ["website development", "shopify", "next.js", "d2c india", "ecommerce website", "cro"]
 featured: true
-cover: "/blog/shopify-vs-custom-website-for-d2c-brands.png"
+cover: "/blog/shopify-vs-custom-website-for-d2c-brands-opt.jpg"
 coverAlt: "Illustration of a D2C ecommerce website on a browser window"
 faqs:
   - q: "Is Shopify good enough for a D2C brand in India?"

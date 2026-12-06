@@ -16,7 +16,7 @@ export default function Solution() {
               loading="lazy"
               decoding="async"
               className="bg"
-              src="/media/QHwiFG8CdFS1wdIHWtWHvAuzLAM.jpg"
+              src="/media/QHwiFG8CdFS1wdIHWtWHvAuzLAM-opt.jpg"
               alt=""
             />
             <div className="tag-cloud">
