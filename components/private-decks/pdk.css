@@ -1,0 +1,135 @@
+/* Private decks (client viewer + admin). Every rule is scoped under .pdk so nothing leaks into the site. */
+.pdk{--bg:#0b0a09;--s1:#141210;--s2:#1c1916;--s3:#24201c;--line:#2c2723;--ink:#f3eee7;--mut:#a39b92;--or:#f58327;--or2:#ffb27a;--ok:#3ecf7a;--warn:#f5c04a;--bad:#ff6b5e;--disp:"Unbounded",system-ui,sans-serif;--sans:"Inter",system-ui,sans-serif;background:var(--bg);color:var(--ink);font:15px/1.55 var(--sans);min-height:100vh;-webkit-font-smoothing:antialiased;color-scheme:dark}
+.pdk *{box-sizing:border-box;min-width:0}
+.pdk button,.pdk input,.pdk select,.pdk textarea{font:inherit;color:inherit}
+.pdk a{color:var(--or2)}
+.pdk .wrap{width:min(1180px,100% - 32px);margin-inline:auto}
+.pdk .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--s2);cursor:pointer;font-weight:600;font-size:14px;white-space:nowrap;text-decoration:none;color:var(--ink);transition:background .15s,border-color .15s}
+.pdk .btn:hover{border-color:#4a433d;background:var(--s3)}
+.pdk .btn.or{background:var(--or);border-color:var(--or);color:#1a0d02}
+.pdk .btn.or:hover{background:#ff9440}
+.pdk .btn.sm{min-height:32px;padding:0 12px;font-size:12.5px}
+.pdk .btn.ghost{background:transparent}
+.pdk .btn.bad{color:var(--bad)}
+.pdk .btn:disabled{opacity:.45;cursor:not-allowed}
+.pdk :focus-visible{outline:2px solid var(--or);outline-offset:2px}
+.pdk .inp{width:100%;min-height:44px;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--s2)}
+.pdk .inp:focus{border-color:var(--or);outline:none}
+.pdk textarea.inp{min-height:300px;resize:vertical;line-height:1.55;font-size:14px}
+.pdk label.l,.pdk .l{display:block;font-weight:600;font-size:13px;margin-bottom:6px}
+.pdk .hint{font-size:12.5px;color:var(--mut)}
+.pdk .card{background:var(--s1);border:1px solid var(--line);border-radius:18px}
+.pdk .pill{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:600;border:1px solid}
+.pdk .pill.ok{color:var(--ok);border-color:rgba(62,207,122,.4);background:rgba(62,207,122,.08)}
+.pdk .pill.warn{color:var(--warn);border-color:rgba(245,192,74,.4);background:rgba(245,192,74,.08)}
+.pdk .pill.bad{color:var(--bad);border-color:rgba(255,107,94,.4);background:rgba(255,107,94,.08)}
+.pdk .dot{width:7px;height:7px;border-radius:50%;background:currentColor}
+.pdk .err{min-height:22px;color:var(--bad);font-size:13.5px;margin:10px 0 0}
+.pdk .logo{display:inline-flex;align-items:center;gap:10px;font:800 22px var(--disp);letter-spacing:-.02em}
+.pdk .logo i{width:34px;height:34px;border-radius:10px;background:var(--or);display:grid;place-items:center;color:#1a0d02;font-style:normal;font-size:15px}
+
+/* client gate */
+.pdk .gate{min-height:100vh;display:grid;place-items:center;padding:40px 16px;background:radial-gradient(60% 50% at 50% 0%,rgba(245,131,39,.12),transparent 70%)}
+.pdk .gate .box{width:min(440px,100%);text-align:center}
+.pdk .gate h1{font:700 26px/1.2 var(--disp);margin:26px 0 10px;letter-spacing:-.02em}
+.pdk .gate p{color:var(--mut);margin:0 0 24px}
+.pdk .code{font:600 22px var(--sans);letter-spacing:.18em;text-align:center;text-transform:uppercase}
+.pdk .gate .foot{margin-top:28px;font-size:12.5px;color:var(--mut)}
+.pdk .list{display:grid;gap:10px;text-align:left;margin-top:8px}
+.pdk .deckbtn{display:flex;align-items:center;gap:14px;padding:16px;border-radius:14px;border:1px solid var(--line);background:var(--s2);cursor:pointer;width:100%;text-align:left}
+.pdk .deckbtn:hover{border-color:var(--or)}
+.pdk .deckbtn .ic{width:42px;height:42px;border-radius:12px;background:rgba(245,131,39,.14);color:var(--or2);display:grid;place-items:center;font-weight:700;flex:none}
+.pdk .deckbtn b{display:block}
+.pdk .deckbtn small{color:var(--mut)}
+
+/* viewer */
+.pdk .viewer{position:fixed;inset:0;z-index:200;background:#000;display:flex;flex-direction:column}
+.pdk .vbar{display:flex;align-items:center;gap:12px;padding:10px 16px;padding-top:max(10px,env(safe-area-inset-top));background:#0d0c0b;border-bottom:1px solid var(--line);flex:none}
+.pdk .vbar .t{font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pdk .vbar .tm{margin-left:auto;font-variant-numeric:tabular-nums;color:var(--mut);font-size:13px}
+.pdk .stage{position:relative;flex:1;overflow:hidden;display:grid;place-items:center;user-select:none;-webkit-user-select:none}
+.pdk .stage iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#111}
+.pdk .wm{position:absolute;inset:0;pointer-events:none;z-index:5;opacity:.3}
+.pdk .shade{position:absolute;inset:0;z-index:8;background:rgba(10,10,10,.92);backdrop-filter:blur(18px);display:grid;place-items:center;text-align:center;padding:20px;cursor:pointer;border:0;color:var(--ink);width:100%}
+.pdk .shade b{font:700 20px var(--disp)}
+.pdk .empty{color:var(--mut);text-align:center;padding:30px;max-width:520px}
+
+/* admin */
+.pdk .login{min-height:100vh;display:grid;place-items:center;padding:40px 16px}
+.pdk .login .card{width:min(400px,100%);padding:26px}
+.pdk .adm{padding:28px 0 80px}
+.pdk .ahead{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.pdk .ahead h1{font:700 26px var(--disp);margin:0;letter-spacing:-.02em}
+.pdk .tabs{display:flex;gap:6px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.pdk .tabs button{background:none;border:0;padding:10px 14px;font-weight:600;color:var(--mut);cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px}
+.pdk .tabs button.on{color:var(--ink);border-color:var(--or)}
+.pdk .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:20px}
+.pdk .stats div{padding:14px 16px}
+.pdk .stats b{display:block;font:700 24px var(--disp)}
+.pdk .stats span{font-size:12.5px;color:var(--mut)}
+.pdk .person{padding:16px 18px;margin-bottom:12px}
+.pdk .ptop{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.pdk .ptop h3{margin:0;font-size:16px}
+.pdk .codebox{font:600 14px var(--sans);letter-spacing:.12em;background:var(--s2);border:1px solid var(--line);border-radius:8px;padding:3px 10px}
+.pdk .meta{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mut);margin:10px 0}
+.pdk .meta b{color:var(--ink);font-weight:600}
+.pdk .linkbtn{background:none;border:0;padding:0;color:var(--or2);text-decoration:underline;cursor:pointer;font-size:12px}
+.pdk .links{display:grid;gap:8px;margin:10px 0}
+.pdk .lrow{display:flex;align-items:center;gap:10px;background:var(--s2);border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.pdk .lrow span{font-size:13px;font-weight:600;flex:none;width:150px}
+.pdk .lrow code{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12.5px;color:var(--mut)}
+.pdk .acts{display:flex;flex-wrap:wrap;gap:6px}
+.pdk .log{margin-top:10px;border-top:1px solid var(--line);padding-top:10px;font-size:12.5px;color:var(--mut);max-height:180px;overflow:auto}
+.pdk .log div{padding:3px 0;border-bottom:1px dashed var(--line)}
+.pdk .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pdk .form{padding:20px}
+.pdk .form h2,.pdk .mtitle{font:700 17px var(--disp);margin:0 0 16px}
+.pdk .chk{display:flex;flex-wrap:wrap;gap:8px}
+.pdk .chk label{display:flex;align-items:center;gap:8px;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--s2);cursor:pointer;font-size:13.5px}
+.pdk .chk input{accent-color:var(--or)}
+.pdk .deck{padding:18px;margin-bottom:12px}
+.pdk .deck h3{margin:0 0 4px;font-size:16px}
+.pdk .deck .row{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.pdk .deck .row .inp{flex:1 1 280px}
+.pdk .note{background:#1d150c;border:1px dashed #5a3d1d;border-radius:12px;padding:12px 14px;font-size:13px;color:#e8d3bd;margin-bottom:16px}
+.pdk .tplgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:16px;align-items:start}
+.pdk .phs{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}
+.pdk .phs button{border:1px dashed #5a3d1d;background:#1d150c;color:var(--or2);border-radius:8px;padding:4px 9px;font-size:12.5px;cursor:pointer}
+.pdk .mail{background:#f7f5f2;color:#1d1a17;border-radius:14px;overflow:hidden}
+.pdk .mail .mh{padding:12px 16px;border-bottom:1px solid #e3ddd6;font-size:13px;color:#5d554e}
+.pdk .mail .mh b{color:#1d1a17}
+.pdk .mail .mb{padding:16px;white-space:pre-wrap;font-size:14px;line-height:1.6;word-break:break-word}
+.pdk .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#111;padding:10px 18px;border-radius:999px;font-weight:600;font-size:14px;z-index:300;pointer-events:none}
+.pdk .modal{position:fixed;inset:0;z-index:250;background:rgba(0,0,0,.6);display:grid;place-items:center;padding:16px;overflow-y:auto;overscroll-behavior:contain}
+.pdk .modal .card{width:min(560px,100%);padding:22px;margin:auto}
+@media (max-width:860px){.pdk .tplgrid{grid-template-columns:1fr}}
+@media (max-width:760px){.pdk .stats{grid-template-columns:1fr 1fr}.pdk .grid2{grid-template-columns:1fr}.pdk .lrow span{width:auto}.pdk .lrow{flex-wrap:wrap}.pdk .lrow code{flex-basis:100%;order:3}}
+@media (max-width:600px){
+  .pdk .adm{padding:18px 0 60px}
+  .pdk .ahead{align-items:center}
+  .pdk .ahead h1{font-size:22px}
+  .pdk .ahead>div:last-child{width:100%;display:flex;gap:8px}
+  .pdk .ahead>div:last-child .btn{flex:1}
+  .pdk .stats{gap:8px}.pdk .stats div{padding:12px}.pdk .stats b{font-size:20px}
+  .pdk .tabs{overflow-x:auto;scrollbar-width:none}.pdk .tabs button{flex:none;padding:10px 12px}
+  .pdk .person{padding:14px}
+  .pdk .ptop h3{flex-basis:100%}
+  .pdk .ptop .sendmail{margin-left:0!important;width:100%;min-height:42px;order:5}
+  .pdk .meta{flex-direction:column;gap:4px}
+  .pdk .lrow{padding:10px}
+  .pdk .lrow .btn{flex:1}
+  .pdk .acts .btn{flex:1 1 calc(50% - 6px)}
+  .pdk .modal{place-items:end center;padding:0}
+  .pdk .modal .card{width:100%;border-radius:20px 20px 0 0;margin:auto 0 0;padding:20px 16px calc(20px + env(safe-area-inset-bottom))}
+  .pdk .form{padding:16px}
+  .pdk .deck{padding:14px}
+  .pdk .deck .row .btn{width:100%}
+  .pdk textarea.inp{min-height:260px}
+  .pdk .vbar{padding:8px 10px;gap:8px}
+  .pdk .vbar .t{font-size:14px}
+  .pdk .vbar .tm{font-size:12px}
+  .pdk .gate h1{font-size:22px}
+}
+@media print{.pdk{display:none!important}}
+.pdk .mail .msig{padding:0 16px 18px;background:transparent;color:#1d1a17;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.5}
+.pdk .mail .msig p{white-space:normal}

@@ -18,6 +18,8 @@ export default function FloatingWhatsApp() {
   const path = usePathname() ?? "/";
   // Career page visitors are job seekers, not clients.
   if (path.startsWith("/career")) return null;
+  // Private decks and the admin are not public pages.
+  if (path.startsWith("/d/") || path === "/decks" || path.startsWith("/admin")) return null;
   // The landing pages have their own WhatsApp button and mobile bar.
   if (["/web-development", "/growth-marketing", "/content-production"].some((p) => path.startsWith(p))) return null;
 
