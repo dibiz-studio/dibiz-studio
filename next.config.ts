@@ -16,6 +16,14 @@ const nextConfig: NextConfig = {
       { source: "/careers", destination: "/career", permanent: true },
       { source: "/work", destination: "/case-studies", permanent: true },
       { source: "/portfolio", destination: "/case-studies", permanent: true },
+      // Old URLs reported as 404 in Search Console (Dec 2026).
+      { source: "/review", destination: "/", permanent: true },
+      { source: "/reviews", destination: "/", permanent: true },
+      { source: "/service-detaits-single", destination: "/services", permanent: true },
+      { source: "/service-details-single", destination: "/services", permanent: true },
+      { source: "/blog/shopify-vs-custom-website", destination: "/blog/shopify-vs-custom-website-for-d2c-brands", permanent: true },
+      { source: "/blog/5-best-ai-tools-for-marketing-2026", destination: "/blog", permanent: true },
+      { source: "/blog/search", destination: "/blog", permanent: true },
     ];
   },
 };
