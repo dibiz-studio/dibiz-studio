@@ -24,6 +24,8 @@ const nextConfig: NextConfig = {
       { source: "/blog/shopify-vs-custom-website", destination: "/blog/shopify-vs-custom-website-for-d2c-brands", permanent: true },
       { source: "/blog/5-best-ai-tools-for-marketing-2026", destination: "/blog", permanent: true },
       { source: "/blog/search", destination: "/blog", permanent: true },
+      { source: "/blog/ai-agents-2026", destination: "/blog", permanent: true },
+      { source: "/blog/how-ai-agents-are-changing-business-operations", destination: "/blog", permanent: true },
     ];
   },
 };

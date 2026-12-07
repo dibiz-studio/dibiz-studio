@@ -50,6 +50,8 @@ export function siteJsonLd() {
       "@type": ["Organization", "ProfessionalService"],
       "@id": ORG_ID,
       name: SEO.name,
+      // Other names people search for us by (brand searches in Search Console).
+      alternateName: ["Dibiz", "Dibiz Solution", "Dibiz Solutions"],
       url: SEO.url,
       logo: SITE.logo,
       image: SITE.logo,
@@ -85,6 +87,7 @@ export function siteJsonLd() {
       "@type": "WebSite",
       "@id": `${SEO.url}/#website`,
       name: SEO.name,
+      alternateName: "Dibiz",
       url: SEO.url,
       inLanguage: "en-IN",
       publisher: { "@id": ORG_ID },
