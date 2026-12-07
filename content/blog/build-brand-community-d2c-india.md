@@ -122,4 +122,4 @@ Followers are a vanity metric. Track signals that show real connection:
 
 Community is built slowly, then pays off quickly. Clear positioning, your customers' language, content that invites participation and genuine conversations compound over time into a brand people choose again and again, and ads that work harder because people already trust you.
 
-At Dibiz Studio, we help D2C brands find their positioning, shape their voice and build communities that make people care, not just follow. [Talk to us about your brand](https://calendly.com/snigdhasingh-dibizsolution/discovery-call).
+At Dibiz Studio, we help D2C brands find their positioning, shape their voice and build communities that make people care, not just follow. [See our brand & community service](/services/brand-community) or [talk to us about your brand](https://calendly.com/snigdhasingh-dibizsolution/discovery-call).

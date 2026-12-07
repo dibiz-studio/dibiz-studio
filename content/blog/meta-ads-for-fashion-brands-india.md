@@ -1,6 +1,7 @@
 ---
 title: "Meta Ads for Fashion Brands in India: The 2026 Playbook"
-description: "A step-by-step guide to profitable Meta (Facebook and Instagram) ads for fashion D2C brands in India: account structure, creatives, budgets and scaling."
+description: "A step-by-step guide to profitable Meta ads for fashion D2C brands in India: account structure, creatives, budgets, scaling and choosing an agency."
+updated: "2026-12-07"
 date: "2026-09-29"
 author: "Dibiz Studio Team"
 category: "Performance Marketing"
@@ -17,9 +18,13 @@ faqs:
     a: "Watch the numbers rather than the calendar. When frequency climbs and click-through rate drops on a winning ad, it is fatiguing. For most fashion brands spending steadily, that means adding new creatives every one to two weeks."
   - q: "What works better for fashion: images, carousels or video?"
     a: "Short vertical video (Reels format) usually drives the best discovery for fashion, while carousels work well for retargeting and collection launches. Test all three, but make video your default."
+  - q: "Should a fashion brand hire a Meta ads agency or run ads in-house?"
+    a: "If you can produce new creatives every week and have someone who reads the numbers daily, in-house can work. Most growing fashion brands hire an agency when creative output and testing discipline become the bottleneck. Look for a team that makes creatives as well as runs the account."
+  - q: "How do Meta ads agencies charge in India?"
+    a: "Usually one of three ways: a fixed monthly fee, a percentage of ad spend, or a fixed fee plus a performance bonus. Ad spend is always paid separately to Meta. Ask exactly what is included, especially how many new creatives you get each month."
 ---
 
-Fashion is one of the most competitive categories on Meta in India. Thousands of brands are chasing the same shoppers, costs rise every festive season, and a creative that worked last month can stop working overnight.
+Fashion is one of the most competitive categories on Meta (Facebook and Instagram) ads in India. Thousands of brands are chasing the same shoppers, costs rise every festive season, and a creative that worked last month can stop working overnight.
 
 The good news: the brands that win are rarely the ones with the biggest budgets. They are the ones with **clean tracking, a simple account structure and a steady supply of creatives that actually persuade**. This playbook walks through exactly how to set that up.
 
@@ -40,7 +45,7 @@ Use Events Manager's Test Events tool to place a test order and confirm each eve
 
 ## Step 2: Know your numbers
 
-Most fashion brands that "can't make Meta work" never decided what a good result looks like. Work out three numbers first:
+Most fashion brands that "can't make Meta work" never decided what a good result looks like. Work out three numbers first (we explain break-even ROAS in more detail in [why your D2C brand's ROAS is low](/blog/why-d2c-roas-is-low)):
 
 | Number | What it means | How to calculate |
 | --- | --- | --- |
@@ -78,7 +83,7 @@ Test **different angles**, not just different colours of the same ad:
 
 - **Try-on videos** and "outfit of the day" styles filmed on a phone
 - **Styling videos:** "3 ways to wear this one shirt"
-- **UGC-style reviews** from real customers or creators
+- **UGC-style reviews** from real customers or creators (see our [guide to UGC ads for D2C brands](/blog/ugc-ads-for-d2c-brands))
 - **Before and after** for fit or shapewear categories
 - **Carousels** of a full collection for retargeting
 
@@ -114,6 +119,8 @@ Ads bring people to your store. The store has to close the sale. If your cost pe
 - A surprise shipping fee at checkout
 - Too few payment options, or no COD for first-time buyers
 
+If your store itself is holding you back, our comparison of [Shopify vs a custom website](/blog/shopify-vs-custom-website-for-d2c-brands) explains when a theme is enough and when it is not.
+
 ## Common mistakes to avoid
 
 - **Boosting posts** instead of running proper sales campaigns
@@ -122,8 +129,39 @@ Ads bring people to your store. The store has to close the sale. If your cost pe
 - **Running the same creative for months** until performance collapses
 - **Ignoring returns and RTO** when calculating ROAS
 
+## Should you hire a Meta ads agency for your fashion brand?
+
+You do not need an agency to run Meta ads. You need three things done well every week: **new creatives, disciplined testing and honest reading of the numbers**. An agency makes sense when your team cannot keep up with all three.
+
+When you compare Meta ads agencies for a D2C fashion brand, look for:
+
+- **Creative production in-house.** For fashion, creative is the targeting. An agency that only "manages campaigns" and waits for you to send ads will run out of ideas fast.
+- **Fashion or D2C experience.** Ask to see results for brands with a similar price point and average order value.
+- **A clear testing plan.** How many new creatives per week, how they decide winners, and what happens in the first 30 days.
+- **Website feedback.** A good team will tell you when the product page, size chart or checkout is the real problem, not the ads.
+- **You own everything.** The ad account, pixel, data and creatives should stay in your name.
+
+We wrote a longer checklist in [how to choose a D2C marketing agency: 12 questions to ask](/blog/how-to-choose-d2c-marketing-agency-mumbai).
+
+## How much does Meta ads management cost in India?
+
+There are two separate costs:
+
+1. **Ad spend**, which you pay directly to Meta. This is what buys the reach.
+2. **Management**, which you pay the agency or freelancer for strategy, setup, testing, reporting and (ideally) creatives.
+
+Agencies in India usually charge in one of three ways:
+
+| Pricing model | How it works | Watch out for |
+| --- | --- | --- |
+| Fixed monthly fee | Same fee every month for an agreed scope | Check how many new creatives are included |
+| Percentage of ad spend | Fee grows as your budget grows | The agency earns more when you spend more, even if results don't improve |
+| Fixed fee + performance bonus | Lower fixed fee, bonus when agreed targets are hit | Agree the targets and how they are measured upfront |
+
+Whatever the model, ask for the scope in writing: number of creatives per month, reporting frequency, who works on your account, and what is not included.
+
 ## The bottom line
 
 Profitable Meta ads for fashion come down to a repeatable system: accurate tracking, clear numbers, a simple account, relentless creative testing and a website that converts. Get those right and budget becomes a lever you can pull with confidence rather than a gamble.
 
-If you would like a second pair of eyes on your account, our team at Dibiz Studio works on ads, creatives and websites for fashion and D2C brands. [See our services](/#services).
+If you would like a second pair of eyes on your account, our team at Dibiz Studio runs Meta ads and makes the creatives for fashion and D2C brands from our studio in Mumbai. [See how our growth marketing works](/growth-marketing) or [see our ad creatives](/content-production).

@@ -1,6 +1,7 @@
 ---
 title: "Shopify vs Custom Website for D2C Brands: Which Should You Build in 2026?"
 description: "Shopify, a custom Next.js store or headless? A clear comparison of cost, speed and conversion for D2C brands in India, and how to choose for your stage."
+updated: "2026-12-07"
 date: "2026-09-29"
 author: "Dibiz Studio Team"
 category: "Website & App Development"
@@ -11,6 +12,10 @@ coverAlt: "Illustration of a D2C ecommerce website on a browser window"
 faqs:
   - q: "Is Shopify good enough for a D2C brand in India?"
     a: "For most early and growing D2C brands, yes. Shopify handles payments, COD, inventory, shipping integrations and apps out of the box, so you can launch fast and focus on selling. Brands usually outgrow a standard theme, not Shopify itself."
+  - q: "What can I do if my Shopify theme is not customisable enough?"
+    a: "You usually do not need to leave Shopify. Custom sections, metafields and small theme changes solve most design limits. If the whole theme is fighting you, a custom-built Shopify theme or a headless front end on top of Shopify gives full design control while keeping Shopify's checkout and admin."
+  - q: "Should I hire a Shopify partner or a web developer?"
+    a: "Hire for the work, not the title. For a store that has to sell, look for a team that has built D2C stores, understands conversion and can show live sites with good mobile speed. Make sure the store, domain and theme code stay in your name."
   - q: "When should a brand move to a custom or headless website?"
     a: "When the theme is limiting you: slow pages because of too many apps, a brand experience a theme cannot deliver, complex product configurators, content-heavy storytelling, or multiple storefronts and markets. At that point a headless setup (Shopify backend with a custom Next.js front end) often gives the best of both."
   - q: "Does a faster website really increase sales?"
@@ -71,6 +76,29 @@ Shopify still manages products, orders and checkout. The part customers see is a
 
 If three or more sound familiar, it's time for a redesign, and possibly a new platform.
 
+## Shopify theme not customisable enough? Your options
+
+This is one of the most common reasons brands come to us. The theme looked great in the demo, but now every new idea hits a wall. Before you rebuild everything, go through these options in order:
+
+1. **Custom sections and blocks.** Shopify themes are built from sections. A developer can add new sections (a comparison table, an ingredient breakdown, a size guide, a video review strip) that your team can then reuse and edit from the theme editor without code.
+2. **Metafields.** Need different information on each product, like fabric details, how-to-use steps or certifications? Metafields let you store that per product and show it in the design automatically.
+3. **A custom-built Shopify theme.** If the base theme fights you on every page, a theme built for your brand gives you full control over layout and speed, while you keep Shopify's admin, apps and checkout.
+4. **Headless Shopify.** A custom front end (for example in Next.js) that pulls products and checkout from Shopify. This gives the most design freedom and speed, but costs more to build and maintain, so it suits brands that have outgrown the first three options.
+
+Checkout itself has limits on standard Shopify plans; deeper checkout customisation needs Shopify Plus. Most conversion problems, though, are on the home, collection and product pages, which you can fully control.
+
+## Shopify partner, web developer or agency: who should build it?
+
+Brands often ask whether to hire a Shopify consulting partner, a freelance web developer or an agency. The title matters less than these questions:
+
+- **Have they built D2C stores that sell?** Ask for live links and look at them on your phone.
+- **Do they think about conversion,** or only about design? Ask what they would change on your product page.
+- **Will they look at speed?** Test their past sites with Google PageSpeed Insights.
+- **Will you own everything?** The store, domain, theme code and apps should be in your account.
+- **What happens after launch?** Fixes, updates and improvements should be clearly agreed.
+
+If you are moving from another platform, read our [website redesign SEO checklist](/blog/website-redesign-without-losing-seo) before you switch, so you do not lose your Google rankings.
+
 ## What actually makes a D2C website convert
 
 Platform matters less than most people think. These matter more:
@@ -116,4 +144,4 @@ We design buying journeys, not just pages. Every website project covers:
 
 Because we also run ads and produce content for D2C brands, we build websites that **work with your marketing**, not separately from it.
 
-Thinking about a new website or a redesign? [Book a free discovery call](https://calendly.com/snigdhasingh-dibizsolution/discovery-call) and we'll review your current site and recommend the right platform for your stage.
+Thinking about a new website or a redesign? [See our website development work](/web-development) or [book a free discovery call](https://calendly.com/snigdhasingh-dibizsolution/discovery-call) and we'll review your current site and recommend the right platform for your stage.
