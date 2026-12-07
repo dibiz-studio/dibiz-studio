@@ -19,7 +19,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const post = getPostBySlug(slug);
   if (!post) return {};
   const url = `${SITE.url}/blog/${post.slug}`;
-  const images = post.cover ? [{ url: post.cover, alt: post.coverAlt ?? post.title }] : undefined;
+  // Posts without a cover image fall back to the site's default share image, so links never show up blank.
+  const images = [{ url: post.cover ?? "/opengraph-image", alt: post.coverAlt ?? post.title }];
   return {
     title: post.title,
     description: post.description,
@@ -38,7 +39,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       tags: post.tags,
       images,
     },
-    twitter: { card: "summary_large_image", title: post.title, description: post.description },
+    twitter: { card: "summary_large_image", title: post.title, description: post.description, images: [post.cover ?? "/opengraph-image"] },
   };
 }
 

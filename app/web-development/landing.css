@@ -15,7 +15,7 @@ html:has(.lpw){scroll-behavior:smooth}
 .lpw{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 var(--body);-webkit-font-smoothing:antialiased}
 .lpw img{max-width:100%;display:block}
 .lpw a{color:inherit}
-.lpw h1,.lpw h2,.lpw h3{font-family:var(--display);letter-spacing:-.01em;line-height:1.12;margin:0;text-wrap:balance}
+.lpw h1,.lpw .hh,.lpw h2,.lpw h3{font-family:var(--display);letter-spacing:-.01em;line-height:1.12;margin:0;text-wrap:balance}
 .lpw p{margin:0}
 .lpw .wrap{width:min(1180px,100% - 40px);margin-inline:auto}
 .lpw :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:8px}
@@ -46,9 +46,9 @@ html:has(.lpw){scroll-behavior:smooth}
 .lpw .w-hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.12fr .88fr;gap:44px;align-items:center}
 .lpw .eyebrow{display:inline-flex;align-items:center;gap:.6rem;padding:.45rem .9rem;border-radius:999px;border:1px solid rgba(245,131,39,.4);background:rgba(245,131,39,.08);color:var(--accent-2);font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
 .lpw .dot{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px rgba(62,207,142,.18)}
-.lpw .w-hero h1{font-size:clamp(1.9rem,3.3vw,3rem);font-weight:800;letter-spacing:-.02em;line-height:1.08;margin:22px 0 20px}
-.lpw .w-hero h1 em{font-style:normal;color:var(--accent);position:relative}
-.lpw .w-hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.04em;height:.12em;background:var(--accent);opacity:.35;border-radius:4px}
+.lpw .w-hero .hh{font-size:clamp(1.9rem,3.3vw,3rem);font-weight:800;letter-spacing:-.02em;line-height:1.08;margin:22px 0 20px}
+.lpw .w-hero .hh em{font-style:normal;color:var(--accent);position:relative}
+.lpw .w-hero .hh em::after{content:"";position:absolute;left:0;right:0;bottom:.04em;height:.12em;background:var(--accent);opacity:.35;border-radius:4px}
 .lpw .lead{font-size:1.13rem;color:var(--muted);max-width:56ch}
 .lpw .ticks{list-style:none;padding:0;margin:26px 0 30px;display:grid;gap:12px}
 .lpw .ticks li{display:flex;gap:12px;align-items:flex-start;font-weight:500}
@@ -366,7 +366,7 @@ html:has(.lpw){scroll-behavior:smooth}
 .lpw .pcard ul{gap:9px}
 .lpw .recbadge{left:10px;top:10px}
 @media (max-width:980px){.lpw .pgrid.two{grid-template-columns:1fr 1fr}}
-@media (max-width:680px){.lpw .pgrid.two{grid-template-columns:1fr}.lpw .w-hero h1 .nw{white-space:normal}}
+@media (max-width:680px){.lpw .pgrid.two{grid-template-columns:1fr}.lpw .w-hero .hh .nw{white-space:normal}}
 
 /* included + compare */
 .lpw .inc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
@@ -423,3 +423,8 @@ html:has(.lpw){scroll-padding-top:90px}
 
 /* Site footer below the landing page: keep its last line clear of the fixed WhatsApp button / mobile bar. */
 @media (max-width:680px){html:has(.lpw) .footer{padding-bottom:84px}}
+
+/* The small label above the headline is the page H1 (keyword); keep it looking like the label. */
+.lpw h1.eyebrow{font-family:inherit;line-height:1.35;text-wrap:wrap}
+.lpw h1.eyebrow .dot{flex:none}
+@media (max-width:600px){.lpw h1.eyebrow{letter-spacing:.08em;border-radius:16px}}

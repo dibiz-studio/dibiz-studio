@@ -3,6 +3,8 @@ title: "Website Redesign Without Losing SEO: A Checklist for D2C Brands"
 description: "Planning a new website or moving from Wix, Framer or WordPress to Shopify or Next.js? Follow this checklist to keep your Google rankings and traffic."
 date: "2026-12-02"
 author: "Dibiz Studio Team"
+cover: "/blog/website-redesign-without-losing-seo-opt.jpg"
+coverAlt: "Website redesign checklist showing an old URL redirected to a new page"
 category: "Website & App Development"
 tags: ["website redesign", "seo migration", "301 redirects", "shopify", "next.js", "d2c india"]
 faqs:
