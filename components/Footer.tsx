@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { siteConfig } from "@/lib/site-data";
 import { servicePages, serviceHref } from "@/lib/services";
+import SubscribeForm from "@/components/SubscribeForm";
 
 export default function Footer() {
   return (
@@ -43,12 +44,7 @@ export default function Footer() {
           </ul>
         </div>
         <div>
-          <div className="newsletter">
-            <input placeholder="name@email.com" />
-            <a href="#" className="btn" style={{ whiteSpace: "nowrap" }}>
-              Subscribe
-            </a>
-          </div>
+          <SubscribeForm />
           <div className="social-box">
             <p>Follow us:</p>
             <div className="social-icons">

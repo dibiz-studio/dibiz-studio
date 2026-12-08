@@ -58,7 +58,7 @@ function Login({ onIn }: { onIn: () => void }) {
 
 function Dashboard({ onLogout }: { onLogout: () => void }) {
   const [data, setData] = useState<Data | null>(null);
-  const [tab, setTab] = useState<"people" | "decks" | "email">("people");
+  const [tab, setTab] = useState<"people" | "decks" | "email" | "subscribers">("people");
   const [dialog, setDialog] = useState<Dialog | null>(null);
   const [toastMsg, setToast] = useState("");
   const [origin, setOrigin] = useState("");
@@ -117,8 +117,8 @@ function Dashboard({ onLogout }: { onLogout: () => void }) {
         <div className="card"><b>{decks.filter((d) => d.embed).length}/{decks.length}</b><span>Decks connected</span></div>
       </div>
       <div className="tabs" role="tablist">
-        {(["people", "decks", "email"] as const).map((t) => (
-          <button key={t} role="tab" aria-selected={tab === t} className={tab === t ? "on" : ""} onClick={() => setTab(t)}>{t === "people" ? "People" : t === "decks" ? "Decks" : "Email template"}</button>
+        {(["people", "decks", "email", "subscribers"] as const).map((t) => (
+          <button key={t} role="tab" aria-selected={tab === t} className={tab === t ? "on" : ""} onClick={() => setTab(t)}>{t === "people" ? "People" : t === "decks" ? "Decks" : t === "email" ? "Email template" : "Subscribers"}</button>
         ))}
       </div>
 
@@ -132,6 +132,8 @@ function Dashboard({ onLogout }: { onLogout: () => void }) {
             } })} />))}
 
       {tab === "decks" && <DecksPane decks={decks} call={call} onSaved={(ds) => { setData((d) => d && { ...d, decks: ds }); toast("Canva embed saved"); }} />}
+
+      {tab === "subscribers" && <SubscribersPane call={call} toast={toast} copy={copy} />}
 
       {tab === "email" && <EmailPane template={template} decks={decks} sample={people[0]} origin={origin} call={call}
         onSaved={(t) => { setData((d) => d && { ...d, template: t }); toast("Template and signature saved"); }} toast={toast} />}
@@ -294,6 +296,38 @@ function EmailAsk({ p, onCancel, onSave }: { p: AdminPerson; onCancel: () => voi
       </div>
     </form>
   );
+}
+
+type Sub = { email: string; at: number; page: string };
+/** Emails people left in the website footer's Subscribe box. */
+function SubscribersPane({ call, toast, copy }: { call: <T>(u: string, m?: string, b?: unknown) => Promise<T & { ok: boolean; msg?: string }>; toast: (m: string) => void; copy: (t: string, m: string) => void }) {
+  const [subs, setSubs] = useState<Sub[] | null>(null);
+  useEffect(() => {
+    call<{ subscribers: Sub[] }>("/api/admin/subscribers").then((r) => setSubs(r.ok ? r.subscribers : []), () => {});
+  }, [call]);
+  if (!subs) return <p className="hint">Loading…</p>;
+  const remove = async (email: string) => {
+    const r = await call(`/api/admin/subscribers?email=${encodeURIComponent(email)}`, "DELETE").catch(() => null);
+    if (r?.ok) { setSubs((s) => s && s.filter((x) => x.email !== email)); toast("Removed"); }
+  };
+  return <>
+    <div style={{ display: "flex", gap: 8, flexWrap: "wrap", alignItems: "center", marginBottom: 14 }}>
+      <b style={{ marginRight: "auto" }}>{subs.length} {subs.length === 1 ? "subscriber" : "subscribers"}</b>
+      <button className="btn sm" disabled={!subs.length} onClick={() => copy(subs.map((s) => s.email).join(", "), "All emails copied")}>Copy all emails</button>
+      <a className="btn sm or" href="/api/admin/subscribers?format=csv">Download CSV</a>
+    </div>
+    {subs.length === 0
+      ? <div className="card" style={{ padding: 30, textAlign: "center" }}><p style={{ margin: 0 }}>No subscribers yet. Emails entered in the website footer will show up here.</p></div>
+      : <div className="card" style={{ padding: "6px 16px" }}>
+          {subs.map((s) => (
+            <div key={s.email} style={{ display: "flex", alignItems: "center", gap: 12, padding: "10px 0", borderBottom: "1px solid var(--line)", flexWrap: "wrap" }}>
+              <span style={{ fontWeight: 600, flex: "1 1 220px", wordBreak: "break-all" }}>{s.email}</span>
+              <span className="hint">{fmt(s.at)}{s.page ? ` · ${s.page}` : ""}</span>
+              <button className="btn sm ghost bad" onClick={() => remove(s.email)}>Remove</button>
+            </div>
+          ))}
+        </div>}
+  </>;
 }
 
 function DecksPane({ decks, call, onSaved }: { decks: Deck[]; call: <T>(u: string, m?: string, b?: unknown) => Promise<T & { ok: boolean; msg?: string }>; onSaved: (d: Deck[]) => void }) {
