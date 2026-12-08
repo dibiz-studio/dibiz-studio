@@ -31,8 +31,22 @@ export default function VideoShowcase() {
       { root: filmstrip, rootMargin: "200px", threshold: 0.1 }
     );
 
-    track.querySelectorAll("video").forEach((v) => filmObserver.observe(v));
-    return () => filmObserver.disconnect();
+    // The film observer watches the strip (not the page), so on its own it would load these
+    // videos as soon as the home page opens. Wait until the section is close to the screen.
+    const sectionObserver = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+          track.querySelectorAll("video").forEach((v) => filmObserver.observe(v));
+          sectionObserver.disconnect();
+        }
+      },
+      { rootMargin: "300px 0px" }
+    );
+    sectionObserver.observe(filmstrip);
+    return () => {
+      sectionObserver.disconnect();
+      filmObserver.disconnect();
+    };
   }, []);
 
   const doubled = [...showcaseVideos, ...showcaseVideos];

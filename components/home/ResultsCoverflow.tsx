@@ -47,6 +47,8 @@ export default function ResultsCoverflow() {
 
     let interval: ReturnType<typeof setInterval> | null = null;
 
+    // Start rotating (which loads the videos) only once the section is on screen,
+    // so these videos don't download while the visitor is still at the top of the page.
     const sectionObserver = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -54,6 +56,13 @@ export default function ResultsCoverflow() {
             layout();
             syncVideos();
             sectionObserver.disconnect();
+            if (!interval) {
+              interval = setInterval(() => {
+                indexRef.current = (indexRef.current + 1) % n;
+                layout();
+                syncVideos();
+              }, 2600);
+            }
           }
         });
       },
@@ -62,11 +71,6 @@ export default function ResultsCoverflow() {
     if (coverflowRef.current) sectionObserver.observe(coverflowRef.current);
 
     layout();
-    interval = setInterval(() => {
-      indexRef.current = (indexRef.current + 1) % n;
-      layout();
-      syncVideos();
-    }, 2600);
 
     return () => {
       sectionObserver.disconnect();
