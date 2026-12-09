@@ -30,6 +30,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE.url}/about`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE.url}/contact`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE.url}/career`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.5 },
+    { url: `${SITE.url}/privacy-policy`, lastModified: new Date("2026-11-01"), changeFrequency: "yearly", priority: 0.3 },
+    { url: `${SITE.url}/terms`, lastModified: new Date("2026-11-01"), changeFrequency: "yearly", priority: 0.3 },
     ...posts,
   ];
 }

@@ -548,3 +548,17 @@ header.scrolled{box-shadow:0 10px 30px -15px rgba(0,0,0,.6);}
 .ps-big-q p{margin:0;font:600 clamp(1.15rem,2.6vw,1.75rem)/1.45 'Unbounded',sans-serif;color:#fff;max-width:60rem;}
 .ps-big-q footer{margin-top:1.2rem;color:var(--muted);font-size:.9rem;font-weight:600;}
 .ps-big-q footer::before{content:"— ";color:var(--accent);}
+
+/* Privacy Policy and Terms of Use text */
+.ps-legal{max-width:48rem;color:#d6d6d6;font-size:1rem;line-height:1.75;padding-bottom:3rem;}
+.ps-legal h2{font-family:'Unbounded',sans-serif;font-weight:600;font-size:clamp(1.05rem,2vw,1.25rem);color:#fff;margin:2.6rem 0 .9rem;line-height:1.35;}
+.ps-legal p{margin:0 0 1rem;}
+.ps-legal ul{margin:0 0 1.1rem;padding-left:1.2rem;}
+.ps-legal li{margin:.35rem 0;}
+.ps-legal strong{color:#fff;}
+.ps-legal a{color:var(--accent);text-decoration:underline;text-underline-offset:3px;}
+.ps-legal table{width:100%;border-collapse:collapse;margin:0 0 1.2rem;font-size:.92rem;display:block;overflow-x:auto;}
+.ps-legal th,.ps-legal td{text-align:left;padding:.7rem .9rem;border-bottom:1px solid var(--border);vertical-align:top;}
+.ps-legal th{color:#fff;font-weight:600;background:var(--surface);}
+.footer-legal{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem 1.4rem;padding:0 1rem 2rem;font-size:.82rem;color:var(--muted);}
+.footer-legal a:hover{color:var(--accent);}

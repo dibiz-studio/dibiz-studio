@@ -63,6 +63,11 @@ export default function Footer() {
         </div>
       </div>
       <div className="footer-giant">DIBIZ STUDIO</div>
+      <div className="footer-legal">
+        <span>© {new Date().getFullYear()} Dibiz Studio</span>
+        <Link href="/privacy-policy">Privacy Policy</Link>
+        <Link href="/terms">Terms of Use</Link>
+      </div>
     </footer>
   );
 }

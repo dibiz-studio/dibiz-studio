@@ -41,6 +41,9 @@ export default function SubscribeForm() {
       <p role="status" aria-live="polite" style={{ margin: ".5rem 0 1.5rem", fontSize: ".85rem", color: state.kind === "err" ? "#ff8a7a" : "var(--accent)" }}>
         {state.msg}
       </p>
+      <p style={{ margin: "-1rem 0 1.5rem", fontSize: ".75rem", color: "var(--muted)" }}>
+        Occasional growth tips. Unsubscribe anytime. <a href="/privacy-policy" style={{ textDecoration: "underline" }}>Privacy Policy</a>
+      </p>
     </form>
   );
 }
