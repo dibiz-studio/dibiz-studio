@@ -24,7 +24,15 @@ export function faqFromHtml(html: string) {
   }));
 }
 
-export function landingJsonLd(opts: { html: string; path: string; name: string; serviceType: string; description: string }) {
+export function landingJsonLd(opts: {
+  html: string;
+  path: string;
+  name: string;
+  serviceType: string;
+  description: string;
+  /** Where the service is offered; defaults to Mumbai / India. */
+  areaServed?: object[];
+}) {
   const url = `${SEO.url}${opts.path}`;
   const faqs = faqFromHtml(opts.html);
   const data: object[] = [
@@ -37,7 +45,7 @@ export function landingJsonLd(opts: { html: string; path: string; name: string; 
       description: opts.description,
       url,
       provider: orgRef(),
-      areaServed: [{ "@type": "City", name: "Mumbai" }, { "@type": "Country", name: "India" }],
+      areaServed: opts.areaServed ?? [{ "@type": "City", name: "Mumbai" }, { "@type": "Country", name: "India" }],
     },
     {
       "@context": "https://schema.org",
