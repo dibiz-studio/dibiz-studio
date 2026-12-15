@@ -562,3 +562,19 @@ header.scrolled{box-shadow:0 10px 30px -15px rgba(0,0,0,.6);}
 .ps-legal th{color:#fff;font-weight:600;background:var(--surface);}
 .footer-legal{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem 1.4rem;padding:0 1rem 2rem;font-size:.82rem;color:var(--muted);}
 .footer-legal a:hover{color:var(--accent);}
+
+/* Home: strip linking to the international landing page (/global) */
+.gstrip-wrap{padding:1.6rem 0 .4rem;position:relative;z-index:2}
+.gstrip{display:flex;align-items:center;gap:1.1rem;padding:1rem 1rem 1rem 1.1rem;border-radius:1.4rem;background:radial-gradient(60% 140% at 0% 50%,rgba(245,131,39,.16),transparent 60%),#111;border:1px solid rgba(245,131,39,.32);color:var(--text);text-decoration:none;transition:border-color .3s,transform .3s,box-shadow .3s}
+.gstrip:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 24px 50px -30px rgba(245,131,39,.6)}
+.gstrip-ic{flex:none;width:48px;height:48px;border-radius:14px;display:grid;place-items:center;color:var(--accent);background:rgba(245,131,39,.12);border:1px solid rgba(245,131,39,.35)}
+.gstrip-ic svg{width:24px;height:24px;animation:gspin 14s linear infinite}
+@keyframes gspin{to{transform:rotate(360deg)}}
+.gstrip-txt{flex:1;display:flex;flex-direction:column;gap:.15rem;min-width:0}
+.gstrip-txt b{font-size:1rem;font-weight:800}
+.gstrip-txt span{font-size:.9rem;color:#b5b5b5;line-height:1.45}
+.gstrip-go{flex:none;display:inline-flex;align-items:center;gap:.45rem;background:var(--accent);color:#151005;font-weight:800;font-size:.85rem;padding:.8rem 1.3rem;border-radius:999px}
+.gstrip-go i{font-style:normal;transition:transform .3s}
+.gstrip:hover .gstrip-go i{transform:translateX(4px)}
+@media (max-width:760px){.gstrip{flex-wrap:wrap;padding:1rem}.gstrip-go{width:100%;justify-content:center}}
+@media (prefers-reduced-motion:reduce){.gstrip-ic svg{animation:none}}
