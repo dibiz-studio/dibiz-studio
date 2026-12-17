@@ -37,6 +37,7 @@ export const primaryNav = [
 // ---------- Homepage data ----------
 
 // Hero reels: short, light 14-second loops (each has a .webp poster with the same name, shown while it loads).
+// Zouk "Un-corporative", Bloom Astra "4 of Us", Fuaark breaking-news ad, Bloom Astra Hygiene Wash ad.
 export const heroReelCol1Videos = [
   "/media/hero-1.mp4",
   "/media/hero-2.mp4",
@@ -102,13 +103,23 @@ export const services = [
   },
 ];
 
-export const showcaseVideos = [
+// Work videos in the home page strip. Videos with a brand and title show a label and can be
+// played with sound (tap the card); the rest play silently as before.
+export type ShowcaseVideo = { src: string; brand?: string; title?: string; poster?: string };
+
+export const showcaseVideos: ShowcaseVideo[] = [
+  { src: "/media/work/zouk-uncorporative.mp4", poster: "/media/work/zouk-uncorporative.webp", brand: "Zouk", title: "Un-corporative · web series" },
+  { src: "/media/work/bloomastra-4-of-us.mp4", poster: "/media/work/bloomastra-4-of-us.webp", brand: "Bloom Astra", title: "4 of Us · miniseries" },
+  { src: "/media/work/fuaark-breaking-news.mp4", poster: "/media/work/fuaark-breaking-news.webp", brand: "Fuaark", title: "Meta & YouTube ad" },
+  { src: "/media/work/bloomastra-hygiene-wash.mp4", poster: "/media/work/bloomastra-hygiene-wash.webp", brand: "Bloom Astra", title: "Hygiene Wash ad" },
+  ...[
   "/media/2cRaGXoqp3li478ahynlBhHdFVY.mp4",
   "/media/y6h39yIDfAXzl69CR2hoZNLm6rU.mp4",
   "/media/fea9UlfgjDLjqT6Wu4glTZ3HiQw.mp4",
   "/media/dL2Vor2pVUbjU3Z4tUjk9dvjw7k.mp4",
   "/media/I3a2OqmMkXHOJAPYL4sGaNhloQ.mp4",
   "/media/FD15bMczRSZSR7S9sc0YjwnYAEI.mp4",
+  ].map((src) => ({ src })),
 ];
 
 export const brandLogos = [
