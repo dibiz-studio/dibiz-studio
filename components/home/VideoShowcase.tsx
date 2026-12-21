@@ -44,7 +44,7 @@ export default function VideoShowcase() {
     );
     sectionObserver.observe(filmstrip);
 
-    // Tap a labelled card to hear it: only one video plays with sound, and the strip stops
+    // Tap a card to hear it: only one video plays with sound, and the strip stops
     // moving while it does. Tap it again (or another card) to go back to silent.
     const onClick = (e: MouseEvent) => {
       const card = (e.target as HTMLElement).closest<HTMLElement>(".film-card.has-sound");
@@ -86,34 +86,31 @@ export default function VideoShowcase() {
 </h2>
         <p>High-converting video creatives shot for fast-growing D2C brands. Real results. Real scale.</p>
         <p className="showcase-hint">
-          <span aria-hidden="true">🔊</span> Tap a labelled video to watch it with sound
+          <span aria-hidden="true">🔊</span> Tap any video to turn on sound
         </p>
       </FadeUp>
       <div className="filmstrip" ref={filmstripRef}>
         <div className="filmstrip-track" ref={trackRef}>
           {doubled.map((v, i) => {
-            const labelled = Boolean(v.brand);
             return (
               <div
-                className={`film-card${labelled ? " has-sound" : ""}`}
+                className="film-card has-sound"
                 key={i}
                 aria-hidden={i >= showcaseVideos.length || undefined}
               >
                 <video muted loop playsInline preload="none" data-src={v.src} poster={v.poster} />
-                {labelled && (
-                  <>
-                    <span className="film-sound" aria-hidden="true">
+                <span className="film-sound" aria-hidden="true">
                       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                         <path d="M11 5 6 9H3v6h3l5 4V5z" />
                         <path className="wave" d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13" />
                         <path className="mute" d="m16 9 6 6M22 9l-6 6" />
                       </svg>
-                    </span>
-                    <span className="film-label">
-                      <b>{v.brand}</b>
-                      <span>{v.title}</span>
-                    </span>
-                  </>
+                </span>
+                {v.brand && (
+                  <span className="film-label">
+                    <b>{v.brand}</b>
+                    <span>{v.title}</span>
+                  </span>
                 )}
               </div>
             );
