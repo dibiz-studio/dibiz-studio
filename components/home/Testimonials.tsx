@@ -1,7 +1,20 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
-import { testimonials } from "@/lib/site-data";
+import { clientLogos, clientLogoSrc, testimonials } from "@/lib/site-data";
+
+// Clean, same-size brand logos for the cards (the files used in the logo strip).
+const logoFor = (role: string) => clientLogos.find((l) => l.slug === role.toLowerCase());
+const brandName = (role: string) => (role.toLowerCase() === "bloomastra" ? "Bloom Astra" : role);
+function Logo({ role, img, lg }: { role: string; img: string; lg?: boolean }) {
+  const l = logoFor(role);
+  return (
+    <div className={`testi-avatar${lg ? " testi-avatar--lg" : ""}${l?.dark ? " dark" : ""}`}>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src={l ? clientLogoSrc(l) : img} alt={`${brandName(role)} logo`} loading="lazy" decoding="async" />
+    </div>
+  );
+}
 
 /* ---------- Icons ---------- */
 const QuoteIcon = ({ className = "" }: { className?: string }) => (
@@ -118,9 +131,7 @@ export default function Testimonials() {
               onKeyDown={(e) => (e.key === "Enter" || e.key === " ") && setActiveIndex(i)}
             >
               <div className="testi-card-top">
-                <div className="testi-avatar">
-                  <img src={t.img} alt={`${t.role} logo`} loading="lazy" decoding="async" />
-                </div>
+                <Logo role={t.role} img={t.img} />
                 <div className="testi-card-body">
                   <QuoteIcon className="testi-quote-icon" />
                   <h3 className="testi-hook">&ldquo;{stripQuotes(t.hook)}&rdquo;</h3>
@@ -133,7 +144,7 @@ export default function Testimonials() {
                   <div className="testi-name">
                     {cleanName(t.name)} <VerifiedIcon />
                   </div>
-                  <div className="testi-role">{t.role}</div>
+                  <div className="testi-role">{brandName(t.role)}</div>
                 </div>
                 <button
                   className="testi-arrow-btn"
@@ -171,14 +182,12 @@ export default function Testimonials() {
           {active && (
             <div className="testi-modal-content" key={activeIndex}>
               <div className="testi-modal-head">
-                <div className="testi-avatar testi-avatar--lg">
-                  <img src={active.img} alt={`${active.role} logo`} />
-                </div>
+                <Logo role={active.role} img={active.img} lg />
                 <div>
                   <div className="testi-name testi-name--lg">
                     {cleanName(active.name)} <VerifiedIcon />
                   </div>
-                  <div className="testi-role testi-role--lg">{active.role}</div>
+                  <div className="testi-role testi-role--lg">{brandName(active.role)}</div>
                 </div>
               </div>
 
