@@ -122,6 +122,30 @@ export const showcaseVideos: ShowcaseVideo[] = [
   ].map((src) => ({ src })),
 ];
 
+// Client logos, one per brand, trimmed to the same padding (files in public/about/logos).
+// Light or white logos sit on a dark tile so they stay visible.
+export type ClientLogo = { slug: string; name: string; dark?: boolean };
+export const clientLogos: ClientLogo[] = [
+  { slug: "mindwise", name: "Mindwise", dark: true },
+  { slug: "zouk", name: "Zouk" },
+  { slug: "fuaark", name: "Fuaark" },
+  { slug: "la-bella", name: "La Bella" },
+  { slug: "teknovace", name: "Teknovace" },
+  { slug: "signature", name: "Signature" },
+  { slug: "the-quad", name: "The Quad", dark: true },
+  { slug: "four-buttons", name: "Four Buttons" },
+  { slug: "nostrum", name: "Nostrum" },
+  { slug: "munchilicious", name: "Munchilicious" },
+  { slug: "aayush", name: "Aayush Wellness" },
+  { slug: "bloomastra", name: "Bloom Astra" },
+  { slug: "tmkoc", name: "Taarak Mehta Ka Ooltah Chashmah" },
+  { slug: "don-julio", name: "Don & Julio" },
+  { slug: "aerowalk", name: "Aerowalk" },
+  { slug: "xyxx", name: "XYXX", dark: true },
+  { slug: "suyu", name: "SUYU", dark: true },
+];
+export const clientLogoSrc = (l: ClientLogo) => `/about/logos/${l.slug}.webp`;
+
 export const brandLogos = [
    "/mindwise.png",
    "/zoukLogo.webp",

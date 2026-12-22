@@ -5,7 +5,7 @@ import Footer from "@/components/Footer";
 import CtaSection from "@/components/CtaSection";
 import StepTimeline from "@/components/StepTimeline";
 import { DEFAULT_OG_IMAGE, JsonLd, orgRef, SEO } from "@/lib/seo";
-import { howItWorksSteps, siteConfig, solutionTags, testimonials, waLink } from "@/lib/site-data";
+import { clientLogos as LOGOS, clientLogoSrc, howItWorksSteps, siteConfig, solutionTags, testimonials, waLink } from "@/lib/site-data";
 import a from "./about.module.css";
 import { servicePages, serviceHref } from "@/lib/services";
 
@@ -50,27 +50,6 @@ const STATS = [
   { value: "Mumbai", label: "Studio in Malad West, working with brands across India and abroad" },
 ];
 
-// Client logos for the About page: trimmed to the same padding, one per brand.
-// Light or white logos sit on a dark tile so they stay visible.
-const LOGOS: { slug: string; name: string; dark?: boolean }[] = [
-  { slug: "mindwise", name: "Mindwise", dark: true },
-  { slug: "zouk", name: "Zouk" },
-  { slug: "fuaark", name: "Fuaark" },
-  { slug: "la-bella", name: "La Bella" },
-  { slug: "teknovace", name: "Teknovace" },
-  { slug: "signature", name: "Signature" },
-  { slug: "the-quad", name: "The Quad", dark: true },
-  { slug: "four-buttons", name: "Four Buttons" },
-  { slug: "nostrum", name: "Nostrum" },
-  { slug: "munchilicious", name: "Munchilicious" },
-  { slug: "aayush", name: "Aayush Wellness" },
-  { slug: "bloomastra", name: "Bloom Astra" },
-  { slug: "tmkoc", name: "Taarak Mehta Ka Ooltah Chashmah" },
-  { slug: "don-julio", name: "Don & Julio" },
-  { slug: "aerowalk", name: "Aerowalk" },
-  { slug: "xyxx", name: "XYXX", dark: true },
-  { slug: "suyu", name: "SUYU", dark: true },
-];
 
 const TEAM = ["Strategists", "Scriptwriters", "Video editors", "Designers", "Performance marketers", "Developers"];
 
@@ -171,7 +150,7 @@ export default function AboutPage() {
               {[...LOGOS, ...LOGOS].map((l, i) => (
                 <span className={`${a.logo}${l.dark ? ` ${a.logoDark}` : ""}`} key={i} aria-hidden={i >= LOGOS.length || undefined}>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={`/about/logos/${l.slug}.webp`} alt={i >= LOGOS.length ? "" : `${l.name} logo`} decoding="async" />
+                  <img src={clientLogoSrc(l)} alt={i >= LOGOS.length ? "" : `${l.name} logo`} decoding="async" />
                 </span>
               ))}
             </div>
