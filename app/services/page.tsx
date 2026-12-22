@@ -8,6 +8,23 @@ import { DEFAULT_OG_IMAGE, JsonLd, orgRef } from "@/lib/seo";
 import CtaBox from "@/components/blog/CtaBox";
 import b from "../blog/blog.module.css";
 import s from "./services.module.css";
+import { waLink } from "@/lib/site-data";
+
+// Short "what you get" chips per service, shown on the cards.
+const CHIPS: Record<string, string[]> = {
+  "Content Production": ["Ad creatives", "UGC videos", "Reels", "Brand shoots"],
+  "Performance Marketing": ["Meta & Google ads", "Creative testing", "Scaling", "CAC & ROAS targets"],
+  "Website & App Development": ["Shopify stores", "Next.js websites", "Web & mobile apps"],
+  "Brand & Community": ["Positioning", "Influencers", "Community"],
+};
+
+// How the four parts depend on each other: one team owns the whole path to the sale.
+const FLOW = [
+  { k: "Ad", v: "Stops the scroll" },
+  { k: "Landing page", v: "Matches the ad" },
+  { k: "Product page", v: "Closes the sale" },
+  { k: "Repeat", v: "Brings them back" },
+];
 
 const TITLE = "D2C Marketing Services in India";
 
@@ -94,50 +111,100 @@ export default function ServicesIndex() {
           Content, ads, websites and community, run as one system from our studio in Mumbai. We fix the foundation
           first, then scale what works.
         </p>
+        <div className={s.heroCtas}>
+          <a
+            href={waLink("Hi Dibiz Studio, I'd like to know which of your services fits my brand.")}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn"
+            data-cta="services-hero"
+          >
+            Talk to Us on WhatsApp ↗
+          </a>
+          <Link href="/case-studies" className="btn-ghost">
+            See Our Work
+          </Link>
+        </div>
+        <ul className={s.heroPills}>
+          <li><b>4</b> services</li>
+          <li><b>1</b> in-house team</li>
+          <li>Studio in <b>Mumbai</b></li>
+        </ul>
       </div>
 
-      <div className={s.cards}>
-        {servicePages.map((p) => (
-          <Link key={p.slug} href={serviceHref(p)} className={s.box} style={{ textDecoration: "none" }}>
-            <Image
-              src={p.img}
-              alt={`${p.category} services`}
-              width={800}
-              height={600}
-              sizes="(max-width: 640px) 100vw, 50vw"
-              style={{ width: "100%", height: "auto", borderRadius: 12, marginBottom: 18 }}
-            />
-            <h2 style={{ margin: "0 0 8px", fontFamily: "var(--display)", fontSize: 22, fontWeight: 600 }}>
-              {p.category}
-            </h2>
-            <p>{p.metaDescription}</p>
+      <div className={s.svcGrid}>
+        {servicePages.map((p, i) => (
+          <Link key={p.slug} href={serviceHref(p)} className={s.svc}>
+            <div className={s.svcImg}>
+              <Image src={p.img} alt={`${p.category} services`} width={800} height={600} sizes="(max-width: 640px) 100vw, 50vw" />
+              <span className={s.svcNum}>{String(i + 1).padStart(2, "0")}</span>
+            </div>
+            <div className={s.svcBody}>
+              <h2>{p.category}</h2>
+              <p>{p.metaDescription}</p>
+              <ul className={s.chips}>
+                {(CHIPS[p.category] ?? []).map((c) => (
+                  <li key={c}>{c}</li>
+                ))}
+              </ul>
+              <span className={s.svcGo}>
+                Explore {p.navLabel} <i aria-hidden="true">→</i>
+              </span>
+            </div>
           </Link>
         ))}
       </div>
+
+      <section className={b.section} aria-labelledby="one-team">
+        <div className={s.oneTeam}>
+          <div>
+            <p className={s.kicker}>Why one team</p>
+            <h2 id="one-team" className={s.oneTitle}>
+              Every step to the sale, <span>owned by one team</span>
+            </h2>
+            <p className={s.oneText}>
+              The ad has to stop the scroll, the landing page has to match the ad, and the product page has to close
+              the sale. When one team owns all of it, results are easier to read and faster to fix.
+            </p>
+          </div>
+          <ol className={s.flow}>
+            {FLOW.map((f, i) => (
+              <li key={f.k}>
+                <span className={s.flowN}>{i + 1}</span>
+                <b>{f.k}</b>
+                <small>{f.v}</small>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
 
       <section className={b.section} aria-labelledby="how">
         <h2 id="how" className={b.sectionTitle}>
           How we work with D2C brands
         </h2>
-        <div className={s.steps}>
-          {STEPS.map((x) => (
-            <div key={x.title} className={s.box}>
+        <ol className={s.timeline}>
+          {STEPS.map((x, i) => (
+            <li key={x.title}>
+              <span className={s.tlNum}>0{i + 1}</span>
               <h3>{x.title}</h3>
               <p>{x.desc}</p>
-            </div>
+            </li>
           ))}
-        </div>
+        </ol>
       </section>
 
       <section className={b.section} aria-labelledby="pick">
         <h2 id="pick" className={b.sectionTitle}>
           Which service do you need?
         </h2>
-        <div className={s.cards}>
+        <div className={s.pick}>
           {PICK.map((x) => (
-            <Link key={x.href} href={x.href} className={s.box} style={{ textDecoration: "none" }}>
-              <p style={{ margin: "0 0 10px" }}>{x.need}</p>
-              <h3 style={{ margin: 0, color: "var(--accent)" }}>{x.label} →</h3>
+            <Link key={x.href} href={x.href} className={s.pickRow}>
+              <span className={s.pickNeed}>{x.need}</span>
+              <span className={s.pickGo}>
+                {x.label} <i aria-hidden="true">→</i>
+              </span>
             </Link>
           ))}
         </div>
