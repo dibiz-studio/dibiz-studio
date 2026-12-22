@@ -8,7 +8,7 @@ import "./global.css";
 
 const TITLE = "Shopify, Website & App Development for Global Brands";
 const DESCRIPTION =
-  "Dibiz Studio designs and builds Shopify stores, React / Next.js websites and iOS & Android apps for businesses in the US, UK, Dubai, Canada and worldwide. Pay by PayPal or card.";
+  "Shopify stores, Next.js websites and iOS & Android apps for businesses in the US, UK, Dubai, Canada and worldwide. Pay by PayPal or card.";
 
 export const metadata: Metadata = {
   title: TITLE,

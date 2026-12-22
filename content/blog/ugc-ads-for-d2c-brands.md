@@ -1,5 +1,6 @@
 ---
 title: "UGC Ads for D2C Brands: What They Are and How to Make Them Convert"
+seoTitle: "UGC Ads for D2C Brands: How to Make Them Convert"
 description: "What makes UGC ads work for D2C brands, which formats to test, what a UGC agency does, and how to use AI without losing trust."
 updated: "2026-12-07"
 date: "2026-09-15"

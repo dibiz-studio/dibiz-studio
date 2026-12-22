@@ -31,7 +31,7 @@ const FAQS = [
   },
   {
     q: "Do I need all four services?",
-    a: "No. Many brands start with the one that is holding growth back most, often creatives or the website, and add others later. We will tell you honestly which one to start with after a free audit.",
+    a: "No. Many brands start with the one that is holding growth back most, often creatives or the website, and add others later. We will tell you honestly which one to start with after a short first call.",
   },
   {
     q: "Why run content, ads and the website with one team?",
@@ -43,7 +43,7 @@ const FAQS = [
   },
   {
     q: "How do we get started?",
-    a: "Message us on WhatsApp or book a call. We start with a free audit of your ads, creatives and website, and share what we would fix first.",
+    a: "Message us on WhatsApp. We start with a short call about your brand, look at your ads, creatives and website, and tell you what we would fix first.",
   },
 ];
 const DESCRIPTION =

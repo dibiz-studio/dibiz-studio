@@ -1,5 +1,6 @@
 ---
 title: "Meta Ads for Fashion Brands in India: The 2026 Playbook"
+seoTitle: "Meta Ads for Fashion Brands in India (2026)"
 description: "A step-by-step guide to profitable Meta ads for fashion D2C brands in India: account structure, creatives, budgets, scaling and choosing an agency."
 updated: "2026-12-07"
 date: "2026-09-29"

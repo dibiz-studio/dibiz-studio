@@ -1,5 +1,6 @@
 ---
 title: "Website Redesign Without Losing SEO: A Checklist for D2C Brands"
+seoTitle: "Website Redesign Without Losing SEO: Checklist"
 description: "Planning a new website or moving from Wix, Framer or WordPress to Shopify or Next.js? Follow this checklist to keep your Google rankings and traffic."
 date: "2026-12-02"
 author: "Dibiz Studio Team"
@@ -109,4 +110,4 @@ A new site is a good moment to add fresh, useful content: guides, case studies a
 
 ## Need help with a redesign?
 
-We build Shopify stores and custom Next.js websites for D2C brands, and we plan the SEO move as part of the build so your rankings come with you. See sites we have built on our [web development page](/web-development), or read [Shopify vs custom website for D2C brands](/blog/shopify-vs-custom-website-for-d2c-brands) if you are still choosing a platform.
+We build Shopify stores and custom Next.js websites for D2C brands, and we plan the SEO move as part of the build so your rankings come with you. See sites we have built on our [web development page](/web-development), or read [Shopify vs custom website for D2C brands](/blog/shopify-vs-custom-website-for-d2c-brands) if you are still choosing a platform. Working with a team outside India? See [website development for global brands](/global).

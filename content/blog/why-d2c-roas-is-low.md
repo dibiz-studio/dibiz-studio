@@ -1,5 +1,6 @@
 ---
 title: "Why Your D2C Brand's ROAS Is Low (and 7 Fixes That Actually Work)"
+seoTitle: "Why Your ROAS Is Low: 7 Fixes That Work"
 description: "Low ROAS is rarely just an ads problem. Here are the seven most common reasons D2C brands in India see poor return on ad spend, and how to fix each one."
 updated: "2026-12-07"
 date: "2026-09-22"

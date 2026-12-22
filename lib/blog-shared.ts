@@ -45,6 +45,8 @@ export type FAQ = { q: string; a: string };
 export type PostMeta = {
   slug: string;
   title: string;
+  /** Shorter title for search results (title tag); falls back to title. */
+  seoTitle?: string;
   description: string;
   date: string; // YYYY-MM-DD
   updated?: string;

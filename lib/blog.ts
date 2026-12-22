@@ -28,6 +28,7 @@ function toMeta(slug: string, data: Record<string, unknown>, content: string): P
   return {
     slug,
     title: String(data.title),
+    seoTitle: data.seoTitle ? String(data.seoTitle) : undefined,
     description: String(data.description ?? ""),
     date: String(data.date),
     updated: data.updated ? String(data.updated) : undefined,

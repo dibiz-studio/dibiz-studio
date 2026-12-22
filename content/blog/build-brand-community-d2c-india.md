@@ -1,5 +1,6 @@
 ---
 title: "How D2C Brands Build a Loyal Community (Not Just Followers) in 2026"
+seoTitle: "How D2C Brands Build a Loyal Community"
 description: "Followers are cheap; community is a moat. A practical guide for Indian D2C brands to build a loyal community on Instagram, WhatsApp and beyond."
 date: "2026-09-26"
 author: "Dibiz Studio Team"
@@ -122,4 +123,4 @@ Followers are a vanity metric. Track signals that show real connection:
 
 Community is built slowly, then pays off quickly. Clear positioning, your customers' language, content that invites participation and genuine conversations compound over time into a brand people choose again and again, and ads that work harder because people already trust you.
 
-At Dibiz Studio, we help D2C brands find their positioning, shape their voice and build communities that make people care, not just follow. [See our brand & community service](/services/brand-community) or [talk to us about your brand](https://calendly.com/snigdhasingh-dibizsolution/discovery-call).
+At Dibiz Studio, we help D2C brands find their positioning, shape their voice and build communities that make people care, not just follow. [See our brand & community service](/services/brand-community) or [talk to us about your brand on WhatsApp](https://wa.me/918928186991?text=Hi%20Dibiz%20Studio%2C%20I%20read%20your%20guide%20on%20building%20a%20brand%20community%20and%20want%20to%20talk%20about%20my%20brand.).

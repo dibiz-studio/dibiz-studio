@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   // Posts without a cover image fall back to the site's default share image, so links never show up blank.
   const images = [{ url: post.cover ?? "/opengraph-image", alt: post.coverAlt ?? post.title }];
   return {
-    title: post.title,
+    title: post.seoTitle ?? post.title,
     description: post.description,
     keywords: post.tags,
     authors: [{ name: post.author }],
@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     openGraph: {
       type: "article",
       url,
-      title: post.title,
+      title: post.seoTitle ?? post.title,
       description: post.description,
       siteName: SITE.name,
       publishedTime: post.date,
@@ -39,7 +39,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       tags: post.tags,
       images,
     },
-    twitter: { card: "summary_large_image", title: post.title, description: post.description, images: [post.cover ?? "/opengraph-image"] },
+    twitter: { card: "summary_large_image", title: post.seoTitle ?? post.title, description: post.description, images: [post.cover ?? "/opengraph-image"] },
   };
 }
 

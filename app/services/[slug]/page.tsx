@@ -107,13 +107,13 @@ export default async function ServicePageRoute({ params }: Props) {
           ))}
           <div className={s.actions}>
             <a
-              href={waLink(`Hi Dibiz Studio, I'd like a free ${page.category} audit for my brand.`)}
+              href={waLink(`Hi Dibiz Studio, I'd like to discuss ${page.category} for my brand.`)}
               target="_blank"
               rel="noopener noreferrer"
               className={b.btnPrimary}
               data-cta="service-hero"
             >
-              Book a Free Audit ↗
+              Talk to Us on WhatsApp ↗
             </a>
             <a
               href={waLink(`Hi Dibiz Studio, I'd like to know more about your ${page.category} services.`)}

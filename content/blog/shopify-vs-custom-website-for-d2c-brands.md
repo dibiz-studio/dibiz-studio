@@ -1,5 +1,6 @@
 ---
 title: "Shopify vs Custom Website for D2C Brands: Which Should You Build in 2026?"
+seoTitle: "Shopify vs Custom Website: Which to Build?"
 description: "Shopify, a custom Next.js store or headless? A clear comparison of cost, speed and conversion for D2C brands in India, and how to choose for your stage."
 updated: "2026-12-07"
 date: "2026-09-29"
@@ -144,4 +145,4 @@ We design buying journeys, not just pages. Every website project covers:
 
 Because we also run ads and produce content for D2C brands, we build websites that **work with your marketing**, not separately from it.
 
-Thinking about a new website or a redesign? [See our website development work](/web-development) or [book a free discovery call](https://calendly.com/snigdhasingh-dibizsolution/discovery-call) and we'll review your current site and recommend the right platform for your stage.
+Thinking about a new website or a redesign? [See our website development work](/web-development) or [message us on WhatsApp](https://wa.me/918928186991?text=Hi%20Dibiz%20Studio%2C%20I%20read%20your%20Shopify%20vs%20custom%20website%20guide%20and%20want%20help%20choosing%20a%20platform.) and we'll recommend the right platform for your stage. Based outside India? See our [Shopify, website & app development for global brands](/global).

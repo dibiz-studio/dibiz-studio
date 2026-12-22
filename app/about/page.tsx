@@ -5,7 +5,8 @@ import Footer from "@/components/Footer";
 import CtaSection from "@/components/CtaSection";
 import StepTimeline from "@/components/StepTimeline";
 import { DEFAULT_OG_IMAGE, JsonLd, orgRef, SEO } from "@/lib/seo";
-import { howItWorksSteps, siteConfig, solutionTags, testimonials } from "@/lib/site-data";
+import { brandLogos, howItWorksSteps, siteConfig, solutionTags, testimonials, waLink } from "@/lib/site-data";
+import a from "./about.module.css";
 import { servicePages, serviceHref } from "@/lib/services";
 
 const TITLE = "About Dibiz Studio: D2C Growth Agency in Mumbai";
@@ -41,6 +42,15 @@ const DIFFERENCES = [
     text: "No deck-and-leave. Our team in Mumbai writes, shoots, edits, runs the ads and builds the website for you.",
   },
 ];
+
+const STATS = [
+  { value: "₹110–150 Cr", label: "Business generated across the brands our system was built on" },
+  { value: "6", label: "In-house skills: strategy, scripts, editing, design, ads and development" },
+  { value: "1 team", label: "Owns the creative, the ads and the website, and answers for the result" },
+  { value: "Mumbai", label: "Studio in Malad West, working with brands across India and abroad" },
+];
+
+const TEAM = ["Strategists", "Scriptwriters", "Video editors", "Designers", "Performance marketers", "Developers"];
 
 const schema = [
   {
@@ -78,28 +88,94 @@ export default function AboutPage() {
       <div className="grain" />
       <Header />
       <main className="page-simple">
-        <section className="ps-hero container-x">
-          <span className="proven-btn">About Us</span>
-          <h1 className="font-display">
-            We don&apos;t sell deliverables. We bring a <span className="ps-acc">growth system</span> that delivers
-            growth.
-          </h1>
-          <p className="ps-lead">
-            We aren&apos;t coming to sell you content or creative ideas. We&apos;re bringing you a growth system that has
-            been tested, refined and proven across multiple brands, generating over{" "}
-            <strong className="ps-acc">₹110–150 crore in business</strong>. And now, we&apos;re bringing that same
-            system to your brand and implementing it for you, from our studio in Mumbai.
-          </p>
+        <section className={`container-x ${a.hero}`}>
+          <div className={a.heroText}>
+            <span className="proven-btn">About Us</span>
+            <h1 className="font-display">
+              We don&apos;t sell deliverables. We bring a <span className="ps-acc">growth system</span> that delivers
+              growth.
+            </h1>
+            <p className={a.lead}>
+              We aren&apos;t coming to sell you content or creative ideas. We&apos;re bringing you a growth system that
+              has been tested, refined and proven across multiple brands, generating over{" "}
+              <strong className="ps-acc">₹110–150 crore in business</strong>. And now, we&apos;re bringing that same
+              system to your brand and implementing it for you, from our studio in Mumbai.
+            </p>
+            <div className={a.ctas}>
+              <a
+                href={waLink("Hi Dibiz Studio, I read your About page and would like to talk about my brand.")}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn"
+                data-cta="about-hero"
+              >
+                Schedule a Call ↗
+              </a>
+              <Link href="/case-studies" className="btn-ghost">
+                See Our Work
+              </Link>
+            </div>
+          </div>
+          <div className={a.heroVisual}>
+            <div className={a.photo}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/about/vaibhav-sharma-founder.webp"
+                alt="Vaibhav Sharma, Founder of Dibiz Studio"
+                width={363}
+                height={638}
+                fetchPriority="high"
+              />
+              <span className={a.photoTag}>
+                <b>Vaibhav Sharma</b>
+                Founder, Dibiz Studio
+              </span>
+            </div>
+            <div className={`${a.chip} ${a.chip1}`}>
+              <b>₹110–150 Cr</b>
+              <span>business generated</span>
+            </div>
+            <div className={`${a.chip} ${a.chip2}`}>
+              <b>Content · Ads · Websites</b>
+              <span>one in-house team</span>
+            </div>
+          </div>
         </section>
 
-        <section className="container-x ps-diff" aria-labelledby="diff-title">
+        <section className={a.brands} aria-label="Brands we have worked with">
+          <p className={a.brandsLabel}>Brands we&apos;ve worked with</p>
+          <div className={a.rail}>
+            <div className={a.track}>
+              {[...brandLogos, ...brandLogos].map((src, i) => (
+                <span className={a.logo} key={i} aria-hidden={i >= brandLogos.length || undefined}>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={src} alt={i >= brandLogos.length ? "" : "Dibiz Studio client brand logo"} decoding="async" />
+                </span>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="container-x">
+          <div className={a.stats}>
+            {STATS.map((st) => (
+              <div key={st.value} className={a.stat}>
+                <b>{st.value}</b>
+                <span>{st.label}</span>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section className={`container-x ${a.diff}`} aria-labelledby="diff-title">
           <h2 id="diff-title" className="font-display">
             What makes Dibiz <span className="ps-acc">different</span>
           </h2>
-          <div className="ps-diff-grid">
-            {DIFFERENCES.map((d) => (
-              <div key={d.not} className="ps-diff-card">
-                <p className="ps-not">Not {d.not}</p>
+          <div className={a.diffGrid}>
+            {DIFFERENCES.map((d, i) => (
+              <div key={d.not} className={a.diffCard}>
+                <span className={a.num}>{String(i + 1).padStart(2, "0")}</span>
+                <p className={a.not}>Not {d.not}</p>
                 <h3>{d.but}</h3>
                 <p>{d.text}</p>
               </div>
@@ -108,13 +184,21 @@ export default function AboutPage() {
         </section>
 
         <section className="container-x">
-          <blockquote className="ps-big-q">
+          <blockquote className={a.quote}>
+            <span className={a.qMark} aria-hidden="true">&ldquo;</span>
             <p>
-              &ldquo;We don&apos;t reinvent the wheel for every brand. We bring a{" "}
+              We don&apos;t reinvent the wheel for every brand. We bring a{" "}
               <span className="ps-acc">proven growth engine</span>, built across brands, and customise and implement
-              it to accelerate your business.&rdquo;
+              it to accelerate your business.
             </p>
-            <footer>Vaibhav Sharma, Founder</footer>
+            <footer>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/about/vaibhav-sharma-founder.webp" alt="" width={44} height={44} loading="lazy" />
+              <span>
+                <b>Vaibhav Sharma</b>
+                Founder, Dibiz Studio
+              </span>
+            </footer>
           </blockquote>
         </section>
 
@@ -134,10 +218,12 @@ export default function AboutPage() {
           </div>
           <div className="ps-card">
             <h2 className="font-display">What we <span className="ps-acc">do</span></h2>
-            <ul className="ps-list">
+            <ul className={a.svcList}>
               {servicePages.map((p) => (
                 <li key={p.slug}>
-                  <Link href={serviceHref(p)}>{p.navLabel}</Link>
+                  <Link href={serviceHref(p)}>
+                    {p.navLabel} <span aria-hidden="true">→</span>
+                  </Link>
                 </li>
               ))}
             </ul>
@@ -149,16 +235,7 @@ export default function AboutPage() {
         </section>
 
         <section className="container-x">
-          <div className="ps-card ps-fd">
-            <div className="ps-fd-photo">
-              <img
-                src="/about/vaibhav-sharma-founder.webp"
-                alt="Vaibhav Sharma, Founder of Dibiz Studio"
-                width={363}
-                height={638}
-                loading="lazy"
-              />
-            </div>
+          <div className="ps-card ps-fd" style={{ gridTemplateColumns: "1fr" }}>
             <div>
               <span className="proven-btn">Meet the founder</span>
               <h2 className="font-display">
@@ -202,6 +279,11 @@ export default function AboutPage() {
               together under one roof, so nothing gets lost between teams. Want to join us? See{" "}
               <Link href="/career">open roles</Link>.
             </p>
+            <ul className={a.team}>
+              {TEAM.map((t) => (
+                <li key={t}>{t}</li>
+              ))}
+            </ul>
           </div>
           <div className="ps-card">
             <span className="proven-btn">Visit us</span>
