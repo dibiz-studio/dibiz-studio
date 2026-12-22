@@ -13,7 +13,7 @@ import { waLink } from "@/lib/site-data";
 // Short "what you get" chips per service, shown on the cards.
 const CHIPS: Record<string, string[]> = {
   "Content Production": ["Ad creatives", "UGC videos", "Reels", "Brand shoots"],
-  "Performance Marketing": ["Meta & Google ads", "Creative testing", "Scaling", "CAC & ROAS targets"],
+  "Performance Marketing": ["Meta ads", "Creative testing", "Scaling", "CAC & ROAS targets"],
   "Website & App Development": ["Shopify stores", "Next.js websites", "Web & mobile apps"],
   "Brand & Community": ["Positioning", "Influencers", "Community"],
 };
@@ -125,19 +125,13 @@ export default function ServicesIndex() {
             See Our Work
           </Link>
         </div>
-        <ul className={s.heroPills}>
-          <li><b>4</b> services</li>
-          <li><b>1</b> in-house team</li>
-          <li>Studio in <b>Mumbai</b></li>
-        </ul>
       </div>
 
       <div className={s.svcGrid}>
-        {servicePages.map((p, i) => (
+        {servicePages.map((p) => (
           <Link key={p.slug} href={serviceHref(p)} className={s.svc}>
             <div className={s.svcImg}>
               <Image src={p.img} alt={`${p.category} services`} width={800} height={600} sizes="(max-width: 640px) 100vw, 50vw" />
-              <span className={s.svcNum}>{String(i + 1).padStart(2, "0")}</span>
             </div>
             <div className={s.svcBody}>
               <h2>{p.category}</h2>
