@@ -15,10 +15,10 @@
 .chip b{font:700 1rem 'Unbounded',sans-serif;color:var(--accent)}
 .chip span{font-size:.75rem;color:var(--muted)}
 .chip1{left:0;top:18%}
-.chip2{right:0;bottom:16%;animation-delay:-3s}
+.chip2{right:0;top:46%;animation-delay:-3s}
 .chip2 b{font-size:.82rem;color:#fff}
 @keyframes float{50%{transform:translateY(-8px)}}
-@media(max-width:560px){.heroVisual{padding:1rem 0 2.5rem}.chip1{left:-.2rem;top:12%}.chip2{right:-.2rem;bottom:0}.photo{width:14rem}.photoTag{bottom:2.6rem}.stats{grid-template-columns:1fr}.stat{flex-direction:row;align-items:baseline;gap:1rem;padding:1.3rem 1.2rem}.stat b{flex:none;min-width:7.5rem}}
+
 
 .brands{padding:1rem 0 3rem}
 .brandsLabel{text-align:center;font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:0 0 1.2rem}
@@ -82,3 +82,18 @@
 .fLeads span{font-size:.85rem;color:var(--muted)}
 .fQuote{margin:0;padding:1.2rem 1.3rem;border-radius:1rem;background:rgba(245,131,39,.08);border:1px solid rgba(245,131,39,.3);font:600 .98rem/1.55 'Unbounded',sans-serif;color:#fff}
 @media(max-width:560px){.founder{padding:1.5rem}}
+
+/* Mobile hero: centred text, chips sit under the photo instead of on it */
+@media(max-width:700px){
+ .hero{padding-top:3rem;gap:2rem;text-align:center}
+ .heroText{display:flex;flex-direction:column;align-items:center}
+ .heroText h1{font-size:clamp(1.7rem,7.4vw,2.2rem);margin:.9rem 0 1rem}
+ .lead{font-size:.98rem;line-height:1.65;max-width:34rem}
+ .lead strong{white-space:nowrap}
+ .ctas{justify-content:center;margin-top:1.5rem}
+ .heroVisual{flex-direction:column;align-items:center;gap:.7rem;padding:0 0 .5rem}
+ .photo{width:15rem}
+ .chip{position:static;animation:none;align-items:center;text-align:center;width:15rem}
+ .chip1{order:2}
+ .chip2{order:3}
+}
