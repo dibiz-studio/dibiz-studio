@@ -3,7 +3,7 @@ import Link from "next/link";
 import { SITE } from "@/lib/blog";
 import { caseStudies } from "@/lib/case-studies";
 import { servicePages, serviceHref as serviceLink } from "@/lib/services";
-import { brandLogos, waLink } from "@/lib/site-data";
+import { clientLogos, clientLogoSrc, waLink } from "@/lib/site-data";
 import { DEFAULT_OG_IMAGE, JsonLd, orgRef } from "@/lib/seo";
 import CtaBox from "@/components/blog/CtaBox";
 import b from "../blog/blog.module.css";
@@ -21,25 +21,24 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION, images: [DEFAULT_OG_IMAGE.url] },
 };
 
-// Client logos from the homepage marquee, minus brands that already have a case study above
-// and one duplicate upload. Matched by the image ID in the Framer URL.
-const HIDDEN_LOGOS = [
-  "/mindwise.png",
-  "/zoukLogo.webp",
-  "/fuaarkLogo.webp",
-  "Tw1Q3rUISOWGx5PYiPbA9za0", // bloomastra (has its own case study)
-  "eQMFC3BzVjQWLjudFIARb9ivDA8", // Aayush, second copy of the same logo
-];
-// White or very light logos that disappear on a white card get a dark card instead.
-const LIGHT_LOGOS = [
-  "PanybpCnMAXRTAjbssfFuVp358", // white logo
-  "F0AMqzRJotPJXSpwXAUDohu1zQ", // SUYU, pale on white
-  "dWuG7k1iQ35t2GZRRGRBgoT7JA", // logo with its own dark background
-];
-const matches = (src: string, ids: string[]) => ids.some((id) => src.includes(id));
-const moreLogos = brandLogos.filter((src) => !matches(src, HIDDEN_LOGOS));
+// Clean, trimmed logos shared with the home and about pages (public/about/logos).
+const logoFor = (slug: string) => clientLogos.find((l) => l.slug === slug);
+const studySlugs = new Set(caseStudies.map((c) => c.slug));
+// Brands without their own case study go in the logo wall below.
+const moreLogos = clientLogos.filter((l) => !studySlugs.has(l.slug));
+// Both rows carry every logo (second row starts halfway) so neither row runs short.
 const half = Math.ceil(moreLogos.length / 2);
-const logoRows = [moreLogos.slice(0, half), moreLogos.slice(half)];
+const logoRows = [moreLogos, [...moreLogos.slice(half), ...moreLogos.slice(0, half)]];
+
+function Tile({ slug, fallback, alt, className }: { slug: string; fallback: string; alt: string; className: string }) {
+  const l = logoFor(slug);
+  return (
+    <span className={`${className} ${l?.dark ? s.dark : ""}`}>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src={l ? clientLogoSrc(l) : fallback} alt={alt} decoding="async" />
+    </span>
+  );
+}
 
 const serviceHref = (name: string) => {
   const p = servicePages.find((sp) => sp.category === name);
@@ -86,29 +85,38 @@ export default function CaseStudiesPage() {
           A few of the D2C brands we&apos;ve built websites, ad creatives, Meta ads and brands for, and what they say about
           working with us.
         </p>
+        <div className={s.heroCtas}>
+          <a
+            href={waLink("Hi Dibiz Studio, I saw your work and would like to discuss my brand.")}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn"
+            data-cta="work-hero"
+          >
+            Talk to Us on WhatsApp ↗
+          </a>
+          <Link href="/services" className="btn-ghost">
+            Our Services
+          </Link>
+        </div>
       </div>
 
       <nav aria-label="Jump to a case study" className={s.jump}>
         {caseStudies.map((c) => (
           <a key={c.slug} href={`#${c.slug}`}>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={c.logo} alt="" />
-            {c.brand}
+            <Tile slug={c.slug} fallback={c.logo} alt="" className={s.jumpTile} />
+            <span>{logoFor(c.slug)?.name ?? c.brand}</span>
           </a>
         ))}
       </nav>
 
       <div className={s.list}>
-        {caseStudies.map((c, i) => (
+        {caseStudies.map((c) => (
           <article key={c.slug} id={c.slug} className={s.study} aria-labelledby={`${c.slug}-title`}>
             <div className={s.side}>
-              <span className={s.num} aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
-              <div className={s.logo}>
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={c.logo} alt={`${c.brand} logo`} loading="lazy" decoding="async" />
-              </div>
+              <Tile slug={c.slug} fallback={c.logo} alt={`${c.brand} logo`} className={s.logo} />
               <h2 id={`${c.slug}-title`} className={s.brand}>
-                {c.brand}
+                {logoFor(c.slug)?.name ?? c.brand}
               </h2>
               {c.duration && <p className={s.duration}>{c.duration} together</p>}
               <ul className={s.tags} aria-label="Services">
@@ -150,6 +158,9 @@ export default function CaseStudiesPage() {
               )}
 
               <blockquote className={s.quote}>
+                <svg className={s.qmark} viewBox="0 0 32 24" aria-hidden="true">
+                  <path d="M0 24V14C0 6 4 1 12 0l1 4c-4 1-6 4-6 8h5v12H0Zm19 0V14c0-8 4-13 12-14l1 4c-4 1-6 4-6 8h5v12H19Z" />
+                </svg>
                 <p>&ldquo;{c.quote}&rdquo;</p>
                 <footer>— {c.quoteBy}</footer>
               </blockquote>
@@ -161,7 +172,7 @@ export default function CaseStudiesPage() {
                 rel="noopener noreferrer"
                 data-cta={`case-study-${c.slug}`}
               >
-                Want this for your brand? Chat on WhatsApp →
+                Want this for your brand? Chat on WhatsApp <i aria-hidden="true">→</i>
               </a>
             </div>
           </article>
@@ -180,10 +191,10 @@ export default function CaseStudiesPage() {
               {/* Each row is rendered twice for a seamless loop; the copy is hidden from screen readers. */}
               {[0, 1].map((copy) => (
                 <ul key={copy} className={s.row} aria-hidden={copy === 1 || undefined}>
-                  {row.map((src) => (
-                    <li key={src} className={matches(src, LIGHT_LOGOS) ? s.darkCard : undefined}>
+                  {row.map((l) => (
+                    <li key={l.slug} className={l.dark ? s.dark : undefined}>
                       {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img src={src} alt={copy === 1 ? "" : "Dibiz Studio client brand logo"} loading="lazy" decoding="async" />
+                      <img src={clientLogoSrc(l)} alt={copy === 1 ? "" : `${l.name} logo`} decoding="async" />
                     </li>
                   ))}
                 </ul>
