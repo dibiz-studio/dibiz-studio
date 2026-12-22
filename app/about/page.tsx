@@ -5,7 +5,7 @@ import Footer from "@/components/Footer";
 import CtaSection from "@/components/CtaSection";
 import StepTimeline from "@/components/StepTimeline";
 import { DEFAULT_OG_IMAGE, JsonLd, orgRef, SEO } from "@/lib/seo";
-import { brandLogos, howItWorksSteps, siteConfig, solutionTags, testimonials, waLink } from "@/lib/site-data";
+import { howItWorksSteps, siteConfig, solutionTags, testimonials, waLink } from "@/lib/site-data";
 import a from "./about.module.css";
 import { servicePages, serviceHref } from "@/lib/services";
 
@@ -48,6 +48,28 @@ const STATS = [
   { value: "6", label: "In-house skills: strategy, scripts, editing, design, ads and development" },
   { value: "1 team", label: "Owns the creative, the ads and the website, and answers for the result" },
   { value: "Mumbai", label: "Studio in Malad West, working with brands across India and abroad" },
+];
+
+// Client logos for the About page: trimmed to the same padding, one per brand.
+// Light or white logos sit on a dark tile so they stay visible.
+const LOGOS: { slug: string; name: string; dark?: boolean }[] = [
+  { slug: "mindwise", name: "Mindwise", dark: true },
+  { slug: "zouk", name: "Zouk" },
+  { slug: "fuaark", name: "Fuaark" },
+  { slug: "la-bella", name: "La Bella" },
+  { slug: "teknovace", name: "Teknovace" },
+  { slug: "signature", name: "Signature" },
+  { slug: "the-quad", name: "The Quad", dark: true },
+  { slug: "four-buttons", name: "Four Buttons" },
+  { slug: "nostrum", name: "Nostrum" },
+  { slug: "munchilicious", name: "Munchilicious" },
+  { slug: "aayush", name: "Aayush Wellness" },
+  { slug: "bloomastra", name: "Bloom Astra" },
+  { slug: "tmkoc", name: "Taarak Mehta Ka Ooltah Chashmah" },
+  { slug: "don-julio", name: "Don & Julio" },
+  { slug: "aerowalk", name: "Aerowalk" },
+  { slug: "xyxx", name: "XYXX", dark: true },
+  { slug: "suyu", name: "SUYU", dark: true },
 ];
 
 const TEAM = ["Strategists", "Scriptwriters", "Video editors", "Designers", "Performance marketers", "Developers"];
@@ -146,10 +168,10 @@ export default function AboutPage() {
           <p className={a.brandsLabel}>Brands we&apos;ve worked with</p>
           <div className={a.rail}>
             <div className={a.track}>
-              {[...brandLogos, ...brandLogos].map((src, i) => (
-                <span className={a.logo} key={i} aria-hidden={i >= brandLogos.length || undefined}>
+              {[...LOGOS, ...LOGOS].map((l, i) => (
+                <span className={`${a.logo}${l.dark ? ` ${a.logoDark}` : ""}`} key={i} aria-hidden={i >= LOGOS.length || undefined}>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={src} alt={i >= brandLogos.length ? "" : "Dibiz Studio client brand logo"} decoding="async" />
+                  <img src={`/about/logos/${l.slug}.webp`} alt={i >= LOGOS.length ? "" : `${l.name} logo`} decoding="async" />
                 </span>
               ))}
             </div>
@@ -185,7 +207,9 @@ export default function AboutPage() {
 
         <section className="container-x">
           <blockquote className={a.quote}>
-            <span className={a.qMark} aria-hidden="true">&ldquo;</span>
+            <svg className={a.qMark} viewBox="0 0 48 36" aria-hidden="true">
+              <path d="M0 36V21.6C0 9.6 6.4 2.4 19.2 0l2 4.8C13.6 7 10.4 11 10 16.8h9.2V36H0zm28.8 0V21.6c0-12 6.4-19.2 19.2-21.6l2 4.8c-7.6 2.2-10.8 6.2-11.2 12H48V36H28.8z" fill="currentColor" />
+            </svg>
             <p>
               We don&apos;t reinvent the wheel for every brand. We bring a{" "}
               <span className="ps-acc">proven growth engine</span>, built across brands, and customise and implement
@@ -193,7 +217,7 @@ export default function AboutPage() {
             </p>
             <footer>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/about/vaibhav-sharma-founder.webp" alt="" width={44} height={44} loading="lazy" />
+              <img src="/about/vaibhav-sharma-face.webp" alt="" width={44} height={44} loading="lazy" />
               <span>
                 <b>Vaibhav Sharma</b>
                 Founder, Dibiz Studio
@@ -235,13 +259,19 @@ export default function AboutPage() {
         </section>
 
         <section className="container-x">
-          <div className="ps-card ps-fd" style={{ gridTemplateColumns: "1fr" }}>
+          <div className={`ps-card ${a.founder}`}>
             <div>
               <span className="proven-btn">Meet the founder</span>
-              <h2 className="font-display">
-                Vaibhav <span className="ps-acc">Sharma</span>
-              </h2>
-              <p className="ps-fd-role">Founder, Dibiz Studio</p>
+              <div className={a.fHead}>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src="/about/vaibhav-sharma-face.webp" alt="Vaibhav Sharma" width={72} height={72} loading="lazy" />
+                <div>
+                  <h2 className="font-display">
+                    Vaibhav <span className="ps-acc">Sharma</span>
+                  </h2>
+                  <p className={a.fRole}>Founder, Dibiz Studio</p>
+                </div>
+              </div>
               <p>
                 Vaibhav built Dibiz Studio around one belief: brands don&apos;t need more deliverables, they need a
                 system that delivers growth. That system has been tested and refined across multiple brands, and
@@ -252,10 +282,6 @@ export default function AboutPage() {
                 personally keeps the team close to each client&apos;s numbers. Under him, Dibiz has grown into a
                 Mumbai studio that writes, shoots, edits, runs ads and builds websites in-house.
               </p>
-              <blockquote className="ps-fd-q">
-                &ldquo;We don&apos;t hire for resumes. We hire for hunger. If you want ownership, fast learning and
-                work that actually ships, you&apos;ll fit right in here.&rdquo;
-              </blockquote>
               <a
                 href="https://in.linkedin.com/company/dibiz-studio"
                 target="_blank"
@@ -264,6 +290,26 @@ export default function AboutPage() {
               >
                 Dibiz Studio on LinkedIn ↗
               </a>
+            </div>
+            <div className={a.fSide}>
+              <ul className={a.fLeads}>
+                <li>
+                  <b>Strategy for every brand</b>
+                  <span>From the first brief to scaling what works</span>
+                </li>
+                <li>
+                  <b>One team, one result</b>
+                  <span>Creative, ads and website under one roof</span>
+                </li>
+                <li>
+                  <b>Close to the numbers</b>
+                  <span>Orders, ROAS and revenue, not likes</span>
+                </li>
+              </ul>
+              <blockquote className={a.fQuote}>
+                &ldquo;We don&apos;t hire for resumes. We hire for hunger. If you want ownership, fast learning and
+                work that actually ships, you&apos;ll fit right in here.&rdquo;
+              </blockquote>
             </div>
           </div>
         </section>
