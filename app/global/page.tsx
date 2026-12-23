@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { DEFAULT_OG_IMAGE, JsonLd } from "@/lib/seo";
 import { landingJsonLd } from "@/lib/landing-schema";
+import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { globalHtml } from "./global-html";
 import GlobalInit from "./GlobalInit";
@@ -43,6 +44,7 @@ export default function GlobalLanding() {
           ],
         })}
       />
+      <Header />
       <div className="gl" lang="en" dangerouslySetInnerHTML={{ __html: globalHtml }} />
       <Footer />
       <GlobalInit />

@@ -64,9 +64,7 @@ export function initGlobalLanding() {
 
 
 (function(){
-  var bar=document.getElementById('sprog');
-  function sp(){var h=document.documentElement;var m=h.scrollHeight-h.clientHeight;bar.style.width=(m>0?h.scrollTop/m*100:0)+'%'}
-  addEventListener('scroll',sp,{passive:true});sp();
+  // The scroll progress line was removed; the shared site header is used now.
   document.querySelectorAll('.case,.fact,.cad').forEach(function(e){e.classList.add('spot')});
   document.querySelectorAll('.spot').forEach(function(e){e.addEventListener('pointermove',function(ev){var r=e.getBoundingClientRect();e.style.setProperty('--mx',(ev.clientX-r.left)+'px');e.style.setProperty('--my',(ev.clientY-r.top)+'px')})});
 })();
