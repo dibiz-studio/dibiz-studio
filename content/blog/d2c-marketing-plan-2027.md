@@ -7,7 +7,7 @@ updated: "2026-12-23"
 author: "Dibiz Studio Team"
 category: "Brand & Community"
 tags: ["d2c india", "marketing plan", "2027", "retention", "cac", "sale calendar"]
-cover: "/blog/d2c-marketing-plan-2027-opt.jpg"
+cover: "/blog/d2c-marketing-plan-2027-cover2.jpg"
 coverAlt: "Marketing plan board for 2027 with calendar and growth chart"
 faqs:
   - q: "How much should a D2C brand spend on marketing in 2027?"

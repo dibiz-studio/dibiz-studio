@@ -7,7 +7,7 @@ date: "2026-09-15"
 author: "Dibiz Studio Team"
 category: "Content Production"
 tags: ["ugc", "content production", "ad creatives", "d2c india", "instagram reels"]
-cover: "/blog/ugc-ads-for-d2c-brands-opt.jpg"
+cover: "/blog/ugc-ads-for-d2c-brands-cover2.jpg"
 coverAlt: "Creator filming a product review on a smartphone"
 faqs:
   - q: "What is a UGC ad?"

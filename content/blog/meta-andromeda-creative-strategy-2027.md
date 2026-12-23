@@ -7,7 +7,7 @@ updated: "2026-12-23"
 author: "Dibiz Studio Team"
 category: "Performance Marketing"
 tags: ["meta ads", "andromeda", "creative strategy", "d2c india", "advantage plus", "ad creatives"]
-cover: "/blog/meta-andromeda-creative-strategy-2027-opt.jpg"
+cover: "/blog/meta-andromeda-creative-strategy-2027-cover2.jpg"
 coverAlt: "Grid of different ad creative concepts on a dark screen"
 faqs:
   - q: "What is Meta's Andromeda update in simple words?"

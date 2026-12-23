@@ -4,7 +4,7 @@ seoTitle: "How to Choose a D2C Agency in Mumbai"
 description: "Hiring a marketing agency for your D2C brand? Ask these 12 questions before you sign, and learn the red flags that cost founders months and lakhs."
 date: "2026-12-02"
 author: "Dibiz Studio Team"
-cover: "/blog/how-to-choose-d2c-marketing-agency-mumbai-opt.jpg"
+cover: "/blog/how-to-choose-d2c-marketing-agency-mumbai-cover2.jpg"
 coverAlt: "Questions to ask before hiring a D2C marketing agency"
 category: "Performance Marketing"
 tags: ["d2c marketing agency", "digital marketing agency mumbai", "meta ads agency", "d2c india", "hiring an agency"]

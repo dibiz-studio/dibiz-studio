@@ -7,7 +7,7 @@ updated: "2026-12-23"
 author: "Dibiz Studio Team"
 category: "Website & App Development"
 tags: ["ai search", "chatgpt shopping", "google ai mode", "d2c india", "seo", "geo"]
-cover: "/blog/get-d2c-brand-recommended-by-chatgpt-opt.jpg"
+cover: "/blog/get-d2c-brand-recommended-by-chatgpt-cover2.jpg"
 coverAlt: "Phone showing an AI assistant recommending a D2C brand"
 faqs:
   - q: "Can I pay to appear in ChatGPT's answers?"
