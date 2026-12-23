@@ -75,6 +75,13 @@ export default function Hero() {
               <br />
               &amp; Tech.
             </p>
+            <p className="hero-what">We build your website, create your content, run your ads and grow your Instagram. One team, one plan.</p>
+            <ul className="hero-svcs" aria-label="What we do">
+              <li><span className="hs-full">Websites &amp; Apps</span><span className="hs-short" aria-hidden="true">Websites &amp; Apps</span></li>
+              <li><span className="hs-full">Content &amp; Ad Creatives</span><span className="hs-short" aria-hidden="true">Content &amp; Reels</span></li>
+              <li><span className="hs-full">Performance Marketing</span><span className="hs-short" aria-hidden="true">Performance Ads</span></li>
+              <li><span className="hs-full">Social Media &amp; Brand</span><span className="hs-short" aria-hidden="true">Social &amp; Brand</span></li>
+            </ul>
             <div className="hero-trust" style={{ flexWrap: "nowrap", gap: "clamp(0.75rem, 3vw, 1.1rem)" }}>
               <div className="hero-trust-avatars" style={{ flexShrink: 0 }}>
                 {testimonials.map((t, i) => (

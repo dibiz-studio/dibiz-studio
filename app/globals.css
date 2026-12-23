@@ -688,3 +688,17 @@ header.scrolled{box-shadow:0 10px 30px -15px rgba(0,0,0,.6);}
 .wb-parts li{display:flex;flex-direction:column;gap:.15rem;padding:.75rem .85rem;border:1px solid var(--border);border-radius:.9rem;background:#111;font-size:.78rem;color:var(--muted)}
 .wb-parts b{font-size:.9rem;color:var(--text)}
 @media(min-width:901px){.wb-wide .wb-shot{aspect-ratio:auto;min-height:0}.wb-wide .wb-body{padding:1.6rem 1.6rem 1.6rem}}
+
+/* Hero: one plain line on what we do, plus the three services */
+.hero-what{margin:1.1rem 0 0;max-width:34rem;font-size:1.05rem;line-height:1.5;color:#cfcfcf;animation:cardIn 1s ease .2s both}
+.hero-svcs{list-style:none;padding:0;margin:.9rem 0 0;display:flex;flex-wrap:wrap;gap:.5rem;animation:cardIn 1s ease .25s both}
+.hero-svcs li{padding:.42rem .85rem;border:1px solid var(--border);border-radius:999px;font-size:.8rem;font-weight:700;color:var(--text);background:#141414}
+.hero-svcs li::before{content:"";display:inline-block;width:.42rem;height:.42rem;border-radius:50%;background:var(--accent);margin-right:.5rem;vertical-align:middle}
+@media(max-width:640px){.hero-what{font-size:.98rem}.hero-svcs li{font-size:.74rem}}
+/* Hero services: a tidy 2 x 2 grid on every screen */
+.hero-svcs{display:grid;grid-template-columns:repeat(2,minmax(0,15.5rem));gap:.55rem}
+.hero-svcs li{display:flex;align-items:center;gap:.5rem;padding:.55rem .85rem;border-radius:.8rem;line-height:1.25}
+.hero-svcs li::before{flex:none;margin-right:0}
+@media(max-width:640px){.hero-svcs{grid-template-columns:1fr 1fr;gap:.45rem}.hero-svcs li{padding:.5rem .65rem;font-size:.74rem}}
+.hs-short{display:none}
+@media(max-width:640px){.hs-full{display:none}.hs-short{display:inline}.hero-svcs li{white-space:nowrap;font-size:.78rem;padding:.6rem .7rem}}
