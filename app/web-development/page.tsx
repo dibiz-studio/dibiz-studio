@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { DEFAULT_OG_IMAGE, JsonLd } from "@/lib/seo";
 import { landingJsonLd } from "@/lib/landing-schema";
+import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { landingHtml } from "./landing-html";
 import LandingInit from "./LandingInit";
@@ -29,6 +30,7 @@ export default function WebDevelopmentLanding() {
   return (
     <>
       <JsonLd data={landingJsonLd({ html: landingHtml, path: "/web-development", name: "Website & App Development", serviceType: "Website and app development", description: DESCRIPTION })} />
+      <Header />
       <div className="lpw" dangerouslySetInnerHTML={{ __html: landingHtml }} />
       <Footer />
       <LandingInit />

@@ -183,7 +183,7 @@ export function initWebLanding() {
 
 (function(){
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var nav = document.querySelector(".nav");
+  var nav = null; // the shared site header is used now
   function onScroll(){ if (nav) nav.classList.toggle("scrolled", scrollY > 20); }
   addEventListener("scroll", onScroll, {passive:true}); onScroll();
   if (reduce || !("IntersectionObserver" in window)) return;

@@ -422,9 +422,85 @@ html:has(.lpw){scroll-padding-top:90px}
 @media (max-width:680px){.lpw .cn-box{grid-template-columns:1fr;padding:26px 20px;text-align:center;justify-items:center}.lpw .cn-copy p{margin-inline:auto}.lpw .cn-acts{grid-template-columns:1fr}.lpw .cn-ava{width:90px;height:90px}}
 
 /* Site footer below the landing page: keep its last line clear of the fixed WhatsApp button / mobile bar. */
-@media (max-width:680px){html:has(.lpw) .footer{padding-bottom:84px}}
+
 
 /* The small label above the headline is the page H1 (keyword); keep it looking like the label. */
 .lpw h1.eyebrow{font-family:inherit;line-height:1.35;text-wrap:wrap}
 .lpw h1.eyebrow .dot{flex:none}
 @media (max-width:600px){.lpw h1.eyebrow{letter-spacing:.08em;border-radius:16px}}
+
+/* ===== Match the rest of dibizstudio.in (Dec 2026): site header, brand colours only, one card and label style ===== */
+.lpw{--surface:#141414;--surface-2:#1a1a1a;--line:#2a2a2a;--text:#f5f5f5;--muted:#a3a3a3;--accent-2:#f58327;--ok:#f58327}
+.lpw h1,.lpw .hh,.lpw h2,.lpw h3{letter-spacing:0}
+.lpw .w-hero .hh{font-weight:700}
+.lpw .w-hero::after{display:none}
+.lpw .w-hero::before{background:radial-gradient(closest-side,rgba(245,131,39,.16),transparent 70%)}
+.lpw .card-form::before,.lpw .hero-copy .mini::before,.lpw .res::after,.lpw .svc::after{display:none}
+
+/* Labels: the site's pill style */
+.lpw .sec-head .kicker,.lpw .kicker-s,.lpw .cn-copy .kicker-s,.lpw .eyebrow{display:inline-flex;align-items:center;justify-self:start;width:max-content;max-width:100%;padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:transparent;color:#b8b8b8;font:600 .8rem/1.3 var(--body);letter-spacing:.08em;text-transform:uppercase;white-space:normal}
+.lpw .eyebrow{width:auto}
+.lpw .sec-head .kicker::before{display:none}
+.lpw .dot{background:var(--accent);box-shadow:0 0 0 4px rgba(245,131,39,.18)}
+
+/* Every section heading centred, one size */
+.lpw .sec-head{margin-inline:auto;text-align:center;justify-items:center}
+.lpw .sec-head .kicker{justify-self:center}
+.lpw .sec-head p{margin-inline:auto}
+.lpw .sec-head h2,.lpw .builder h2,.lpw .cn-copy h2{font-size:clamp(1.8rem,3.4vw,2.7rem);font-weight:700}
+.lpw .sec-head h2 .o,.lpw h2 .o{color:var(--accent)}
+.lpw .builder-side .sec-head{margin:0;text-align:left;justify-items:start}
+.lpw .builder-side .sec-head .kicker{justify-self:start}
+
+/* Brand colours only */
+.lpw .btn-wa{background:#fff;color:#111}
+.lpw .btn-wa:hover{background:#efefef}
+.lpw .w-stars{color:var(--accent)}
+.lpw .pill,.lpw .proj-tag span.g{background:rgba(245,131,39,.12);color:var(--accent)}
+.lpw .done .check{background:rgba(245,131,39,.14);color:var(--accent)}
+.lpw .cn-ava .online{background:var(--accent)}
+.lpw .cmp-row .no::before{color:#8a8a8a}
+
+/* Buttons like the site's .btn */
+.lpw .btn-primary{color:#151005;box-shadow:none}
+.lpw .btn-primary:hover{box-shadow:0 8px 30px -6px rgba(245,131,39,.55)}
+
+/* One card style */
+.lpw .card-form,.lpw .mini,.lpw .res,.lpw .midcap,.lpw .cn-box,.lpw .feature,.lpw .design-band,.lpw .pcard,.lpw .svc,.lpw .why,.lpw .inc,.lpw .w-step,.lpw .tq,.lpw .wizard,.lpw .faq details,.lpw .cmp{background:var(--surface);border:1px solid var(--line);box-shadow:none}
+.lpw .res,.lpw .midcap,.lpw .cn-box,.lpw .feature,.lpw .design-band,.lpw .pcard,.lpw .svc,.lpw .why,.lpw .inc,.lpw .w-step,.lpw .tq,.lpw .cmp{border-radius:22px}
+.lpw .res:hover,.lpw .pcard:hover,.lpw .svc:hover,.lpw .why:hover,.lpw .inc:hover,.lpw .w-step:hover,.lpw .tq:hover{border-color:rgba(245,131,39,.45);box-shadow:none}
+.lpw .final-box{background:var(--surface);border:1px solid var(--line);border-radius:22px}
+.lpw .why .ic,.lpw .inc .ic,.lpw .svc-icon{background:rgba(245,131,39,.1);color:var(--accent)}
+/* Step numbers: outlined orange circles, like the other pages */
+.lpw .w-step::before{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--accent);color:var(--accent);-webkit-text-stroke:0;font:700 .95rem/1 var(--display)}
+
+/* Logos: same tiles as the home page */
+.lpw .logo-row li{width:160px;height:80px;padding:0;background:#fff;border:1px solid #fff;border-radius:16px;display:grid;place-items:center}
+.lpw .logo-row li.dk{background:#161616;border-color:var(--line)}
+.lpw .logo-row li img{width:auto;height:auto;max-width:72%;max-height:42px;object-fit:contain}
+.lpw .logos p{text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;font-weight:600;color:var(--muted)}
+
+/* Testimonials: same cards as the Growth Marketing page */
+.lpw .tq-g{display:inline-block;padding:3px 10px;border-radius:999px;background:rgba(245,131,39,.14);color:var(--accent);font-weight:700}
+.lpw .tq-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.lpw .tq{margin:0;display:flex;flex-direction:column;gap:18px;padding:26px;transition:border-color .3s}
+.lpw .tq-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.lpw .tq-lg{width:104px;height:52px;flex:none;border-radius:12px;background:#fff;border:1px solid #fff;display:grid;place-items:center}
+.lpw .tq-lg.dk{background:#161616;border-color:var(--line)}
+.lpw .tq-lg img{max-width:72%;max-height:28px;width:auto;height:auto;object-fit:contain}
+.lpw .tq-chip{display:grid;text-align:right;font-size:12px;color:var(--muted);line-height:1.35}
+.lpw .tq-chip b{font:700 .9rem/1.2 var(--display);color:var(--accent)}
+.lpw .tq blockquote{margin:0;flex:1;font-size:1.02rem;line-height:1.62;color:#ececec}
+.lpw .tq blockquote::before{content:"\201C";display:block;font:800 3rem/.6 Georgia,serif;color:var(--accent);margin:10px 0 8px}
+.lpw .tq figcaption{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:14px;border-top:1px solid var(--line);font-weight:700;font-size:.95rem}
+.lpw .tq-stars{color:var(--accent);letter-spacing:2px;font-size:.9rem;order:2}
+@media (max-width:1000px){.lpw .tq-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:700px){
+  .lpw .tq-grid{grid-template-columns:1fr}
+  .lpw .logo-row li{width:132px;height:66px}.lpw .logo-row li img{max-height:34px}
+  .lpw .builder-side,.lpw .builder-side .sec-head{text-align:center;justify-items:center}
+  .lpw .builder-side .sec-head .kicker{justify-self:center}
+  .lpw .res b{font-size:1.6rem;white-space:nowrap}
+  .lpw .w-btn{white-space:nowrap}
+}
+@media (min-width:1000px){.lpw .logos .logo-row{flex-wrap:nowrap;gap:12px}.lpw .logos .logo-row li{width:150px}}
