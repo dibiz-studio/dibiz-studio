@@ -1,7 +1,7 @@
 ---
 title: "Meta's Andromeda Update: Why More Ads Aren't Fixing Your Results (and What to Do in 2027)"
 seoTitle: "Meta Andromeda: Creative Strategy for 2027"
-description: "Meta now picks who sees your ad mostly from the creative itself. Here's what the Andromeda update changed for D2C brands in India, and how to plan ad creatives that actually scale in 2027."
+description: "Meta's Andromeda update picks audiences from your creative. What changed for D2C brands in India, and how to plan Meta ad creatives that scale in 2027."
 date: "2026-12-23"
 updated: "2026-12-23"
 author: "Dibiz Studio Team"

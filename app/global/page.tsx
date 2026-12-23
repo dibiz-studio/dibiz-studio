@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { DEFAULT_OG_IMAGE, JsonLd } from "@/lib/seo";
+import { JsonLd } from "@/lib/seo";
 import { landingJsonLd } from "@/lib/landing-schema";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -7,16 +7,18 @@ import { globalHtml } from "./global-html";
 import GlobalInit from "./GlobalInit";
 import "./global.css";
 
-const TITLE = "Shopify, Website & App Development for Global Brands";
+const TITLE = "Website & Shopify Developers for US, UK & Dubai";
 const DESCRIPTION =
-  "Shopify stores, Next.js websites and iOS & Android apps for businesses in the US, UK, Dubai, Canada and worldwide. Pay by PayPal or card.";
+  "Hire an expert Shopify, website and app development team in India for your US, UK, Dubai or Canada business. Fixed quotes, weekly updates, PayPal or card.";
+
+const OG_IMAGE = { url: "/og/global.jpg", width: 1200, height: 630, alt: "Dibiz Studio builds websites and apps for brands in the US, UK, Dubai and Canada" };
 
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: "/global" },
-  openGraph: { type: "website", url: "/global", title: TITLE, description: DESCRIPTION, locale: "en_US", images: [DEFAULT_OG_IMAGE] },
-  twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION, images: [DEFAULT_OG_IMAGE.url] },
+  openGraph: { type: "website", url: "/global", title: TITLE, description: DESCRIPTION, locale: "en_US", images: [OG_IMAGE] },
+  twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION, images: [OG_IMAGE.url] },
 };
 
 /**

@@ -33,6 +33,9 @@ So which should a D2C brand build: a Shopify store, a fully custom website, or s
 
 > **The short answer:** start on Shopify with a strong, conversion-focused design. Move to a headless or custom build when your brand, speed or feature needs outgrow what a theme can do.
 
+
+> **Also worth knowing:** shoppers now ask ChatGPT and Google AI Mode what to buy. Here is [how to get your D2C brand recommended by AI](/blog/get-d2c-brand-recommended-by-chatgpt). Based outside India? Read our guide to [hiring a website team in India](/blog/hire-website-developers-in-india).
+
 ## The three options, explained simply
 
 ### 1. Shopify with a theme

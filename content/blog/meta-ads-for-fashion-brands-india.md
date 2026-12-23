@@ -31,6 +31,9 @@ The good news: the brands that win are rarely the ones with the biggest budgets.
 
 > **The short version:** fix tracking first, keep your campaigns simple, spend most of your energy on creative testing, and only scale what has already proven it can sell.
 
+
+> **New for 2027:** Meta now finds buyers mostly from the creative itself. See [how the Andromeda update changes your creative plan](/blog/meta-andromeda-creative-strategy-2027).
+
 ## Step 1: Fix your tracking before you spend a rupee
 
 Meta's delivery system learns from the conversion data you send it. If that data is incomplete, the algorithm optimises for the wrong people.

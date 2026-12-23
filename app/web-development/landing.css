@@ -504,3 +504,4 @@ html:has(.lpw){scroll-padding-top:90px}
   .lpw .w-btn{white-space:nowrap}
 }
 @media (min-width:1000px){.lpw .logos .logo-row{flex-wrap:nowrap;gap:12px}.lpw .logos .logo-row li{width:150px}}
+.lpw .intl{max-width:860px;margin:22px auto 0;text-align:center;color:var(--muted)}.lpw .intl a{color:var(--accent);font-weight:700;text-decoration:none}

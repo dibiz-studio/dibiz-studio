@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { DEFAULT_OG_IMAGE, JsonLd } from "@/lib/seo";
+import { JsonLd } from "@/lib/seo";
 import { landingJsonLd } from "@/lib/landing-schema";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -11,12 +11,14 @@ const TITLE = "Content Production & Ad Film Studio in Mumbai";
 const DESCRIPTION =
   "Meta ad creatives, ad films, UGC and creator content for D2C brands, shot and edited in-house in Mumbai. Watch ads we made for XYXX, Fuaark and Signature.";
 
+const OG_IMAGE = { url: "/og/content-production.jpg", width: 1200, height: 630, alt: "Dibiz Studio content production: Meta ad creatives and ad films made in Mumbai" };
+
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: "/content-production" },
-  openGraph: { type: "website", url: "/content-production", title: TITLE, description: DESCRIPTION, images: [DEFAULT_OG_IMAGE] },
-  twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION, images: [DEFAULT_OG_IMAGE.url] },
+  openGraph: { type: "website", url: "/content-production", title: TITLE, description: DESCRIPTION, images: [OG_IMAGE] },
+  twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION, images: [OG_IMAGE.url] },
 };
 
 /**

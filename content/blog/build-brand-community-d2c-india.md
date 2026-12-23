@@ -25,6 +25,9 @@ A **community** doesn't. Customers who feel connected to your brand buy again, f
 
 > **The short version:** get clear on who you're for and what you stand for, talk like your customers talk, give people reasons to participate, and show up consistently, long before you ask them to buy.
 
+
+> **Planning next year?** Read our [D2C marketing plan for 2027](/blog/d2c-marketing-plan-2027), with a Q1 sale calendar.
+
 ## Why community matters more than ever
 
 - **Ads are getting more expensive.** A customer who buys three times is worth far more than one who buys once, and community drives repeat purchase.

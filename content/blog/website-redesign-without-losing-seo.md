@@ -29,6 +29,9 @@ This checklist is what we follow when we rebuild D2C websites, whether the move 
 
 > **The short version:** list every old URL, redirect each one to its new home with a 301, keep your titles and descriptions, and tell Google about the new site the day it goes live.
 
+
+> **Also worth knowing:** shoppers now ask ChatGPT and Google AI Mode what to buy. Here is [how to get your D2C brand recommended by AI](/blog/get-d2c-brand-recommended-by-chatgpt).
+
 ## Before you start: save what you already have
 
 ### 1. Export every URL Google knows about

@@ -1,7 +1,7 @@
 ---
 title: "How to Get Your D2C Brand Recommended by ChatGPT and Google AI Mode (2026 Guide)"
 seoTitle: "Get Your Brand Recommended by ChatGPT"
-description: "Shoppers in India now ask ChatGPT and Google's AI Mode what to buy. Here's how AI picks which brands to recommend, and a practical checklist to make your D2C website one of them."
+description: "Indian shoppers now ask ChatGPT and Google AI Mode what to buy. How AI picks brands, and a 10-step checklist to get your D2C brand recommended."
 date: "2026-12-23"
 updated: "2026-12-23"
 author: "Dibiz Studio Team"

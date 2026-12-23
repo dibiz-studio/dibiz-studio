@@ -28,6 +28,8 @@ We hear this from D2C founders every week. In most cases, the ads aren't the onl
 
 Here are the seven reasons we see most often, roughly in the order you should check them.
 
+If your account runs many ads but results keep falling, also read [why more Meta ads aren't fixing your results](/blog/meta-andromeda-creative-strategy-2027).
+
 ## 1. Your tracking is broken
 
 If the platform cannot see your sales, it cannot optimise for buyers, and your reported ROAS will look worse than reality.

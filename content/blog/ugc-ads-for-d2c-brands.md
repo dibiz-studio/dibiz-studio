@@ -28,6 +28,9 @@ Scroll through Instagram for a minute and notice which ads you actually stop for
 
 That's **UGC**, or user-generated content, and for many D2C brands it has become the most reliable creative format on Meta, YouTube Shorts and beyond.
 
+
+> **Planning next year?** Read our [D2C marketing plan for 2027](/blog/d2c-marketing-plan-2027), with a Q1 sale calendar.
+
 ## What is a UGC ad?
 
 A UGC ad is an advert made to look and feel like content from a real customer or creator:

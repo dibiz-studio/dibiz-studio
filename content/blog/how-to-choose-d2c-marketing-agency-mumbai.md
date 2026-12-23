@@ -27,6 +27,9 @@ Mumbai has hundreds of agencies, from one-person freelancers to large networks. 
 
 > **The short version:** pick the team that can explain how they will find your winning product, message and ad, show you real accounts they have grown, and tell you exactly what you will see every week.
 
+
+> **Planning next year?** Read our [D2C marketing plan for 2027](/blog/d2c-marketing-plan-2027), with a Q1 sale calendar.
+
 ## First, know what you are hiring for
 
 Before talking to anyone, write down where your growth is actually stuck. Most D2C brands are stuck in one of four places:

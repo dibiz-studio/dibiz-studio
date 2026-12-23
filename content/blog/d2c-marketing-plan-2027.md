@@ -1,7 +1,7 @@
 ---
 title: "D2C Marketing Plan for 2027: What to Change When Ad Costs Keep Rising"
 seoTitle: "D2C Marketing Plan for 2027 (India)"
-description: "Customer acquisition is getting more expensive for Indian D2C brands. Here's a practical 2027 marketing plan: where to spend, what to fix first, and a Q1 sale calendar from Republic Day to Holi."
+description: "A practical 2027 marketing plan for Indian D2C brands facing rising ad costs: where to spend, what to fix first, and a Q1 sale calendar to Holi."
 date: "2026-12-23"
 updated: "2026-12-23"
 author: "Dibiz Studio Team"
