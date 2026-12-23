@@ -93,7 +93,7 @@ export const landingHtml = [
   "  <div class=\"wrap who-grid\">",
   "    <div>",
   "      <span class=\"kicker-s\">Who are we?</span>",
-  "      <h2 id=\"who-title\"><span class=\"o\">We are not a Marketing Agency.</span><br>We are a Growth Partner.</h2>",
+  "      <h2 id=\"who-title\">We are not a marketing agency.<br>We are a <span class=\"o\">growth partner.</span></h2>",
   "      <div class=\"job\">",
   "        <p>Our job is to understand:</p>",
   "        <ul>",

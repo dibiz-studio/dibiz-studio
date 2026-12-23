@@ -1088,3 +1088,37 @@ html:has(.lpg){scroll-padding-top:90px}
 /* The hero label is long: let it wrap instead of widening the page */
 .lpg .eyebrow,.lpg h1.eyebrow{width:auto;white-space:normal}
 @media (max-width:600px){.lpg h1.eyebrow{font-size:.7rem;letter-spacing:.06em}}
+
+/* ===== Same look as the rest of the site: flat black sections, one card style, centred headings ===== */
+/* Sections: plain background, no coloured glows behind them */
+.lpg .reels-sec,.lpg .tqs{background:none}
+.lpg .g-hero::after{display:none}
+.lpg .g-hero::before{background:radial-gradient(closest-side,rgba(245,131,39,.16),transparent 70%)}
+.lpg .g-hero .aura,.lpg .res::after,.lpg .svc::after,.lpg .engine .glow,.lpg .ix-glow{display:none}
+.lpg .card-form::before,.lpg .hero-copy .mini::before{display:none}
+
+/* One card style: dark grey, thin border, same corners, no shadows or tinted gradients */
+.lpg .card-form,.lpg .mini,.lpg .job,.lpg .sop,.lpg .res,.lpg .midcap,.lpg .rs-cta,.lpg .cn-box,.lpg .founders,
+.lpg .stage,.lpg .stage.hot,.lpg .pillar,.lpg .pillar.hot,.lpg .step,.lpg .story,.lpg .story.big,.lpg .tq,.lpg .fixc,
+.lpg .pq,.lpg .metrics .hi,.lpg .node,.lpg .feature,.lpg .series,.lpg .case,.lpg .design-band,.lpg .ix-card,.lpg .rcard,
+.lpg .faq details,.lpg .wizard,.lpg .kchip{background:var(--surface);border:1px solid var(--line);box-shadow:none}
+.lpg .card-form,.lpg .mini,.lpg .job,.lpg .sop,.lpg .res,.lpg .midcap,.lpg .rs-cta,.lpg .cn-box,.lpg .founders,.lpg .stage,
+.lpg .pillar,.lpg .step,.lpg .story,.lpg .tq,.lpg .fixc,.lpg .feature,.lpg .series,.lpg .case,.lpg .ix-card,.lpg .rcard{border-radius:22px}
+.lpg .res:hover,.lpg .tq:hover,.lpg .fixc:hover,.lpg .ix-card:hover,.lpg .stage:hover{border-color:rgba(245,131,39,.45)}
+.lpg .ix-vis{background:var(--surface-2)}
+.lpg .final-box{background:var(--surface);border:1px solid var(--line);border-radius:22px}
+.lpg .cn-ava{box-shadow:none}
+
+/* Headings: centred with the label on top, like the Services and Work pages */
+.lpg .rs-head,.lpg .ix-head{display:grid;justify-items:center;text-align:center}
+.lpg .rs-head .sec-head,.lpg .ix-head .sec-head{margin-inline:auto;justify-items:center;text-align:center}
+.lpg .rs-head .sec-head p,.lpg .ix-head .sec-head p{margin-inline:auto}
+.lpg .ix-head .ix-nav{margin-top:18px}
+@media (min-width:900px){.lpg .rfilters,.lpg .ix-jumps{justify-content:center}}
+.lpg .sec-head h2,.lpg .who h2,.lpg .builder h2,.lpg .fd-copy h2,.lpg .cn-copy h2{font-size:clamp(1.8rem,3.4vw,2.7rem);font-weight:700}
+.lpg .who h2 .o{color:var(--accent)}
+.lpg .ix-acc{color:var(--accent)}
+
+/* Small numbers and icons in the brand orange, outlined like the other pages */
+.lpg .job li span,.lpg .sop li::before{background:transparent;border:1px solid var(--accent);color:var(--accent);border-radius:50%}
+.lpg .rs-head .sec-head .kicker,.lpg .ix-head .sec-head .kicker{justify-self:center}
