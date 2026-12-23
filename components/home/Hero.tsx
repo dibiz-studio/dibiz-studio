@@ -66,7 +66,7 @@ export default function Hero() {
           <div className="hero-text-col">
             {/* The page's main heading (H1) carries the search keyword; the big line below is the visual headline. */}
             <h1 className="hero-eyebrow" style={{ marginTop: 0 }}>
-              <span className="pulse-dot" /> D2C Marketing &amp; Growth Agency in Mumbai
+              <span className="pulse-dot" /> Websites, Content &amp; Performance Marketing Under One Roof in Mumbai
             </h1>
             <p className="hero-title font-display">
               Scaling <span className="brand-highlight">Brands<span className="mega" aria-hidden="true">📣</span></span>

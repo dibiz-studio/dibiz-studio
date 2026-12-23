@@ -13,6 +13,7 @@ import Testimonials from "@/components/home/Testimonials";
 import ResultsCoverflow from "@/components/home/ResultsCoverflow";
 import LatestGuides from "@/components/home/LatestGuides";
 import GlobalStrip from "@/components/home/GlobalStrip";
+import WebsitesBuilt from "@/components/home/WebsitesBuilt";
 
 // Title and description come from the root layout defaults; this pins the canonical URL.
 export const metadata: Metadata = {
@@ -26,6 +27,7 @@ export default function HomePage() {
       <Header />
       <Hero />
       <GlobalStrip />
+      <WebsitesBuilt />
       <RevealSection />
       <Solution />
       <Services />
