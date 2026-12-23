@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { DEFAULT_OG_IMAGE, JsonLd } from "@/lib/seo";
 import { landingJsonLd } from "@/lib/landing-schema";
+import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { landingHtml } from "./landing-html";
 import LandingInit from "./LandingInit";
@@ -24,12 +25,13 @@ export const metadata: Metadata = {
  * (showreel player, brief wizard, WhatsApp links) in the browser.
  * All styles are scoped under .lpc so they never touch the rest of the site.
  * The reels are shared with the Growth Marketing page (/lp/growth/reels/).
- * The footer is the shared site footer, so this page matches the others.
+ * The header, footer and floating WhatsApp button are the shared site ones, so this page matches the others.
  */
 export default function ContentProductionLanding() {
   return (
     <>
       <JsonLd data={landingJsonLd({ html: landingHtml, path: "/content-production", name: "Content Production & Ad Films", serviceType: "Video and ad creative production", description: DESCRIPTION })} />
+      <Header />
       <div className="lpc" dangerouslySetInnerHTML={{ __html: landingHtml }} />
       <Footer />
       <LandingInit />

@@ -8,7 +8,7 @@ const R=[{"id": "Dcy9cfFITzG", "brand": "Fuaark", "title": "Ads people actually 
 const wa=m=>"https://wa.me/918928186991?text="+encodeURIComponent(m);
 document.querySelectorAll("[data-wa]").forEach(a=>{a.href=wa(a.dataset.wa);a.target="_blank";a.rel="noopener"});
 const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
-const nav=document.getElementById("nav");const onS=()=>nav.classList.toggle("on",scrollY>30);addEventListener("scroll",onS,{passive:true});onS();
+// The site header is shared with every page now, so there is no landing nav to update on scroll.
 
 /* lazy-play any muted preview while on screen */
 const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting&&!reduce){if(!v.src&&v.dataset.src)v.src=v.dataset.src;v.play().catch(()=>{})}else v.pause()}),{threshold:.2});
