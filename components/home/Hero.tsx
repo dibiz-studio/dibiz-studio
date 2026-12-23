@@ -63,7 +63,7 @@ export default function Hero() {
       <div className="arches" />
       <div className="container-x hero-inner">
         <div className="hero-grid">
-          <div className="hero-text-col">
+          <div className="hero-text-col hero-area-text">
             {/* The page's main heading (H1) carries the search keyword; the big line below is the visual headline. */}
             <h1 className="hero-eyebrow" style={{ marginTop: 0 }}>
               <span className="pulse-dot" /> Websites, Content &amp; Performance Marketing Under One Roof in Mumbai
@@ -82,45 +82,45 @@ export default function Hero() {
               <li><span className="hs-full">Performance Marketing</span><span className="hs-short" aria-hidden="true">Performance Ads</span></li>
               <li><span className="hs-full">Social Media &amp; Brand</span><span className="hs-short" aria-hidden="true">Social &amp; Brand</span></li>
             </ul>
-            <div className="hero-trust" style={{ flexWrap: "nowrap", gap: "clamp(0.75rem, 3vw, 1.1rem)" }}>
-              <div className="hero-trust-avatars" style={{ flexShrink: 0 }}>
-                {testimonials.map((t, i) => (
-                  <img
-                    key={t.img}
-                    src={t.img}
-                    alt={`${t.role} logo`}
-                    title={t.role}
-                    style={{
-                      width: "clamp(2.1rem, 8vw, 2.6rem)",
-                      height: "clamp(2.1rem, 8vw, 2.6rem)",
-                      marginLeft: i ? "-0.5rem" : 0,
-                      padding: "clamp(3px, 1vw, 4px)",
-                      objectFit: "contain",
-                      background: "#fff",
-                      position: "relative",
-                      zIndex: testimonials.length - i,
-                    }}
-                  />
-                ))}
-              </div>
-              <div className="hero-trust-divider" />
-              <div style={{ minWidth: 0 }}>
-                <div className="hero-trust-stars">★★★★★</div>
-                <div className="hero-trust-sub" style={{ marginTop: 4, lineHeight: 1.35 }}>200+ 5-star reviews from D2C founders</div>
-              </div>
-            </div>
-            <div className="hero-cta-row">
-              <a href={waLink(waMessages.hero)} target="_blank" rel="noopener noreferrer" className="btn">
-                Schedule a Call ↗
-              </a>
-              <a href="#work" className="btn-ghost">
-                See Our Work
-              </a>
-            </div>
           </div>
-          <div className="hero-images">
+          <div className="hero-images hero-area-images">
             <ReelColumn videos={heroReelCol1Videos} colRef={col1Ref} />
             <ReelColumn videos={heroReelCol2Videos} slow colRef={col2Ref} />
+          </div>
+          <div className="hero-trust hero-area-trust" style={{ flexWrap: "nowrap", gap: "clamp(0.75rem, 3vw, 1.1rem)" }}>
+            <div className="hero-trust-avatars" style={{ flexShrink: 0 }}>
+              {testimonials.map((t, i) => (
+                <img
+                  key={t.img}
+                  src={t.img}
+                  alt={`${t.role} logo`}
+                  title={t.role}
+                  style={{
+                    width: "clamp(2.1rem, 8vw, 2.6rem)",
+                    height: "clamp(2.1rem, 8vw, 2.6rem)",
+                    marginLeft: i ? "-0.5rem" : 0,
+                    padding: "clamp(3px, 1vw, 4px)",
+                    objectFit: "contain",
+                    background: "#fff",
+                    position: "relative",
+                    zIndex: testimonials.length - i,
+                  }}
+                />
+              ))}
+            </div>
+            <div className="hero-trust-divider" />
+            <div style={{ minWidth: 0 }}>
+              <div className="hero-trust-stars">★★★★★</div>
+              <div className="hero-trust-sub" style={{ marginTop: 4, lineHeight: 1.35 }}>200+ 5-star reviews from D2C founders</div>
+            </div>
+          </div>
+          <div className="hero-cta-row hero-area-cta">
+            <a href={waLink(waMessages.hero)} target="_blank" rel="noopener noreferrer" className="btn">
+              Schedule a Call ↗
+            </a>
+            <a href="#work" className="btn-ghost">
+              See Our Work
+            </a>
           </div>
         </div>
       </div>

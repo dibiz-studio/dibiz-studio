@@ -702,3 +702,15 @@ header.scrolled{box-shadow:0 10px 30px -15px rgba(0,0,0,.6);}
 @media(max-width:640px){.hero-svcs{grid-template-columns:1fr 1fr;gap:.45rem}.hero-svcs li{padding:.5rem .65rem;font-size:.74rem}}
 .hs-short{display:none}
 @media(max-width:640px){.hs-full{display:none}.hs-short{display:inline}.hero-svcs li{white-space:nowrap;font-size:.78rem;padding:.6rem .7rem}}
+
+/* Hero layout: reviews under the text, buttons under the videos on the same line (desktop) */
+.hero-grid{grid-template-areas:"text" "trust" "cta" "images";row-gap:0}
+.hero-area-text{grid-area:text}.hero-area-images{grid-area:images;margin-top:2rem}
+.hero-area-trust{grid-area:trust}.hero-area-cta{grid-area:cta}
+@media(min-width:900px){
+  .hero-grid{grid-template-areas:"text images" "trust cta";align-items:start}
+  .hero-area-images{margin-top:0}
+  .hero-area-trust,.hero-area-cta{margin-top:1.6rem;align-self:center}
+  .hero-area-cta{flex-wrap:nowrap;gap:.8rem}
+  .hero-area-cta .btn,.hero-area-cta .btn-ghost{flex:1;justify-content:center}
+}
