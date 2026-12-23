@@ -250,7 +250,8 @@ html:has(.lpc){scroll-behavior:smooth;scroll-padding-top:80px}
 }
 @media (prefers-reduced-motion:reduce){.lpc *, .lpc{animation:none!important;transition:none!important}.lpc.js .rv{opacity:1;transform:none}}
 
-
+/* Site footer below the landing page: keep its last line clear of the mobile bar. */
+@media (max-width:600px){html:has(.lpc) .footer{padding-bottom:84px}}
 
 
 /* ===== Consistency pass (Dec 2026): one type system, brand colours only, clean logos ===== */
@@ -303,26 +304,3 @@ html:has(.lpc){scroll-behavior:smooth;scroll-padding-top:80px}
   .lpc .c-hero .eye{font-size:10px;letter-spacing:.1em;line-height:1.4;padding:6px 12px;max-width:300px}
   .lpc .logos p{padding:0 16px}
 }
-
-/* ===== Match the rest of dibizstudio.in: site header, site colours, site buttons and labels ===== */
-.lpc{--bg:#0a0a0a;--s1:#141414;--s2:#1a1a1a;--line:#2a2a2a;--ink:#f5f5f5;--mut:#a3a3a3;--or2:#f58327}
-.lpc .c-hero{min-height:calc(100svh - 80px);padding:72px 0 64px}
-.lpc .c-hero::before{background:radial-gradient(90% 70% at 50% 100%,rgba(10,10,10,.97) 30%,rgba(10,10,10,.74) 62%,rgba(10,10,10,.5)),linear-gradient(180deg,rgba(10,10,10,.85),transparent 22%)}
-.lpc .c-hero .lead{color:rgba(245,245,245,.82)}
-.lpc .eye{padding:6px 14px;border-color:var(--line);background:transparent;font:600 13px/1.3 var(--sans);letter-spacing:.08em;color:#b8b8b8}
-.lpc h2,.lpc .hh,.lpc .why blockquote,.lpc .nums b{letter-spacing:0;font-weight:700}
-.lpc .stats b,.lpc .fm h3,.lpc .now h3,.lpc .stp h3,.lpc .done h3{font-weight:700}
-/* Buttons: same shape and weight as the site's .btn / .btn-ghost */
-.lpc .c-btn{min-height:48px;padding:0 24px;font:800 14px/1 var(--sans)}
-.lpc .b-or{color:#151005}
-.lpc .b-or:hover{background:var(--or);box-shadow:0 8px 30px -6px rgba(245,131,39,.55)}
-.lpc .b-gh{background:transparent;box-shadow:inset 0 0 0 1px var(--line);backdrop-filter:none;font-weight:700}
-.lpc .c-hero .b-gh{background:rgba(10,10,10,.5)}
-.lpc .b-gh:hover{background:transparent;box-shadow:inset 0 0 0 1px var(--or);color:var(--or)}
-.lpc .b-wa{font-weight:700}
-.lpc .final{border-top:0}
-@media (max-width:600px){
-  .lpc .c-hero{padding:56px 0 40px}
-  .lpc .c-hero .eye{font-size:11px}
-}
-.lpc .c-hero .hh{font-size:clamp(34px,5vw,64px);max-width:16ch;line-height:1.1}

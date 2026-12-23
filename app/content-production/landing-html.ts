@@ -2,6 +2,13 @@
 export const landingHtml = [
   "<svg width=\"0\" height=\"0\" style=\"position:absolute\" aria-hidden=\"true\"><symbol id=\"wa\" viewBox=\"0 0 24 24\"><path fill=\"currentColor\" d=\"M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3.1s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.1.1.3 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.1.1.7-.1 1.4z\"/></symbol></svg>",
   "",
+  "<header class=\"nav\" id=\"nav\">",
+  "  <div class=\"wrap\">",
+  "    <a href=\"/\" aria-label=\"Dibiz home\"><img src=\"/lp/content/5d907c277f3d.png\" alt=\"Dibiz\"></a>",
+  "    <nav aria-label=\"Sections\"><a href=\"#showreel\">Showreel</a><a href=\"#formats\">What we make</a><a href=\"#process\">Process</a><a href=\"#faq\">FAQ</a></nav>",
+  "    <a class=\"c-btn b-or\" href=\"#brief\">Plan a shoot</a>",
+  "  </div>",
+  "</header>",
   "",
   "<main id=\"top\">",
   "<section class=\"c-hero\" aria-labelledby=\"h1\">",
@@ -208,4 +215,6 @@ export const landingHtml = [
   "</section>",
   "</main>",
   "",
+  "<a class=\"waf\" href=\"#\" data-wa=\"Hi Dibiz, I'm on your content page and would like to talk.\" aria-label=\"Chat on WhatsApp\"><svg width=\"32\" height=\"32\"><use href=\"#wa\"/></svg></a>",
+  "<div class=\"mbar\"><a class=\"c-btn b-or\" href=\"#brief\">Plan a shoot</a><a class=\"c-btn b-wa\" href=\"#\" data-wa=\"Hi Dibiz, I'm on your content page and would like to talk.\" aria-label=\"WhatsApp\"><svg width=\"22\" height=\"22\"><use href=\"#wa\"/></svg></a></div>",
 ].join("\n");
