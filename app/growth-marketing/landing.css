@@ -1122,3 +1122,17 @@ html:has(.lpg){scroll-padding-top:90px}
 /* Small numbers and icons in the brand orange, outlined like the other pages */
 .lpg .job li span,.lpg .sop li::before{background:transparent;border:1px solid var(--accent);color:var(--accent);border-radius:50%}
 .lpg .rs-head .sec-head .kicker,.lpg .ix-head .sec-head .kicker{justify-self:center}
+.lpg .rs-head,.lpg .ix-head{grid-template-columns:minmax(0,1fr);justify-content:stretch;align-items:start}
+.lpg .rs-head .sec-head h2{font-size:clamp(1.8rem,3.4vw,2.7rem)}
+.lpg .ix-head .ix-nav{margin-top:8px;justify-content:center}
+/* Mobile: centred headings everywhere, numbers that fit, buttons on one line */
+@media (max-width:700px){
+  .lpg .who-grid > div:first-child,.lpg .builder-side,.lpg .fd-copy{text-align:center}
+  .lpg .who-grid .kicker-s,.lpg .builder-side .kicker,.lpg .fd-copy .kicker-s{margin-inline:auto}
+  .lpg .builder-side .sec-head{justify-items:center}
+  .lpg .job{text-align:left}
+  .lpg .fd-points{text-align:left;display:inline-grid}
+  .lpg .g-btn{white-space:nowrap}
+  .lpg .fd-copy .g-btn{font-size:.9rem;padding:.85rem 1.1rem}
+}
+@media (max-width:700px){.lpg .res b{font-size:1.6rem;white-space:nowrap;font-weight:700}.lpg .res{padding:20px 16px}}
