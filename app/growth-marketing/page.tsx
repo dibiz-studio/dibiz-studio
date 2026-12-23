@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { DEFAULT_OG_IMAGE, JsonLd } from "@/lib/seo";
 import { landingJsonLd } from "@/lib/landing-schema";
+import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { landingHtml } from "./landing-html";
 import LandingInit from "./LandingInit";
@@ -23,12 +24,13 @@ export const metadata: Metadata = {
  * The markup is rendered on the server (good for SEO and speed); LandingInit adds the behaviour
  * (reel player, case study tabs, industries slider, lead form, WhatsApp links) in the browser.
  * All styles are scoped under .lpg so they never touch the rest of the site.
- * The footer is the shared site footer, so this page matches the others.
+ * The header, footer and floating WhatsApp button are the shared site ones, so this page matches the others.
  */
 export default function GrowthMarketingLanding() {
   return (
     <>
       <JsonLd data={landingJsonLd({ html: landingHtml, path: "/growth-marketing", name: "Growth Marketing for D2C Brands", serviceType: "Performance marketing", description: DESCRIPTION })} />
+      <Header />
       <div className="lpg" dangerouslySetInnerHTML={{ __html: landingHtml }} />
       <Footer />
       <LandingInit />

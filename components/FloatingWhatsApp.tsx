@@ -9,6 +9,7 @@ function messageFor(path: string) {
   const service = servicePages.find((s) => path === `/services/${s.slug}`);
   if (service) return `Hi Dibiz Studio, I'm looking at your ${service.category} services and would like to talk.`;
   if (path.startsWith("/content-production")) return "Hi Dibiz Studio, I'm on your content production page and would like to talk about ad creatives for my brand.";
+  if (path.startsWith("/growth-marketing")) return "Hi Dibiz Studio, I'm on your growth marketing page and would like to talk about scaling my brand.";
   if (path.startsWith("/global")) return "Hi Dibiz Studio, I'm on your international page and would like to talk about a website or app project.";
   if (path.startsWith("/case-studies")) return "Hi Dibiz Studio, I saw your case studies and would like to talk about growing my brand.";
   if (path.startsWith("/blog/")) return "Hi Dibiz Studio, I was reading your blog and would like to talk about growing my brand.";
@@ -23,7 +24,7 @@ export default function FloatingWhatsApp() {
   // Private decks and the admin are not public pages.
   if (path.startsWith("/d/") || path === "/decks" || path.startsWith("/admin")) return null;
   // The landing pages have their own WhatsApp button and mobile bar.
-  if (["/web-development", "/growth-marketing"].some((p) => path.startsWith(p))) return null;
+  if (["/web-development"].some((p) => path.startsWith(p))) return null;
 
   return (
     <a
