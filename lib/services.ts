@@ -70,18 +70,18 @@ export const servicePages: ServicePage[] = [
     category: "Performance Marketing",
     navLabel: "Performance Marketing",
     img: "/performance-marketing-opt.jpg",
-    metaTitle: "Performance Marketing Agency for D2C Brands | Meta & Google Ads",
+    metaTitle: "Performance Marketing Agency for D2C Brands | Meta Ads",
     metaDescription:
-      "Meta and Google ads for D2C and fashion brands in India. We test fast, scale only proven winners, and set clear CAC, ROAS and payback targets before spending more.",
+      "Meta ads for D2C and fashion brands in India. We test fast, scale only proven winners, and set clear CAC, ROAS and payback targets before spending more.",
     eyebrow: "Performance Marketing",
-    h1: "Performance marketing for D2C brands: Meta & Google ads",
+    h1: "Performance marketing for D2C brands: Meta ads",
     intro: [
       "Ads amplify what already works. They can't fix a weak offer, a confusing website or tired creatives. That's why we scale only what has proven demand: spend follows clarity, so your budget goes into winners instead of funding experiments.",
-      "We run Meta (Facebook and Instagram) and Google ads for D2C and fashion brands across India, with creative testing, landing-page alignment and clear CAC, ROAS and payback targets agreed up front.",
+      "We run Meta (Facebook and Instagram) ads for D2C and fashion brands across India, with creative testing, landing-page alignment and clear CAC, ROAS and payback targets agreed up front.",
     ],
     included: [
       { title: "Meta ads", desc: "Account structure, audience strategy, creative testing and scaling on Facebook and Instagram." },
-      { title: "Google ads", desc: "Search, Shopping and Performance Max campaigns that capture people already looking for your product." },
+      { title: "Landing-page alignment", desc: "Pages that match each ad's promise, so the clicks you pay for turn into orders." },
       { title: "Creative testing", desc: "Structured micro-tests on hooks, formats and angles so you know which ads deserve more budget." },
       { title: "Reporting you can act on", desc: "Weekly numbers on CAC, ROAS and payback, plus what we're changing next and why." },
     ],
@@ -91,7 +91,7 @@ export const servicePages: ServicePage[] = [
       { title: "Scale", desc: "We increase budget only on proven directions, and refresh creatives weekly to keep results stable." },
     ],
     forWho: [
-      "D2C brands spending on Meta or Google with low or unstable ROAS",
+      "D2C brands spending on Meta ads with low or unstable ROAS",
       "Fashion and apparel brands that need a steady creative pipeline behind their ads",
       "Founders who want spend tied to clear targets, not guesswork",
     ],
@@ -100,7 +100,7 @@ export const servicePages: ServicePage[] = [
       brand: "Fuaark",
     },
     faqs: [
-      { q: "Which ad platforms do you manage?", a: "We manage Meta (Facebook and Instagram) and Google ads, including Search, Shopping and Performance Max." },
+      { q: "Which ad platforms do you manage?", a: "We focus on Meta (Facebook and Instagram) ads, where creative drives results, and we make the ad creatives in-house." },
       { q: "Why is my D2C brand's ROAS low?", a: "Low ROAS is rarely just an ads problem. Common causes are tired creatives, a weak offer, slow or confusing product pages, and no retention. We audit all of these before increasing spend." },
       { q: "Do you also make the ad creatives?", a: "Yes. We produce ad creatives in-house, which makes creative testing much faster than working with a separate production team." },
       { q: "Do you work with new brands?", a: "Yes. For new brands we focus first on finding a winning offer and creative angle with small tests, then scale once there's proof of demand." },

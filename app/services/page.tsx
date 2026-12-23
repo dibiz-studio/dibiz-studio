@@ -26,7 +26,7 @@ const FLOW = [
   { k: "Repeat", v: "Brings them back" },
 ];
 
-const TITLE = "D2C Marketing Services in India";
+const TITLE = "Website, Content & Marketing Services in India";
 
 const STEPS = [
   { title: "Audit", desc: "We look at your ads, creatives, website and repeat purchases together, and find where money is leaking before adding spend." },
@@ -36,7 +36,7 @@ const STEPS = [
 
 const PICK = [
   { need: "Your ads look the same as everyone else's, or creatives fatigue fast", href: "/content-production", label: "Content production" },
-  { need: "You spend on Meta or Google ads but ROAS is low or falling", href: "/growth-marketing", label: "Growth marketing" },
+  { need: "You spend on Meta ads but ROAS is low or falling", href: "/growth-marketing", label: "Growth marketing" },
   { need: "People click your ads but don't buy, or your site is slow on mobile", href: "/web-development", label: "Website development" },
   { need: "Customers buy once and never come back, or nobody talks about your brand", href: "/services/brand-community", label: "Brand & community" },
 ];
@@ -44,7 +44,7 @@ const PICK = [
 const FAQS = [
   {
     q: "Which services does Dibiz Studio offer?",
-    a: "Four services for D2C brands: content production (ad creatives, UGC and reels), growth marketing (Meta and Google ads), website development (Shopify and custom Next.js websites) and brand & community building. Brands can take one service or run all four together.",
+    a: "Four services for D2C brands: content production (ad creatives, UGC and reels), performance and growth marketing (Meta ads), website development (Shopify and custom Next.js websites) and brand & community building. Brands can take one service or run all four together.",
   },
   {
     q: "Do I need all four services?",

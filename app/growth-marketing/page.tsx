@@ -7,7 +7,7 @@ import { landingHtml } from "./landing-html";
 import LandingInit from "./LandingInit";
 import "./landing.css";
 
-const TITLE = "Growth Marketing Agency in Mumbai for D2C Brands";
+const TITLE = "Performance & Growth Marketing Agency in Mumbai";
 const DESCRIPTION =
   "Meta ads, creative strategy and conversion work that scale D2C brands profitably. Real results: 9.11x ROAS for Smartveda and ₹2.4 Cr revenue for LST.";
 

@@ -24,7 +24,7 @@ export const SERVICES = [
     name: "Performance Marketing",
     image: "/performance-marketing-opt.jpg",
     icon: "growth",
-    blurb: "Meta & Google ads that scale proven winners.",
+    blurb: "Meta ads that scale proven winners.",
   },
   {
     name: "Website & App Development",

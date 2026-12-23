@@ -177,7 +177,7 @@ export const howItWorksSteps = [
   { num: "02.", title: "Strategy", desc: "Decide what wins. Pick one core category. Build 10 high-variance ad directions. Set CAC, ROAS, and payback targets." },
   { num: "03.", title: "Test", desc: "Prove it fast. Run micro-tests on hooks, formats, and angles to identify what actually works." },
   { num: "04.", title: "Build", desc: "Create the hero. Double down on winning ads. Align landing pages and messaging for conversions." },
-  { num: "05.", title: "Scale", desc: "Spend with confidence. Scale Meta & Google only on proven directions — no guesswork, no waste." },
+  { num: "05.", title: "Scale", desc: "Spend with confidence. Scale Meta ads only on proven directions — no guesswork, no waste." },
   { num: "06.", title: "Optimise", desc: "Compound growth. Weekly creative refresh, CRO, and retention improvements to protect margins and grow profitably." },
 ];
 

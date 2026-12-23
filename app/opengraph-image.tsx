@@ -33,7 +33,7 @@ export default async function Image() {
           </div>
         </div>
         <div style={{ display: "flex", fontSize: 28, color: "#bdbdbd" }}>
-          Content · Meta &amp; Google ads · Websites · Brand — Mumbai
+          Websites · Content · Meta ads · Brand — Mumbai
         </div>
       </div>
     ),

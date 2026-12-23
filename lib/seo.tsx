@@ -9,7 +9,7 @@ export const SEO = {
   name: SITE.name,
   defaultTitle: "Websites, Content & Performance Marketing in Mumbai",
   description:
-    "One team for websites and apps, content and ad creatives, and Meta performance marketing. Based in Mumbai, working with brands in India and worldwide.",
+    "Digital marketing agency in Mumbai: websites and apps, content and ad creatives, and Meta performance marketing under one roof, for India and worldwide.",
   keywords: [
     "website development company Mumbai",
     "Shopify development agency India",
@@ -77,7 +77,11 @@ export function siteJsonLd() {
         "UGC ads",
         "Performance marketing",
         "Meta ads",
-        "Google ads",
+        "Growth marketing",
+        "Digital marketing",
+        "Social media marketing",
+        "Video production",
+        "Mobile app development",
         "Website development",
         "Shopify",
         "Conversion rate optimisation",
